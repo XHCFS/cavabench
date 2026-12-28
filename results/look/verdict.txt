@@ -1,0 +1,124 @@
+
+N20 on all 40 files, 0 of them exact
+cm corr files 26 left out 14 median d +0.1962 [+0.1349, +0.2804] floor -0.005 pass
+cm f1 files 26 left out 14 median d +0.1638 [+0.1255, +0.2249] floor -0.02 pass
+cm matched files 29 left out 11 median d +0.0822 [+0.0000, +0.3666] floor -0.02 pass
+cm new files 29 left out 11 median d +0.1459 [+0.0000, +0.4889] floor -0.02 pass
+fm fm files 25 left out 15 median d +0.3606 [+0.3065, +0.8131] floor -0.005 pass
+s2p corr files 19 left out 21 median d +0.4527 [+0.3767, +0.7206] floor -0.005 pass
+s2p f1 files 19 left out 21 median d +0.0556 [+0.0159, +0.2177] floor -0.02 pass
+s2p matched files 25 left out 15 median d +0.0026 [+0.0000, +0.0321] floor -0.02 pass
+s2p new files 25 left out 15 median d +0.2473 [+0.1414, +0.4074] floor -0.02 pass
+ratio files 40 median 20.01x [20.01, 20.01] bar 20x pass
+GATE3B PASS
+
+N20 on the 40 lossy files
+cm corr files 26 left out 14 median d +0.1962 [+0.1349, +0.2804] floor -0.005 pass
+cm f1 files 26 left out 14 median d +0.1638 [+0.1255, +0.2249] floor -0.02 pass
+cm matched files 29 left out 11 median d +0.0822 [+0.0000, +0.3666] floor -0.02 pass
+cm new files 29 left out 11 median d +0.1459 [+0.0000, +0.4889] floor -0.02 pass
+fm fm files 25 left out 15 median d +0.3606 [+0.3065, +0.8131] floor -0.005 pass
+s2p corr files 19 left out 21 median d +0.4527 [+0.3767, +0.7206] floor -0.005 pass
+s2p f1 files 19 left out 21 median d +0.0556 [+0.0159, +0.2177] floor -0.02 pass
+s2p matched files 25 left out 15 median d +0.0026 [+0.0000, +0.0321] floor -0.02 pass
+s2p new files 25 left out 15 median d +0.2473 [+0.1414, +0.4074] floor -0.02 pass
+ratio files 40 median 20.01x [20.01, 20.01] bar 20x pass
+GATE3B PASS
+
+beside it, two-photon
+cm corr files 20 left out 11 median d +0.2055 [+0.1461, +0.3033] floor -0.005 pass
+cm f1 files 20 left out 11 median d +0.1565 [+0.1224, +0.2160] floor -0.02 pass
+cm matched files 22 left out 9 median d +0.0828 [-0.0556, +0.2917] floor -0.02 FAIL
+cm new files 22 left out 9 median d +0.0896 [+0.0000, +0.4583] floor -0.02 pass
+fm fm files 24 left out 7 median d +0.3994 [+0.3165, +0.8131] floor -0.005 pass
+s2p corr files 18 left out 13 median d +0.5785 [+0.3781, +0.7206] floor -0.005 pass
+s2p f1 files 18 left out 13 median d +0.0783 [+0.0239, +0.2210] floor -0.02 pass
+s2p matched files 24 left out 7 median d +0.0053 [+0.0000, +0.0343] floor -0.02 pass
+s2p new files 24 left out 7 median d +0.2410 [+0.1414, +0.3889] floor -0.02 pass
+ratio files 31 median 20.01x [20.01, 20.01] bar 20x pass
+GATE3B FAIL
+
+beside it, camera voltage
+cm corr files 6 left out 1 median d +0.1500 [+0.0672, +0.2713] floor -0.005 pass
+cm f1 files 6 left out 1 median d +0.2253 [+0.0953, +0.3613] floor -0.02 pass
+cm matched files 7 left out 0 median d +0.0000 [-0.0268, +0.5000] floor -0.02 FAIL
+cm new files 7 left out 0 median d +0.4018 [+0.0000, +0.5000] floor -0.02 pass
+fm fm files 1 left out 6 median d +0.0073 [+0.0073, +0.0073] floor -0.005 pass
+s2p corr files 1 left out 6 median d +0.0479 [+0.0479, +0.0479] floor -0.005 pass
+s2p f1 files 1 left out 6 median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+s2p matched files 1 left out 6 median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+s2p new files 1 left out 6 median d +1.0000 [+1.0000, +1.0000] floor -0.02 pass
+ratio files 7 median 20.00x [20.00, 20.01] bar 20x pass
+GATE3B FAIL
+
+beside it, median d of every lab
+d000168 files 10  s2p matched +0.108 s2p new +0.269 s2p corr +0.380 s2p f1 +0.250 cm matched +0.173 cm new +0.090 cm corr +0.240 cm f1 +0.185 fm fm +0.306
+d000454 files 2  s2p matched +0.157 s2p new +0.253 s2p corr +0.244 s2p f1 +0.184 cm matched +0.013 cm new +0.123 cm corr +0.275 cm f1 +0.145 fm fm +0.081
+d000727 files 9  s2p matched +0.028 s2p new +0.162 s2p corr +0.721 s2p f1 +0.032 cm matched +0.000 cm new +0.125 cm corr +0.175 cm f1 +0.192 fm fm +0.825
+d001559 files 2  s2p matched none s2p new none s2p corr none s2p f1 none cm matched none cm new none cm corr none cm f1 none fm fm none
+d001565 files 10  s2p matched +0.000 s2p new +0.500 s2p corr none s2p f1 none cm matched +0.000 cm new +0.250 cm corr -0.085 cm f1 -0.304 fm fm +0.388
+z8176722 files 7  s2p matched +0.000 s2p new +1.000 s2p corr +0.048 s2p f1 +0.000 cm matched +0.000 cm new +0.402 cm corr +0.150 cm f1 +0.225 fm fm +0.007
+
+VERDICT N20 (GATE 3b): PASS
+
+N40 on all 40 files, 0 of them exact
+cm corr files 26 left out 14 median d +0.1675 [+0.0755, +0.2445] floor -0.005 pass
+cm f1 files 26 left out 14 median d +0.1436 [+0.0267, +0.2036] floor -0.02 pass
+cm matched files 29 left out 11 median d +0.0000 [-0.1518, +0.0333] floor -0.02 FAIL
+cm new files 29 left out 11 median d +0.0000 [+0.0000, +0.1999] floor -0.02 pass
+fm fm files 25 left out 15 median d +0.2955 [+0.2018, +0.6545] floor -0.005 pass
+s2p corr files 19 left out 21 median d +0.3212 [+0.1689, +0.5688] floor -0.005 pass
+s2p f1 files 19 left out 21 median d -0.1230 [-0.1615, +0.0540] floor -0.02 FAIL
+s2p matched files 25 left out 15 median d +0.0000 [-0.1451, +0.0000] floor -0.02 FAIL
+s2p new files 25 left out 15 median d +0.2725 [+0.2061, +0.4765] floor -0.02 pass
+ratio files 40 median 40.03x [40.02, 40.04] bar 40x pass
+GATE3B FAIL
+
+N40 on the 40 lossy files
+cm corr files 26 left out 14 median d +0.1675 [+0.0755, +0.2445] floor -0.005 pass
+cm f1 files 26 left out 14 median d +0.1436 [+0.0267, +0.2036] floor -0.02 pass
+cm matched files 29 left out 11 median d +0.0000 [-0.1518, +0.0333] floor -0.02 FAIL
+cm new files 29 left out 11 median d +0.0000 [+0.0000, +0.1999] floor -0.02 pass
+fm fm files 25 left out 15 median d +0.2955 [+0.2018, +0.6545] floor -0.005 pass
+s2p corr files 19 left out 21 median d +0.3212 [+0.1689, +0.5688] floor -0.005 pass
+s2p f1 files 19 left out 21 median d -0.1230 [-0.1615, +0.0540] floor -0.02 FAIL
+s2p matched files 25 left out 15 median d +0.0000 [-0.1451, +0.0000] floor -0.02 FAIL
+s2p new files 25 left out 15 median d +0.2725 [+0.2061, +0.4765] floor -0.02 pass
+ratio files 40 median 40.03x [40.02, 40.04] bar 40x pass
+GATE3B FAIL
+
+beside it, two-photon
+cm corr files 20 left out 11 median d +0.2024 [-0.0571, +0.2656] floor -0.005 FAIL
+cm f1 files 20 left out 11 median d +0.1391 [-0.0177, +0.2087] floor -0.02 pass
+cm matched files 22 left out 9 median d +0.0000 [-0.2292, +0.0375] floor -0.02 FAIL
+cm new files 22 left out 9 median d +0.1563 [+0.0000, +0.2889] floor -0.02 pass
+fm fm files 24 left out 7 median d +0.3207 [+0.2324, +0.6545] floor -0.005 pass
+s2p corr files 18 left out 13 median d +0.4344 [+0.2068, +0.5696] floor -0.005 pass
+s2p f1 files 18 left out 13 median d -0.1330 [-0.1615, +0.0755] floor -0.02 FAIL
+s2p matched files 24 left out 7 median d +0.0000 [-0.1451, +0.0000] floor -0.02 FAIL
+s2p new files 24 left out 7 median d +0.2705 [+0.2061, +0.4397] floor -0.02 pass
+ratio files 31 median 40.04x [40.03, 40.04] bar 40x pass
+GATE3B FAIL
+
+beside it, camera voltage
+cm corr files 6 left out 1 median d +0.1354 [+0.0594, +0.2260] floor -0.005 pass
+cm f1 files 6 left out 1 median d +0.1636 [+0.0342, +0.2771] floor -0.02 pass
+cm matched files 7 left out 0 median d +0.0000 [-0.1518, +0.1875] floor -0.02 FAIL
+cm new files 7 left out 0 median d -0.0833 [-0.3750, +0.0000] floor -0.02 FAIL
+fm fm files 1 left out 6 median d +0.0066 [+0.0066, +0.0066] floor -0.005 pass
+s2p corr files 1 left out 6 median d +0.0388 [+0.0388, +0.0388] floor -0.005 pass
+s2p f1 files 1 left out 6 median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+s2p matched files 1 left out 6 median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+s2p new files 1 left out 6 median d +1.0000 [+1.0000, +1.0000] floor -0.02 pass
+ratio files 7 median 40.01x [40.01, 40.02] bar 40x pass
+GATE3B FAIL
+
+beside it, median d of every lab
+d000168 files 10  s2p matched +0.000 s2p new +0.310 s2p corr +0.166 s2p f1 +0.054 cm matched +0.017 cm new +0.183 cm corr +0.232 cm f1 +0.139 fm fm +0.202
+d000454 files 2  s2p matched -0.076 s2p new +0.169 s2p corr +0.240 s2p f1 +0.181 cm matched -0.211 cm new -0.025 cm corr +0.252 cm f1 +0.066 fm fm +0.077
+d000727 files 9  s2p matched -0.164 s2p new +0.273 s2p corr +0.573 s2p f1 -0.143 cm matched +0.000 cm new +0.250 cm corr +0.027 cm f1 +0.156 fm fm +0.667
+d001559 files 2  s2p matched none s2p new none s2p corr none s2p f1 none cm matched none cm new none cm corr none cm f1 none fm fm none
+d001565 files 10  s2p matched +0.000 s2p new +0.500 s2p corr none s2p f1 none cm matched -0.250 cm new -0.250 cm corr -0.078 cm f1 -0.250 fm fm +0.321
+z8176722 files 7  s2p matched +0.000 s2p new +1.000 s2p corr +0.039 s2p f1 +0.000 cm matched +0.000 cm new -0.083 cm corr +0.135 cm f1 +0.164 fm fm +0.007
+
+VERDICT N40: FAIL
