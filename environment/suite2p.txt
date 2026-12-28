@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+h5py==3.16.0
+matplotlib==3.11.2
+numba==0.68.1
+numpy==2.5.5
+remfile==0.1.17
+scikit-learn==1.10.0
+scipy==1.18.1
+suite2p==1.2
+torch==2.16.0+cpu
+zstandard==0.26.0
+numcodecs==0.18.0
+tifffile==2026.12.12
+anscombe-transform==1.0.1
