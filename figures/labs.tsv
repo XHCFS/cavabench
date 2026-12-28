@@ -1,0 +1,23 @@
+prefix	lab	colour	species	signal	indicator	microscope
+d000168	GENIE	#f47230	mouse	calcium	jGCaMP7, 8, XCaMP	two-photon
+sub-sub	Dickinson	#00b894	fly	calcium	jGCaMP7f	two-photon
+d000727	Clandinin	#f2a600	fly	calcium	GCaMP6f	two-photon
+d000454	Kleinfeld	#ee7fac	mouse	calcium, glutamate	jRGECO1a, iGluSnFR3	two-photon
+d001559	Nishimura	#008a17	mouse	calcium	eBRIC	two-photon, laser blocked
+z8176722_q6a	Cohen	#6a4ce2	mouse slice	voltage	paQuasAr6a	one-photon, camera
+z8176722_som	Han	#ec4647	mouse	voltage	SomArchon	one-photon, camera
+d000728	Allen	#666666	mouse	calcium	GCaMP6f	two-photon
+d000625	Losonczy	#666666	mouse	calcium	GCaMP6f	two-photon
+d001430	Shen	#666666	mouse	calcium	GCaMP6	two-photon
+d000347	Chatterjee	#666666	macaque	calcium	GCaMP6s	three-photon
+d000566	Lin	#666666	fly	voltage	ASAP4	two-photon
+d000223	Hierlemann	#666666	rat			
+d000249	Froemke	#666666	mouse			
+d000289	Wilson	#666666	fly			
+d000402	MICrONS	#666666	mouse			
+d000691	Fee	#666666	mouse			
+d000951	Murthy	#666666	fly			
+d001170	Reimer	#666666	mouse			
+d001462	Kitamura	#666666	mouse			
+d001861	Kitamura	#666666	mouse			
+d002021	Zeiger	#666666	mouse			
