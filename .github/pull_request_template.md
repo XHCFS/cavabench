@@ -1,0 +1,3 @@
+- What changes:
+- [ ] `make check` passes
+- For a codec: its version, the commands of `benchmark/add_codec.sh`, and how many times it has read the test half

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the paper and the data sets that you used."
+title: "CaVaBench: a benchmark for the compression of calcium and voltage imaging video"
+type: software
+authors:
+  - family-names: "Mohamed Ismail"
+    given-names: "Saifelden"
+version: 0.1.0
+date-released: 2026-12-28
+license: Apache-2.0
+repository-code: "https://github.com/XHCFS/cavabench"
+preferred-citation:
+  type: unpublished
+  title: "Analysis-aware coding of calcium and voltage imaging video"
+  authors:
+    - family-names: "Mohamed Ismail"
+      given-names: "Saifelden"
+  year: 2026
