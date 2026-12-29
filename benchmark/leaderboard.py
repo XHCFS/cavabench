@@ -1,6 +1,8 @@
-"""the leaderboard: every codec measured on the 40 test recordings, best first, as a table for the README
+"""the leaderboard: every codec measured on the 40 test recordings, as a table for the README, those that meet the nine measures first
 a lossless codec has a row in results/baselines.csv or results/lossless_test.csv, or a table lossless.csv in a folder of its own in results/codecs
 a lossy codec has a folder with m_N*.tsv and r_N*.tsv, read by the fair rule as look.py reads them
+it is read on halves, copies of the recordings with twice the noise, and r_N*.tsv has the sizes of their files
+s_N*.tsv beside them has the sizes of the recordings themselves where somebody measured them
 size is the median over recordings with its 95% interval, both from gate3b.py
 a lossless codec that did not return a recording bit for bit loses its place, its size is over the others
 usage: leaderboard.py          prints the table
@@ -15,8 +17,11 @@ from common import boot, gate, table, verdict
 
 R = ROOT / "results"
 START, END = "<!-- leaderboard -->", "<!-- end of leaderboard -->"
+# a codec that is not here goes by the name of its folder
 NAMES = {"zarr2_blosc": "Zarr 2 default (Blosc, LZ4)", "zarr3_zstd0": "Zarr 3 default (zstd)", "gzip9": "gzip -9", "zstd19": "zstd -19",
          "zstd22long": "zstd -22, long window", "ffv1": "FFV1", "x265": "x265, lossless", "jxl": "JPEG XL, effort 7"}
+LOSSY = {"anscombe-blosc": "Anscombe codec, Blosc (dj-photon-codecs)", "anscombe-zstd": "Anscombe codec, zstd (atlab)",
+         "half-noise-steps": "steps of half the noise, zstd", "x265": "x265", "x265-anscombe": "x265 on the Anscombe transform"}
 TEST = {r["name"].split("/")[-1] for r in csv.DictReader(open(ROOT / "benchmark/recordings.tsv"), delimiter="\t") if r["half"] == "test"}
 
 
@@ -33,33 +38,39 @@ def lossless():
 
 def lossy():
     # name, metrics and ratios
-    yield "first store, cells only (not a file format)", R / "first/m.tsv", R / "first/r_full.tsv"
-    for m in sorted(R.glob("look/m_N*.tsv")):
-        yield f"secondtake at {m.stem[3:]} times", m, m.with_name(m.name.replace("m_", "r_"))
-    for m in sorted(R.glob("codecs/*/m_N*.tsv")):
-        yield m.parent.name + (f" at {m.stem[3:]} times" if m.stem != "m_N1" else ""), m, m.with_name(m.name.replace("m_", "r_"))
+    yield "first store, cells only (not a file format), first noise", R / "historical/first/m.tsv", R / "historical/first/r_full.tsv"
+    # 40 times failed with the first noise and was not run again
+    yield "secondtake at 40 times, first noise", R / "historical/look/m_N40.tsv", R / "historical/look/r_N40.tsv"
+    for m in *sorted(R.glob("look_corrected/m_N*.tsv")), *sorted(R.glob("codecs/*/m_N*.tsv")):
+        name = "secondtake" if m.parent.name == "look_corrected" else LOSSY.get(m.parent.name, m.parent.name)
+        yield name + (f" at {m.stem[3:]} times" if m.stem != "m_N1" else ""), m, m.with_name(m.name.replace("m_", "r_"))
+
+
+def size(ratios):
+    mid, low, high = boot(np.array(ratios))
+    return f"{mid:.2f} ({low:.2f} to {high:.2f})" + (f", {len(ratios)} of {len(TEST)}" if len(ratios) < len(TEST) else "")
 
 
 def rows():
+    # name, size on the recordings, size on the halves, measures, verdict, and what the rows are sorted by
     for name, files in lossless().items():
         assert files.keys() == TEST, f"{name} is not measured on the 40 test recordings"
         exact = [raw / size for raw, size, ok in files.values() if ok]
-        yield name, *boot(np.array(exact)), f"{len(exact)} of {len(files)} bit for bit", "exact" if len(exact) == len(files) else "not exact"
+        all_exact = len(exact) == len(files)
+        yield name, size(exact), "", "", "exact" if all_exact else "not exact", (1 if all_exact else 3, -np.median(exact))
     for name, m, r in lossy():
-        assert {x[0] for x in table(r)} == TEST, f"{name} is not measured on the 40 test recordings"
-        measures, _, _ = gate(m, r)
-        size = boot(np.array([float(x[1]) for x in table(r)]))
-        held = sum(x[-1] for x in measures.values())
-        # the tenth condition is a median of at least 20 times
-        held += size[0] >= 20
-        yield name, *size, f"{held} of 10 conditions", "passes" if held == 10 and verdict(m, r) else "fails"
+        found, whole = {x[0]: float(x[1]) for x in table(r)}, m.with_name("s" + m.name[1:])
+        assert found.keys() == TEST, f"{name} is not measured on the 40 test recordings"
+        assert not whole.exists() or {x[0] for x in table(whole)} <= TEST, whole
+        held, mid = sum(x[-1] for x in gate(m, r)[0].values()), np.median(list(found.values()))
+        result = "passes" if verdict(m, r) else "meets the nine" if verdict(m, r, size=False) else "fails"
+        yield (name, size([float(x[1]) for x in table(whole)]) if whole.exists() else "not measured", size(list(found.values())),
+               f"{held} of 9", result, (2 if result == "fails" else 0, -mid))
 
 
 def text():
-    lines = ["| Codec | Times smaller than raw | 95% interval | Checked | Verdict |", "|---|---:|---|---|---|"]
-    order = {"passes": 0, "exact": 1, "fails": 2, "not exact": 3}
-    for name, mid, low, high, checked, result in sorted(rows(), key=lambda x: (order[x[-1]], -x[1])):
-        lines.append(f"| {name} | {mid:.2f} | {low:.2f} to {high:.2f} | {checked} | {result} |")
+    lines = ["| Codec | Size on the recordings | Size on the halves | Measures held | Verdict |", "|---|---|---|---|---|"]
+    lines += [f"| {' | '.join(row[:5])} |" for row in sorted(rows(), key=lambda x: x[5])]
     return "\n".join(lines)
 
 

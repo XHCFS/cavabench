@@ -16,7 +16,7 @@ for r in rows:
     if r["half"] != "validation":
         assert shapes[f"{r['half']}/{r['name']}.npy"] == [r[k] for k in ("frames", "height", "width")], r["name"]
     assert r["dataset"] in bib and float(r["fs"]) > 0 and float(r["tau"]) > 0 and r["dtype"] in ("int16", "uint16"), r["name"]
-for table, names in ("noise_fit.tsv", {r["name"] for r in rows}), ("look/sha256.tsv", {r["name"].split("/")[-1] for r in recordings("test")}), ("choice/sha256.tsv", {r["name"] for r in recordings("validation")}):
+for table, names in ("noise_fit.tsv", {r["name"] for r in rows}), ("historical/look/sha256.tsv", {r["name"].split("/")[-1] for r in recordings("test")}), ("historical/choice/sha256.tsv", {r["name"] for r in recordings("validation")}):
     assert {r["name"] for r in csv.DictReader(open(ROOT / "results" / table), delimiter="\t")} == names, table
 print("67 recordings, their checksums, shapes, sources and settings agree")
 
@@ -52,10 +52,10 @@ printf '%s\\n' "$crash" 'ratio N20 20.1' ${{CM_PY:+'cm N20 cells'}} PIPE_DONE > 
 
     def run(**more):
         (root / "ran").unlink(missing_ok=True)
-        env = {k: v for k, v in os.environ.items() if k not in ("CM_PY", "RUNGS")}
+        env = {k: v for k, v in os.environ.items() if k not in ("CM_PY", "RUNGS", "NOISE")}
         env |= {"PY": sys.executable, "SCRIPTS": str(fake), **more}
         code = subprocess.run([ROOT / "analysis/run.sh", d, "dev", root, name], env=env, stdout=subprocess.DEVNULL).returncode
-        return code, [names.index(n) for n in (root / "ran").read_text().split()]
+        return code, [names.index(n) for n in (root / "ran").read_text().split()] if (root / "ran").exists() else []
 
     assert run() == (1, [0, 0, 1, 2])
     assert (root / "rerun.txt").read_text().split() == names[:1] and (root / "first" / names[0]).is_dir()
@@ -72,5 +72,20 @@ printf '%s\\n' "$crash" 'ratio N20 20.1' ${{CM_PY:+'cm N20 cells'}} PIPE_DONE > 
     assert run(EVERY="2") == (1, [0, 2])
     pathlib.Path(d, "dev", f"{names[0]}.npy").unlink()
     assert run() == (1, [2])
+    # one folder never mixes the two noises, and the corrected files take the place of the frozen ones
+    assert run(NOISE="first") == (1, [])
+    # runs from before the choice have the first noise
+    (root / "noise").unlink()
+    assert run() == (1, [])
+    # its movie is gone, so run.sh stops as soon as the scripts are chosen
+    for noise in "corrected", "first":
+        env = {k: v for k, v in os.environ.items() if k not in ("CM_PY", "RUNGS", "SCRIPTS")} | {"PY": sys.executable, "NOISE": noise}
+        folder = pathlib.Path(d, noise)
+        subprocess.run([ROOT / "analysis/run.sh", d, "dev", folder, names[0]], env=env, stdout=subprocess.DEVNULL)
+        assert (folder / "noise").read_text() == noise + "\n"
+        for f in "twin_noise.py", "pipe.sh", "gate3b.py":
+            old = noise == "first" and f != "gate3b.py"
+            source = ROOT / "analysis" / ("historical" if old else "") / f
+            assert (folder / "scripts" / f).read_bytes() == source.read_bytes(), f
 assert not (ROOT / "results/codecs/test-gzip").exists()
 print("a lossless codec is measured, one that changes a single value is noticed, and a crash is run once more")

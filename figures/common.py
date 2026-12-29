@@ -97,9 +97,10 @@ def gate(metrics, ratios):
     return printed, float(re.search(r"ratio files \d+ median (\S+)x", text)[1]), text.split()[-1] == "PASS"
 
 
-def verdict(metrics, ratios):
+def verdict(metrics, ratios, size=True):
     # as look.py gives it: the rule has to hold on all recordings and on those stored with loss alone
     # one that is stored exactly scores full marks and would lift the medians
+    # without size only the nine measures count, not the condition of 20 times
     rows, sizes = both(metrics, ratios)
     sizes = [r for r in sizes if r[2:3] != ["exact"]]
     names = {r[0] for r in sizes}
@@ -107,7 +108,7 @@ def verdict(metrics, ratios):
         parts = f"{d}/m.tsv", f"{d}/r.tsv"
         for path, part in zip(parts, ([r for r in rows if r[0] in names], sizes)):
             pathlib.Path(path).write_text("".join("\t".join(r) + "\n" for r in part))
-        return bool(sizes) and gate(metrics, ratios)[2] and gate(*parts)[2]
+        return bool(sizes) and all(passed if size else len(held) == 9 and all(x[-1] for x in held.values()) for held, _, passed in (gate(metrics, ratios), gate(*parts)))
 
 
 def words(fig):

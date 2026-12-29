@@ -15,6 +15,6 @@ New recordings go into a new version of the benchmark, since the frozen halves n
 ## Code
 
 - `make check` has to pass. It needs no recording and no network.
-- `analysis` and `rules/frozen.sha256` belong together. The scripts named there are those of the one run and do not change. A repaired rule gets a file of its own.
+- `analysis` and the two lists of hashes in `rules` belong together. The scripts named there are those of the two looks and do not change. A repaired rule gets a file of its own.
 - Figures and tables are drawn from `results` by a script with a test that compares the numbers.
 - Commits have one line, `component: what it does`.

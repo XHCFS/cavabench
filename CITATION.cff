@@ -11,7 +11,7 @@ license: Apache-2.0
 repository-code: "https://github.com/XHCFS/cavabench"
 preferred-citation:
   type: unpublished
-  title: "Analysis-aware coding of calcium and voltage imaging video"
+  title: "Judging lossy compression of calcium and voltage imaging against a second recording of the same activity"
   authors:
     - family-names: "Mohamed Ismail"
       given-names: "Saifelden"

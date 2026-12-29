@@ -1,0 +1,492 @@
+\documentclass[12pt]{article}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+
+\newcommand{\toolrepo}{\url{https://github.com/XHCFS/secondtake}}
+\newcommand{\benchrepo}{\url{https://github.com/XHCFS/cavabench}}
+
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{longtable}
+\usepackage{pdflscape}
+\title{Supplementary material for: Judging lossy compression of calcium and voltage imaging against a second recording of the same activity}
+\author{Saifelden Mohamed Ismail}
+\date{}
+\begin{document}
+\maketitle
+
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theHtable}{S\arabic{table}}
+
+\subsection*{Supplementary Note 1. Stores tried on the tuning half}
+The fair rule judges a decoded movie by whether the analysis finds it no further from the original than a second recording.
+A store that kept each cell trace exactly and redrew the rest of the noise gave trace correlations of 0.98 to 0.99 and spike matches of 0.83 to 0.92, above a second recording, at 70 to 100 times smaller than raw on both tuning recordings.
+It failed on cell identity, because both tools outlined the cells differently than on the original.
+A store with 2 by 2 pixel blocks in the cells' region reached 17.6 and 36.1 times smaller than raw and passed every check on the Shen recording.
+On the Allen recording CaImAn matched 48\% of its cells against a bar of 57\%.
+A store that kept single pixels with rounding steps three times coarser passed every check on the Allen recording at 29.9 times smaller than raw, with CaImAn exactly at its bar of 57\%.
+On the Shen recording it missed the Suite2p bar by one cell, and the same store with 2 by 2 blocks (18.7 times) missed it by two.
+These results come from the tuning half only.
+
+The coarser steps cut the stored residual of the Allen recording from 8.78 to 3.41~MB.
+Before any analysis, a store had to be at least 15 times smaller than raw on each tuning file and 20 times at their median.
+The single-pixel store passed this screen at 15.11 times on the Shen recording, with a median of 22.5 times over the two files.
+On the Shen recording Suite2p matched 10 of the original's 33 cells against a bar of 11.
+With 2 by 2 blocks it found 20 new cells against a bar of 18.
+One or two cells of a single recording therefore decided between these designs, and separating them needs many recordings.
+
+We also varied how the residual between a recording and its low-rank part was stored (Table~\ref{tab:layouts}).
+On the Allen tuning recording CaImAn matched 0.477 of the original's accepted components when the residual was stored as 2 by 2 pixel blocks inside the encoder's cell region alone.
+It matched 0.511 when 4 by 4 pixel blocks were added over the rest of the frame and 0.517 with 2 by 2 pixel blocks over the whole frame, and a noise-calibrated split of those blocks into single pixels gave 0.506.
+Only single pixels over the whole frame in time bins of 1/3~s passed the bar of 0.569, with 0.615.
+The same layout in bins of 2~s fell to 0.397, while Suite2p matched 0.552 of its cells there, the highest value of any store and far above a second recording (0.05).
+Suite2p thus appeared to use the slow spatial pattern of the residual and CaImAn its changes within a second.
+On the Shen recording every layout passed CaImAn, with 0.748 to 0.786 matched, and the size was the binding limit, at 15.9 to 17.6 times smaller than raw against a floor of 15.
+These comparisons rest on two recordings and on a bar set by one or two cells, so they show a pattern and do not rank the layouts.
+
+\begin{table}[t]
+\caption{Residual layouts on the two tuning recordings.
+Each store keeps the low-rank part and draws fresh noise, and the residual between the recording and the low-rank part is stored as block means in time bins.
+Layout gives the block side inside the encoder's cell region and over the rest of the frame (none means no residual stored there).
+Bins are in frames (Shen 6~Hz, Allen 30~Hz).
+Ratio is relative to raw 16-bit data.
+Matched is the share of the original's accepted cells or components found again at mask IoU $\geq$ 0.8.
+The last row gives the bar, the worse of two simulated second recordings, one of which shared half of its noise with the original.
+n.r., not run.}
+\label{tab:layouts}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Ratio} & \multicolumn{2}{c}{Suite2p matched} & \multicolumn{2}{c}{CaImAn matched} \\
+Layout (cells / rest) & Bins (Shen / Allen) & Shen & Allen & Shen & Allen & Shen & Allen \\
+\midrule
+2$\times$2 / none & 3 / 10 & 17.63 & 36.10 & 0.4545 & 0.3646 & 0.7864 & 0.4770 \\
+2$\times$2 / 4$\times$4 & 3 / 10 & 17.03 & 34.54 & 0.4545 & 0.3750 & 0.7864 & 0.5115 \\
+2$\times$2 / 2$\times$2 & 3 / 10 & 15.88 & 31.20 & 0.4545 & 0.3854 & 0.7864 & 0.5172 \\
+2$\times$2 split / 2$\times$2 split & 3 / 10 & 15.88 & 31.18 & 0.4545 & 0.3958 & 0.7864 & 0.5057 \\
+1$\times$1 / 1$\times$1 & -- / 10 & n.r. & 22.86 & n.r. & n.r. & n.r. & 0.6149 \\
+1$\times$1 / 1$\times$1 & 12 / 60 & 16.37 & 32.73 & 0.4848 & 0.5521 & 0.7476 & 0.3966 \\
+\midrule
+Second recording, bar & & & & $\geq$ 0.3333 & $\geq$ 0.0521 & $\geq$ 0.7282 & $\geq$ 0.5690 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+We later measured what it costs to keep the slow part of the signal, on 15 development recordings that are neither in the validation nor in the test half and with the corrected noise.
+A store that kept only low-rank patches and drew the rest again was a median 356 times smaller than raw, and CaImAn found fewer of its cells again than on a second recording (median difference $-0.167$, 95\% interval $-0.250$ to $-0.104$).
+Adding the sums over 8 frames of what the patches leave, rounded to 3 standard deviations of the noise, brought this to $-0.024$ ($-0.050$ to $-0.013$) at a median of 88 times.
+Coarser steps gave $-0.062$ at 109 times, and sums over 2 by 2 pixels gave $-0.083$ at 179 times.
+The second store gave $-0.084$ ($-0.222$ to $-0.048$) on the same recordings at 80 times.
+The medians of the other eight measures were above their limits for the three stores with slow sums and for the second store.
+We had required all nine medians to be above their limits, so none of these stores was taken further.
+
+\subsection*{Supplementary Note 2. A network fitted to one recording learned only its background}
+We also stored a recording as the weights of a small convolutional network trained to output its frames \citep{nerv}, with the noise redrawn on decoding.
+The network had 1.42 million parameters and was fitted to the Allen tuning recording, and its weights with the per-pixel noise scales were 181 times smaller than raw.
+This size left out the low-rank part of the recording that the decoder used to draw the noise, and with it the store would be about 64 times smaller than raw.
+Training stopped when the error reached 1.05 times the noise floor, which happened after 10 epochs.
+On fixed cell masks the decoded traces kept 0.3172 of the original traces' variance against a pass range of 0.95 to 1.05.
+Their inferred-event F1 score was 0.2000 against a bar of 0.5385, so the store failed before Suite2p or CaImAn were run.
+A loss weighted ten times more on the cells' pixels, stopped on their own noise floor, ended training after 14 epochs and raised the kept variance only to 0.4090, with an F1 score of 0.3256.
+In both runs the network fitted the background and the mean image before any cell activity.
+The cells' signal variance is a few percent of the photon noise in each pixel, so an error averaged over pixels cannot tell a network that learned the cells from one that did not.
+A learned store would need a loss computed on the traces the analysis reads.
+
+\subsection*{Supplementary Note 3. Recordings that count single photons}
+On the macaque tuning recording \citep{dandi000347}, which counts single photons, a store that kept the light in quarter-photon steps and redrew the detector noise on decoding reached 32 times smaller than raw.
+A store that counted every small pulse as a photon reached 96 times with the same detector noise statistics but was further from the original in Suite2p.
+A census found that 10 of the 40 test recordings and 4 of the 8 tuning recordings have so few photons per pixel that a single photon stands out from the detector noise.
+On three such tuning recordings, a photon store with separate noise histograms for dim and bright pixels kept the detector noise within about 3\% at 23 to 30 times smaller than raw, where the Anscombe codecs reached 6 to 11 times.
+On the analog two-photon tuning recordings single photons are not visible in the pixel values, and the photon randomness alone caps a store that keeps every photon at 4 to 9 times.
+
+Each simulated second recording adds a fresh draw of the fitted noise to the original, so it carries twice the original's noise variance (the fitted gain rose from 39.0 to 78.8 on the Shen recording and from 34.2 to 68.6 on the Allen recording).
+On three photon-counting fields of 33 by 46 and 25 by 46 pixels with 0.14 to 0.29 photons per pixel per frame \citep{dandi000625}, Suite2p accepted no cell on either second recording of two of the files.
+A store that kept every photon count and drew the detector values again, at 23.2 to 30.3 times smaller than raw, kept the fitted gain within 3.2\% and the per-pixel standard deviation within 0.7\% of the original.
+It still failed the Suite2p new-cell bar on all three files.
+On two of them the bar was zero new cells, which no store that keeps the signal can meet.
+We then built the second recording by binomial thinning, which splits each pixel's photon count into two independent half-recordings \citep{thinning}.
+Under this construction, the store of one half was no further from that half than the other half was on every measure with power.
+Its fixed-mask trace correlation was 0.70 to 0.81 against 0.06 to 0.10 between the halves, and its share of new Suite2p cells was 0.29 to 1.00 against 0.56 to 1.50.
+No Suite2p cell was matched in any comparison on these fields, so at 0.07 to 0.14 photons per pixel per frame the rule had no power on cell identity.
+Photon-counting recordings need a second recording built in the photon domain, and on small photon-starved fields the fair rule tests trace fidelity but not cell identity.
+
+\subsection*{Supplementary Note 4. The first run of the second store and two further codecs}
+This note is a historical reading.
+The first run of the second store on the test half used second recordings whose noise was too strong on 17 of the 40 recordings (Methods).
+The 40-times verdict in Table~\ref{tab:planned} is from that first noise and was not repeated with the corrected noise.
+Table~\ref{tab:planned} gives its result at both sizes.
+Two further programs for the verdict, each with its own matching of cells and written from the rule alone, gave the same result for every condition.
+In this run the 31 two-photon recordings read alone missed one measure at 20 times, the cells CaImAn found again (median 0.083, lower end of the interval $-0.056$).
+In the second run they met it (median 0.167, lower end 0.000).
+
+Table~\ref{tab:codecs} gives the two codecs that are not in Table 5 of the main text, read in the second run with the corrected noise.
+We had also read all four codecs with the first noise and our fit of the gain (Methods).
+With that noise the Anscombe codec missed one of the nine measures, the cells CaImAn found again (median 0.000, 95\% interval $-0.072$ to 0.063).
+Steps of half the noise met all nine, and x265 failed six of them both on the values and on their transform.
+
+The test on simulated recordings is hard on the Anscombe codec where light is scarce.
+Its steps are never finer than about a third of a photon, and in the darkest pixels they can be several times the noise of the simulated recording.
+The codec then amplifies the noise where the dark level lies near the border between two steps and removes it where the dark level lies near the middle of one.
+Below the dark level its steps are even, so this place is set by the value at which the table starts, in our runs the smallest value of the recording.
+On two validation recordings \citep{dandi000289}, in which most of the regions Suite2p accepted were single pixels and probably not neurons, the number of regions it found, accepted or not, fell from 1224 to 140 and from 702 to 88.
+The fly recordings of \citep{dandi000727} went either way, and the direction was not a property of the recording.
+In our two runs, which differ in the simulated noise, Suite2p accepted 77 and 3,234 regions after the codec on one of them, where it accepted 1,457 and 1,429 before.
+The codec is not shown to be harmless on the recordings themselves either.
+The number of regions changed by 3 and 5\% on the two validation recordings, but only 42 and 45\% of them were found again at an overlap of 0.8, and on three small tuning recordings \citep{dandi000625} it rose from 23 to 28, from 29 to 34 and from 40 to 49.
+
+\begin{table}[t]
+\caption{Historical reading: the second store on the 40 test recordings in its first run, with the noise drawn before its correction.
+Entries, limits and marks are as in Table 5 of the main text.}
+\label{tab:planned}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcrrr}
+\toprule
+Program & Measure & Used & 20 times & 40 times & Limit \\
+\midrule
+CaImAn & cells found again & 29 & 0.082 (0.000 to 0.367) & 0.000 ($-0.152$ to 0.033)* & $-0.02$ \\
+CaImAn & new cells & 29 & 0.146 (0.000 to 0.489) & 0.000 (0.000 to 0.200) & $-0.02$ \\
+CaImAn & trace correlation & 26 & 0.196 (0.135 to 0.280) & 0.168 (0.076 to 0.244) & $-0.005$ \\
+CaImAn & event F1 & 26 & 0.164 (0.125 to 0.225) & 0.144 (0.027 to 0.204) & $-0.02$ \\
+Suite2p & cells found again & 25 & 0.003 (0.000 to 0.032) & 0.000 ($-0.145$ to 0.000)* & $-0.02$ \\
+Suite2p & new cells & 25 & 0.247 (0.141 to 0.407) & 0.272 (0.206 to 0.476) & $-0.02$ \\
+Suite2p & trace correlation & 19 & 0.453 (0.377 to 0.721) & 0.321 (0.169 to 0.569) & $-0.005$ \\
+Suite2p & event F1 & 19 & 0.056 (0.016 to 0.218) & $-0.123$ ($-0.162$ to 0.054)* & $-0.02$ \\
+Same masks & trace correlation & 25 & 0.361 (0.306 to 0.813) & 0.295 (0.202 to 0.654) & $-0.005$ \\
+\midrule
+ & times smaller than raw & 40 & 20.01 & 40.03 & \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\caption{Two further codecs on the 40 test recordings, with the corrected noise.
+x265 codes the values after the Anscombe transform at the best quality that is at least 20 times smaller than raw.
+The other codec rounds every pixel in steps of half of its own noise standard deviation.
+Entries, limits and marks are as in Table 5 of the main text.}
+\label{tab:codecs}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcrrr}
+\toprule
+Program & Measure & Used & x265, transform & Steps of half the noise & Limit \\
+\midrule
+CaImAn & cells found again & 31 & 0.000 (0.000 to 0.132) & 0.250 (0.083 to 0.417) & $-0.02$ \\
+CaImAn & new cells & 31 & 0.000 ($-0.250$ to 0.028)* & 0.300 (0.090 to 0.625) & $-0.02$ \\
+CaImAn & trace correlation & 25 & 0.140 (0.076 to 0.296) & 0.208 (0.146 to 0.354) & $-0.005$ \\
+CaImAn & event F1 & 25 & 0.120 (0.029 to 0.191) & 0.314 (0.266 to 0.453) & $-0.02$ \\
+Suite2p & cells found again & 26 & 0.000 ($-0.437$ to 0.000)* & 0.378 (0.335 to 0.770) & $-0.02$ \\
+Suite2p & new cells & 26 & $-0.274$ ($-1.576$ to 0.444)* & 0.519 (0.401 to 0.844) & $-0.02$ \\
+Suite2p & trace correlation & 21 & $-0.044$ ($-0.053$ to 0.271)* & 0.639 (0.497 to 0.936) & $-0.005$ \\
+Suite2p & event F1 & 21 & $-0.310$ ($-0.889$ to 0.000)* & 0.143 (0.056 to 0.393) & $-0.02$ \\
+Same masks & trace correlation & 26 & 0.122 ($-0.003$ to 0.238) & 0.383 (0.281 to 0.919) & $-0.005$ \\
+\midrule
+ & times smaller than raw & 40 & 20.08 & 3.77 & \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[p]
+\caption{Cells accepted by the two programs on every test and validation recording, counted on the first of the two recordings the fair rule compares, with the corrected noise.
+In the run of the first store the regions that Suite2p accepted on the nine recordings of \citep{dandi000727} had a median size of two pixels.}
+\label{tab:cells}
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{0.93}
+\begin{tabular}{llrr}
+\toprule
+Dataset & Recording & Suite2p & CaImAn \\
+\midrule \multicolumn{4}{l}{Test recordings} \\
+\citep{dandi000168} & 7f\_471991\_c01 & 5 & 2 \\
+\citep{dandi000168} & 7f\_478346\_c01 & 11 & 6 \\
+\citep{dandi000168} & 8f\_471993\_c01 & 36 & 11 \\
+\citep{dandi000168} & 8f\_471994\_c01 & 2 & 2 \\
+\citep{dandi000168} & 8m\_472179\_c01 & 11 & 4 \\
+\citep{dandi000168} & 8m\_479115\_c02 & 18 & 9 \\
+\citep{dandi000168} & 8s\_472181\_c01 & 0 & 2 \\
+\citep{dandi000168} & 8s\_472182\_c01 & 2 & 3 \\
+\citep{dandi000168} & xgf\_471996\_c01 & 6 & 1 \\
+\citep{dandi000168} & xgf\_478343\_c01 & 8 & 6 \\
+\citep{dandi000454} & rbp4 & 11 & 76 \\
+\citep{dandi000454} & vpm556 & 9 & 9 \\
+\citep{dandi000727} & fly087\_20200228161226 & 1238 & 5 \\
+\citep{dandi000727} & fly089\_20200618081653 & 2554 & 1 \\
+\citep{dandi000727} & fly094\_20200620122048 & 2128 & 2 \\
+\citep{dandi000727} & fly097\_20200627113329 & 1457 & 2 \\
+\citep{dandi000727} & fly098\_20200627130208 & 1925 & 2 \\
+\citep{dandi000727} & fly099\_20200627142647 & 1657 & 1 \\
+\citep{dandi000727} & fly100\_20200702083849 & 2154 & 2 \\
+\citep{dandi000727} & fly101\_20200702100612 & 1499 & 0 \\
+\citep{dandi000727} & fly105\_20200704142706 & 1866 & 1 \\
+\citep{dandi001559} & 20250531T144231\_obj-1rr4pt0 & 0 & 8 \\
+\citep{dandi001559} & 20250531T144639\_obj-17dq2cy & 0 & 0 \\
+\citep{dandi001565} & sub-sub-01\_ses-20250831T190851 & 0 & 0 \\
+\citep{dandi001565} & sub-sub-02\_ses-20250831T190854 & 0 & 1 \\
+\citep{dandi001565} & sub-sub-03\_ses-20250831T190855 & 0 & 0 \\
+\citep{dandi001565} & sub-sub-04\_ses-20250831T190857 & 1 & 0 \\
+\citep{dandi001565} & sub-sub-05\_ses-20250831T190858 & 0 & 0 \\
+\citep{dandi001565} & sub-sub-06\_ses-20250831T190859 & 1 & 3 \\
+\citep{dandi001565} & sub-sub-07\_ses-20250831T190901 & 1 & 9 \\
+\citep{dandi001565} & sub-sub-08\_ses-20250831T190903 & 1 & 0 \\
+\citep{dandi001565} & sub-sub-09\_ses-20250831T190904 & 0 & 0 \\
+\citep{dandi001565} & sub-sub-10\_ses-20250831T190905 & 0 & 0 \\
+\citep{zenodo8176722} & q6a\_cell1 & 1 & 2 \\
+\citep{zenodo8176722} & q6a\_cell2 & 0 & 1 \\
+\citep{zenodo8176722} & q6a\_cell3 & 0 & 4 \\
+\citep{zenodo8176722} & q6a\_cell4 & 0 & 13 \\
+\citep{zenodo8176722} & q6a\_cell5 & 0 & 1 \\
+\citep{zenodo8176722} & q6a\_cell6 & 0 & 8 \\
+\citep{zenodo8176722} & somarchon & 1 & 6 \\
+\midrule \multicolumn{4}{l}{Validation recordings} \\
+\citep{dandi000223} & 2282\_k3 & 17 & 51 \\
+\citep{dandi000249} & EV06\_k1 & 86 & 92 \\
+\citep{dandi000249} & EV104\_k2 & 117 & 15 \\
+\citep{dandi000289} & 10\_k1 & 321 & 21 \\
+\citep{dandi000289} & 1\_k1 & 850 & 9 \\
+\citep{dandi000347} & 131\_k1 & 344 & 208 \\
+\citep{dandi000347} & 134\_k3 & 8 & 24 \\
+\citep{dandi000402} & 17797\_k3 & 1092 & 214 \\
+\citep{dandi000691} & 4mm\_k1 & 27 & 17 \\
+\citep{dandi000951} & 210525\_k1 & 0 & 0 \\
+\citep{dandi000951} & 210614\_k12 & 0 & 0 \\
+\citep{dandi001170} & 124\_k1 & 0 & 0 \\
+\citep{dandi001170} & 125\_k4 & 0 & 28 \\
+\citep{dandi001462} & mouse02\_k1 & 97 & 54 \\
+\citep{dandi001462} & mouse03\_k5 & 27 & 24 \\
+\citep{dandi001861} & ACC10\_k1 & 87 & 34 \\
+\citep{dandi001861} & ACC11\_k5 & 209 & 40 \\
+\citep{dandi002021} & 1019\_k1 & 57 & 142 \\
+\citep{dandi002021} & 1028\_k2 & 1 & 34 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Agreement between two simulated recordings of the same activity on the tuning half, at two limits for the mask overlap.
+The first line of each recording repeats Table~1 of the article, where a cell counts as found again from a mask overlap (IoU) of 0.8.
+The second line counts the same cells from an overlap of 0.5.
+Each entry gives the two pairs of halves.
+Cells is the number of cells the program accepted in the first half of each pair.
+Again is the share of these cells found in the second half, matched one to one with the highest overlap first, and new is the number of other cells in the second half divided by the cells of the first.
+A dash stands where the program accepted no cell in the first half.}
+\label{tab:iou}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Suite2p} & \multicolumn{3}{c}{CaImAn} \\
+Recording & Cells & Again & New & Cells & Again & New \\
+\midrule
+Allen, mouse, calcium & 95, 104 & 0.06, 0.02 & 1.04, 1.02 & 180, 183 & 0.54, 0.55 & 0.48, 0.46 \\
+\quad overlap 0.5 &  & 0.76, 0.68 & 0.35, 0.36 &  & 0.86, 0.88 & 0.17, 0.13 \\
+Shen, mouse, calcium & 33, 35 & 0.42, 0.46 & 0.58, 0.49 & 107, 113 & 0.78, 0.72 & 0.27, 0.32 \\
+\quad overlap 0.5 &  & 0.64, 0.63 & 0.36, 0.31 &  & 0.94, 0.92 & 0.10, 0.12 \\
+Shen, other file & 0, 2 & --, 0.00 & --, 0.50 & 17, 18 & 0.65, 0.56 & 0.24, 0.22 \\
+\quad overlap 0.5 &  & --, 0.00 & --, 0.50 &  & 0.76, 0.61 & 0.12, 0.17 \\
+Macaque, calcium & 16, 21 & 0.00, 0.10 & 1.06, 0.38 & 8, 10 & 0.00, 0.10 & 1.12, 0.90 \\
+\quad overlap 0.5 &  & 0.19, 0.14 & 0.88, 0.33 &  & 0.12, 0.40 & 1.00, 0.60 \\
+Fly, voltage & 71, 50 & 0.24, 0.18 & 0.76, 1.16 & 1, 2 & 1.00, 0.50 & 1.00, 0.00 \\
+\quad overlap 0.5 &  & 0.42, 0.46 & 0.58, 0.88 &  & 1.00, 0.50 & 1.00, 0.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Part of the low agreement comes from the strict match (Table~\ref{tab:iou}).
+On the test recordings where the first half has at least one accepted cell, the median share found again rose from 3.1\% at an overlap of 0.8 to 52\% at 0.5 for Suite2p (26 recordings) and from 29\% to 62.5\% for CaImAn (31 recordings), as the mean of the two pairs.
+Where it has at least ten, the share rose from 44\% to 60\% for Suite2p (14 recordings) and from 29\% to 68\% for CaImAn (3 recordings).
+Without the nine fly recordings of \citep{dandi000727} Suite2p found a median of 17\% of its cells again at 0.5 (17 recordings).
+
+\begin{table}[t]
+\caption{The fair rule with cells matched at a mask overlap of 0.5.
+Entries are the median difference between a store and a second recording with its 95\% interval, positive when the store is closer to the original.
+The limit is $-0.02$ in all four measures, and an asterisk marks an interval that reaches below it.
+The other five measures of the rule do not depend on this overlap.
+This reading was not planned.}
+\label{tab:half}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Suite2p} & \multicolumn{2}{c}{CaImAn} \\
+ & Cells found again & New cells & Cells found again & New cells \\
+\midrule
+\multicolumn{5}{l}{40 test recordings} \\
+Second store, 20 times & 0.000 ($-0.024$ to 0.021)* & 0.253 (0.101 to 0.444) & 0.000 ($-0.083$ to 0.112)* & 0.167 (0.020 to 0.250) \\
+Second store, 10 times & 0.096 (0.000 to 0.201) & 0.245 (0.210 to 0.443) & 0.000 ($-0.083$ to 0.052)* & 0.125 (0.000 to 0.250) \\
+Anscombe codec & 0.096 (0.000 to 0.408) & 0.287 (0.089 to 0.540) & 0.000 ($-0.100$ to 0.000)* & 0.000 ($-0.083$ to 0.136)* \\
+Steps of half the noise & 0.294 (0.244 to 0.495) & 0.394 (0.299 to 0.581) & 0.000 (0.000 to 0.138) & 0.125 (0.000 to 0.250) \\
+x265 on the values & 0.000 ($-0.577$ to 0.106)* & $-0.601$ ($-2.500$ to 0.333)* & $-0.083$ ($-0.167$ to 0.000)* & $-0.250$ ($-0.715$ to $-0.094$)* \\
+x265 on the transform & $-0.028$ ($-0.577$ to 0.033)* & $-0.101$ ($-1.583$ to 0.343)* & 0.000 ($-0.083$ to 0.151)* & 0.000 ($-0.125$ to 0.059)* \\
+\midrule
+\multicolumn{5}{l}{19 validation recordings} \\
+Second store, 20 times & 0.052 (0.010 to 0.085) & 0.176 (0.083 to 0.397) & 0.024 ($-0.006$ to 0.118) & 0.082 (0.038 to 0.124) \\
+Second store, 40 times & $-0.077$ ($-0.160$ to 0.000)* & 0.197 (0.030 to 0.404) & $-0.039$ ($-0.064$ to $-0.002$)* & 0.088 (0.000 to 0.176) \\
+Second store, 80 times & $-0.151$ ($-0.229$ to $-0.046$)* & 0.255 (0.000 to 0.476) & $-0.110$ ($-0.168$ to $-0.033$)* & 0.164 (0.014 to 0.236) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\caption{How often a second recording itself meets the fair rule.
+The low share of draws in which all nine measures held is low power of the rule at equality.
+In each of 2,000 draws the store was replaced by one of the two second recordings, chosen by chance for each recording and program, and judged against the mean of both.
+Entries are the share of draws in which a measure held.
+A recording in which only one of the two is defined counts as no difference, the kindest choice.
+With such recordings left out, all nine measures held in 0, 0, 5 and 1 of the 2,000 draws, in the order of the columns.
+Second recordings from two new noise draws on the validation recordings, judged against the mean of these two, held all nine measures in none of 2,000 draws at either overlap, and neither did these two against the mean of the new ones.
+This reading was not planned.}
+\label{tab:null}
+\begin{tabular}{llrrrr}
+\toprule
+ & & \multicolumn{2}{c}{40 test recordings} & \multicolumn{2}{c}{19 validation recordings} \\
+Program & Measure & 0.8 & 0.5 & 0.8 & 0.5 \\
+\midrule
+Suite2p & cells found again & 1.00 & 0.79 & 1.00 & 0.77 \\
+Suite2p & new cells & 0.21 & 0.20 & 0.19 & 0.19 \\
+Suite2p & trace correlation & 0.91 & 0.91 & 0.66 & 0.66 \\
+Suite2p & event F1 & 1.00 & 1.00 & 0.85 & 0.85 \\
+CaImAn & cells found again & 0.75 & 0.60 & 0.76 & 0.61 \\
+CaImAn & new cells & 0.49 & 0.41 & 0.15 & 0.15 \\
+CaImAn & trace correlation & 0.32 & 0.32 & 0.89 & 0.89 \\
+CaImAn & event F1 & 0.89 & 0.89 & 1.00 & 1.00 \\
+Fixed masks & trace correlation & 0.52 & 0.52 & 0.99 & 0.99 \\
+\midrule
+All nine & & 39 of 2,000 & 21 of 2,000 & 15 of 2,000 & 2 of 2,000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Supplementary Note 5. Second recordings from a second detector}
+The seven recordings show mouse neurons with GCaMP6f at 30 frames per second in frames of 490 by 490 pixels, and a beam splitter sent 10\% of the light to one detector and 90\% to the other \citep{deepcadrt,zenodo6321543}.
+We took every third of the first 3,000 frames.
+The recording with less light was the original and went through the same steps as the test recordings.
+To obtain a second recording, the movie of the other detector was brought to the brightness of the original with one gain and one offset, and noise was drawn until every pixel had twice the noise variance of the original, as the simulated ones have.
+Its activity therefore comes from another detector, but 93 to 95\% of its noise is drawn, and it is only partly real.
+The mean pictures of the two detectors correlated at 0.963 to 0.985 after this step, and their noise at $-0.02$ to $-0.03$.
+The rule for this comparison was written before any frame was analysed.
+A median below the limit of a measure in the first column of Table~\ref{tab:real} means that the simulated second recording is too lenient there.
+This happened for the new cells of CaImAn.
+
+\begin{table}[h]
+\caption{Simulated and partly real second recordings, and the second store at 20 times smaller than raw, on seven recordings.
+Entries are medians of the differences over the recordings with 95\% bootstrap intervals, signed so that higher means closer to the original.
+The limit is $-0.02$, and $-0.005$ for the correlations.}
+\label{tab:real}
+\begin{tabular}{llll}
+\toprule
+Program & Measure & Simulated less real & Store less real \\
+\midrule
+Suite2p & cells found again & 0.166 [0.050, 0.357] & 0.561 [0.012, 0.680] \\
+Suite2p & new cells & 0.129 [$-0.029$, 0.186] & 0.180 [0.112, 0.573] \\
+Suite2p & trace correlation & 0.039 [$-0.015$, 0.050] & 0.141 [0.108, 0.193] \\
+Suite2p & event F1 & 0.061 [0.015, 0.089] & 0.174 [0.123, 0.203] \\
+CaImAn & cells found again & 0.100 [0.068, 0.174] & 0.183 [0.148, 0.234] \\
+CaImAn & new cells & $-0.200$ [$-0.287$, $-0.126$] & 0.084 [$-0.008$, 0.158] \\
+CaImAn & trace correlation & 0.018 [0.008, 0.043] & 0.264 [0.200, 0.289] \\
+CaImAn & event F1 & 0.059 [0.041, 0.075] & 0.155 [0.114, 0.161] \\
+Fixed masks & trace correlation & 0.020 [0.012, 0.041] & 0.069 [0.041, 0.183] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Supplementary Table S9. Construction of every recording}
+Table~\ref{tab:recordings} lists every recording of the benchmark file \texttt{recordings.tsv}.
+The series is the path read in the NWB file, or the TIFF path when the source is a TIFF.
+A dash means that the whole frame was kept.
+The plane field is the one in that file, and the reader uses the number after the colon as the plane index on the named axis.
+The frame step is how many source frames make one kept frame, and frames kept is the length of the array that was stored.
+Frames were taken from the first frame on.
+
+\begin{landscape}
+{\tiny
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{1.6cm}p{5.4cm}p{1.8cm}p{8.6cm}p{1.3cm}rp{1.2cm}@{}}
+\caption{Dataset, series, plane kept, frame step and frames kept of every recording.}
+\label{tab:recordings}\\
+\toprule
+Half & Recording & Dataset & Series & Plane & Step & Frames \\
+\midrule
+\endfirsthead
+\toprule
+Half & Recording & Dataset & Series & Plane & Step & Frames \\
+\midrule
+\endhead
+dev & d000347\_132\_003200 & dandi000347 & acquisition/raw data/data & -- & 1 & 1000 \\
+dev & d000566\_fly01 & dandi000566 & acquisition/TwoPhotonSeries/data & -- & 1 & 7308 \\
+dev & d000625\_tg19\_21322 & dandi000625 & acquisition/TwoPhotonSeries2/data & -- & 1 & 3944 \\
+dev & d000625\_tg19\_21324 & dandi000625 & acquisition/TwoPhotonSeries2/data & -- & 1 & 3945 \\
+dev & d000625\_tg19\_21333 & dandi000625 & acquisition/TwoPhotonSeries2/data & -- & 1 & 5211 \\
+dev & d000728\_509522931 & dandi000728 & acquisition/MotionCorrectedTwoPhotonSeries/data & -- & 1 & 1000 \\
+dev & d001430\_m001\_obj-43j6c1 & dandi001430 & acquisition/TwoPhotonSeries/data & -- & 1 & 1803 \\
+dev & d001430\_m001\_ophys & dandi001430 & acquisition/TwoPhotonSeries/data & -- & 1 & 1823 \\
+test & d000168\_xgf\_471996\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_xgf\_478343\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_7f\_471991\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_7f\_478346\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_8f\_471993\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_8f\_471994\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_8m\_472179\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_8m\_479115\_c02 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_8s\_472181\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000168\_8s\_472182\_c01 & dandi000168 & acquisition/Registered movie 0/data & -- & 1 & 1000 \\
+test & d000454\_rbp4 & dandi000454 & acquisition/TwoPhotonSeries/data & -- & 1 & 800 \\
+test & d000454\_vpm556 & dandi000454 & acquisition/TwoPhotonSeries/data & -- & 1 & 14873 \\
+test & d000727\_fly087\_20200228161226 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly089\_20200618081653 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly094\_20200620122048 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly097\_20200627113329 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly098\_20200627130208 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly099\_20200627142647 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly100\_20200702083849 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly101\_20200702100612 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d000727\_fly105\_20200704142706 & dandi000727 & acquisition/TwoPhotonSeriesFunctionalGreen/data & last:24 & 1 & 1000 \\
+test & d001559\_20250531T144231\_obj-1rr4pt0 & dandi001559 & acquisition/TwoPhotonSeriesChannel4/data & -- & 1 & 480 \\
+test & d001559\_20250531T144639\_obj-17dq2cy & dandi001559 & acquisition/TwoPhotonSeriesChannel4/data & -- & 1 & 480 \\
+test & d001565/sub-sub-01\_ses-20250831T190851 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2353 \\
+test & d001565/sub-sub-02\_ses-20250831T190854 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 1950 \\
+test & d001565/sub-sub-03\_ses-20250831T190855 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2342 \\
+test & d001565/sub-sub-04\_ses-20250831T190857 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2280 \\
+test & d001565/sub-sub-05\_ses-20250831T190858 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2279 \\
+test & d001565/sub-sub-06\_ses-20250831T190859 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2275 \\
+test & d001565/sub-sub-07\_ses-20250831T190901 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2275 \\
+test & d001565/sub-sub-08\_ses-20250831T190903 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2275 \\
+test & d001565/sub-sub-09\_ses-20250831T190904 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2275 \\
+test & d001565/sub-sub-10\_ses-20250831T190905 & dandi001565 & acquisition/TwoPhotonSeriesGCaMP/data & -- & 1 & 2275 \\
+test & z8176722\_q6a\_cell1 & zenodo8176722 & Q6a\_Cell1/dat.tif & -- & 1 & 11957 \\
+test & z8176722\_q6a\_cell2 & zenodo8176722 & Q6a\_Cell2/dat.tif & -- & 1 & 4982 \\
+test & z8176722\_q6a\_cell3 & zenodo8176722 & Q6a\_Cell3/dat.tif & -- & 1 & 9868 \\
+test & z8176722\_q6a\_cell4 & zenodo8176722 & Q6a\_Cell4/dat.tif & -- & 1 & 4982 \\
+test & z8176722\_q6a\_cell5 & zenodo8176722 & Q6a\_Cell5/dat.tif & -- & 1 & 4982 \\
+test & z8176722\_q6a\_cell6 & zenodo8176722 & Q6a\_Cell6/dat.tif & -- & 1 & 4982 \\
+test & z8176722\_somarchon & zenodo8176722 & SomArchon.tif & -- & 1 & 10000 \\
+validation & d000223\_2282\_k3 & dandi000223 & acquisition/TwoPhotonSeries/data & -- & 3 & 600 \\
+validation & d000249\_EV06\_k1 & dandi000249 & acquisition/TwoPhotonSeries/data & -- & 1 & 1000 \\
+validation & d000249\_EV104\_k2 & dandi000249 & acquisition/TwoPhotonSeries/data & -- & 2 & 725 \\
+validation & d000289\_10\_k1 & dandi000289 & acquisition/TwoPhotonSeries/data & first:7 & 1 & 1000 \\
+validation & d000289\_1\_k1 & dandi000289 & acquisition/TwoPhotonSeries/data & first:6 & 1 & 1000 \\
+validation & d000347\_131\_k1 & dandi000347 & acquisition/raw data/data & -- & 1 & 1000 \\
+validation & d000347\_134\_k3 & dandi000347 & acquisition/raw data/data & -- & 3 & 1000 \\
+validation & d000402\_17797\_k3 & dandi000402 & acquisition/TwoPhotonSeries1/data & -- & 3 & 1000 \\
+validation & d000691\_4mm\_k1 & dandi000691 & acquisition/TwoPhotonSeries/data & -- & 1 & 546 \\
+validation & d000951\_210525\_k1 & dandi000951 & acquisition/TwoPhotonSeries/data & -- & 1 & 1000 \\
+validation & d000951\_210614\_k12 & dandi000951 & acquisition/TwoPhotonSeries/data & -- & 12 & 1000 \\
+validation & d001170\_124\_k1 & dandi001170 & acquisition/two\_photon\_series\_FOV1\_channel1/data & -- & 1 & 1000 \\
+validation & d001170\_125\_k4 & dandi001170 & acquisition/two\_photon\_series\_FOV1\_channel1/data & -- & 4 & 1000 \\
+validation & d001462\_mouse02\_k1 & dandi001462 & acquisition/TwoPhotonSeries/data & -- & 1 & 1000 \\
+validation & d001462\_mouse03\_k5 & dandi001462 & acquisition/TwoPhotonSeries/data & -- & 5 & 1000 \\
+validation & d001861\_ACC10\_k1 & dandi001861 & acquisition/OnePhotonSeries/data & -- & 1 & 1000 \\
+validation & d001861\_ACC11\_k5 & dandi001861 & acquisition/OnePhotonSeries/data & -- & 5 & 1000 \\
+validation & d002021\_1019\_k1 & dandi002021 & acquisition/TwoPhotonSeries/data & -- & 1 & 1000 \\
+validation & d002021\_1028\_k2 & dandi002021 & acquisition/TwoPhotonSeries/data & -- & 2 & 750 \\
+\bottomrule
+\end{longtable}}
+\end{landscape}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}

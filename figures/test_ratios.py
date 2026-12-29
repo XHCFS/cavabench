@@ -6,7 +6,7 @@ import sys
 import tempfile
 import numpy as np
 from common import NINE, gate, table, verdict
-from ratios import EXACT, STORES, draw
+from ratios import EXACT, LOSSY, STORES, draw
 
 # ten of forty recordings are stored with loss and lose cells
 # all forty pass by their medians, so only the ten alone can show it
@@ -28,6 +28,7 @@ with tempfile.TemporaryDirectory() as d:
         sys.exit(f"{name} went unseen")
 
 baselines, *stores = sys.argv[1:]
+stores, codecs = stores[:4], stores[4:]
 fig = draw(*sys.argv[1:])
 ax = fig.axes[0]
 drawn, middle = {}, {}
@@ -48,11 +49,14 @@ for store, r, m in zip(STORES, stores[::2], stores[1::2]):
     if store in middle:
         assert abs(middle[store] - gate(m, r)[1]) < 5.1e-3, store
         assert f"{'passes' if verdict(m, r) else 'fails'} the\nfair rule" in text, store
+for d in codecs:
+    for codec, (folder, _, file) in LOSSY.items():
+        want[codec] = [float(row[1]) for row in table(pathlib.Path(d, folder, file))]
 for codec, values in want.items():
     if codec in STORES and codec not in middle:
         assert not drawn.get(codec), codec
         continue
     assert sorted(values) == sorted(drawn[codec]) and middle[codec] == np.median(values), codec
-    assert len(values) == test or f"{len(values)} of {test}\nfiles exact" in text, codec
+    assert codec in LOSSY or len(values) == test or f"{len(values)} of {test}\nfiles exact" in text, codec
     assert f"{np.median(values):.3g}" in text, codec
     print(f"ratios: {codec} {len(values)} recordings, median {middle[codec]:.4g}")

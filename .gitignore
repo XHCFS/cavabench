@@ -5,5 +5,6 @@ __pycache__/
 /tool/
 /analysis/nbl
 /results/tables.tex
-/paper/main.pdf
+/paper/manuscript.pdf
+/paper/supplementary.pdf
 /paper/figs/*.png
