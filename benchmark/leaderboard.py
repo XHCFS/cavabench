@@ -47,7 +47,8 @@ def lossy():
     yield "first store, cells only (not a file format), first noise", R / "historical/first/m.tsv", R / "historical/first/r_full.tsv"
     # 40 times failed with the first noise and was not run again
     yield "secondtake at 40 times, first noise", R / "historical/look/m_N40.tsv", R / "historical/look/r_N40.tsv"
-    for m in *sorted(R.glob("look_corrected/m_N*.tsv")), *sorted(R.glob("codecs/*/m_N*.tsv")):
+    # pmd is a supplement reading, not a leaderboard codec
+    for m in *sorted(R.glob("look_corrected/m_N*.tsv")), *(m for m in sorted(R.glob("codecs/*/m_N*.tsv")) if m.parent.name != "pmd"):
         name = "secondtake" if m.parent.name == "look_corrected" else LOSSY.get(m.parent.name, m.parent.name)
         yield name + (f" at {m.stem[3:]} times" if m.stem != "m_N1" else ""), m, m.with_name(m.name.replace("m_", "r_"))
 
