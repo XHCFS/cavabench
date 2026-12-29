@@ -24,6 +24,7 @@ archived sources in `paper/` through S9.
 | S7 · repeat substitutions | `supplement/null.txt`, “one pair undefined, counts as 0” rows. Caption uses `supplement/draws/` and `supplement/c119.log` | `tab:null` |
 | S8 · two detectors | `supplement/detectors/z*.log`, `supplement/detectors/read.txt`, first two comparisons in `supplement/c119.log` | `tab:real` |
 | S9 · construction of all 67 recordings | `../benchmark/recordings.tsv` supplies half, name, dataset, series (or TIFF path), plane, frame step and frames kept | `tab:recordings` |
+| S10 · PMD | `codecs/pmd/{m,r}_N{30,31,32}.tsv`, `codecs/pmd/read.txt`, `codecs/pmd/names.txt`, `codecs/pmd/logs/`. Scripts in `../analysis/supplement/pmd/`, and the analysis scripts already in `analysis/` whose hashes are in `pmd40.sha256` | `read.txt` |
 
 The six PDFs live in `paper/figs/`. The plot scripts share
 `figures/common.py` and `figures/labs.tsv`. Each target runs the
@@ -60,6 +61,13 @@ They read the S6 comparisons, run the S7 simulation, and read S8, the JPEG XL
 speed experiment and the new validation draws respectively. For S8 the
 calibration criterion uses the median and the store uses the lower bound.
 The simulation files use Python 3.13 as in the lab.
+
+Table S10 is the reading in `codecs/pmd/read.txt`. The archived sources in
+`paper/` stop at S9, so `make tables` does not print S10. The lossy speed
+of the Allen tuning recording is `supplement/speed/lossy/allen.txt`, the
+three runs behind the medians 13.6 and 56.3 million pixels a second and
+the peak of 116 MB. `supplement/speed/lossy/allen.sh` repeats the command
+of that run.
 
 With the two imaging environments and codec built as in the README,
 `make look` runs the corrected 20× and 10× test. Use
