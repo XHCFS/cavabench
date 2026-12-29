@@ -1,0 +1,9 @@
+load 0.33
+/home/lab/work/data/bench/dev/d000728_509522931.npy ratio=20.005 bits=0.800 size=26207907 lossy enc=19.7s 13.3Mpx/s peak=116MB
+/home/lab/tmp/h2v/a.nbl dec=4.5s 58.6Mpx/s peak=62MB
+load 0.66
+/home/lab/work/data/bench/dev/d000728_509522931.npy ratio=20.005 bits=0.800 size=26207907 lossy enc=19.2s 13.6Mpx/s peak=114MB
+/home/lab/tmp/h2v/a.nbl dec=4.7s 56.3Mpx/s peak=61MB
+load 0.98
+/home/lab/work/data/bench/dev/d000728_509522931.npy ratio=20.005 bits=0.800 size=26207907 lossy enc=19.2s 13.6Mpx/s peak=115MB
+/home/lab/tmp/h2v/a.nbl dec=4.9s 53.7Mpx/s peak=61MB
