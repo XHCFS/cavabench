@@ -1,0 +1,4 @@
+/content/w/shen_P2.npy 512x128 frames=1803 components=150 accepted=101 mask_mean/frame_mean=1.319 time=265s peak=2110MB
+/content/w/allen_P2.npy 512x512 frames=1000 components=694 accepted=167 mask_mean/frame_mean=1.126 time=582s peak=3746MB
+shen P2 cells A=103 B=101 matched=0.7864 new=0.1942 corr median=0.9865 p2=0.9339 min=0.8721 event_f1 median=0.8675 p2=0.6527
+allen P2 cells A=174 B=167 matched=0.5057 new=0.4540 corr median=0.9670 p2=0.8178 min=0.7889 event_f1 median=0.8411 p2=0.5546

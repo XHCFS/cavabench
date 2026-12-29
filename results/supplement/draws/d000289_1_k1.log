@@ -1,0 +1,111 @@
+/kaggle/input/datasets/<account>/lab96-v101-4/d000289_1_k1.npy seed=13 W=0 gain=943.554->1862.205 corr_x=0.002->0.001 corr_y=0.043->0.043 pix_sd_ratio_median=1.4134 common=0.0000 peak=253MB
+/kaggle/input/datasets/<account>/lab96-v101-4/d000289_1_k1.npy seed=-13 W=0 gain=943.554->1843.327 corr_x=0.002->0.001 corr_y=0.043->0.043 pix_sd_ratio_median=1.4134 common=0.0000 peak=253MB
+step twin_noise.py d000289_1_k1.npy A1.npy peak MB 253 s 16
+step twin_noise.py d000289_1_k1.npy A2.npy peak MB 253 s 16
+/kaggle/input/datasets/<account>/lab96-v101-4/d000289_1_k1.npy seed=14 W=0 gain=943.554->1858.481 corr_x=0.002->0.001 corr_y=0.043->0.043 pix_sd_ratio_median=1.4133 common=0.0000 peak=254MB
+step twin_noise.py d000289_1_k1.npy B1.npy peak MB 254 s 13
+/kaggle/input/datasets/<account>/lab96-v101-4/d000289_1_k1.npy seed=-14 W=0 gain=943.554->1857.658 corr_x=0.002->0.001 corr_y=0.043->0.043 pix_sd_ratio_median=1.4132 common=0.0000 peak=253MB
+step twin_noise.py d000289_1_k1.npy B2.npy peak MB 253 s 13
+halves A1 A2 1: +0.001 [-0.042 +0.044] | 4: +0.001 [-0.057 +0.062] | 8: +0.003 [-0.057 +0.064] | 16: +0.009 [-0.046 +0.085]
+step halves.py A1.npy A2.npy peak MB 195 s 2
+halves B1 B2 1: +0.001 [-0.042 +0.045] | 4: +0.002 [-0.062 +0.061] | 8: +0.001 [-0.056 +0.072] | 16: +0.014 [-0.058 +0.081]
+step halves.py B1.npy B2.npy peak MB 195 s 2
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 256x128 frames=1000 rois=1226 iscell=840 time=18s peak=943MB
+crop y0=0 x0=0 256x128 frames=1000 rois=1249 iscell=851 time=18s peak=944MB
+step s2p_run.py A1.npy sA1 peak MB 944 s 30
+step s2p_run.py A2.npy sA2 peak MB 943 s 30
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 256x128 frames=1000 rois=1222 iscell=820 time=16s peak=942MB
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 256x128 frames=1000 rois=1238 iscell=847 time=17s peak=945MB
+step s2p_run.py B1.npy sB1 peak MB 942 s 28
+step s2p_run.py B2.npy sB2 peak MB 945 s 29
+A1.npy ratio=1.592 bits=10.048 size=41157112 nb=1 enc=3.4s 9.7Mpx/s peak=13MB
+step A1.npy A1.nbc peak MB 13 s 3
+A1.nbc dec=3.4s 9.7Mpx/s peak=13MB
+step -d A1.nbc A1.back peak MB 13 s 3
+A1.npy ratio=20.013 bits=0.799 size=3274668 lossy enc=6.9s 4.8Mpx/s peak=30MB
+N20.nbl dec=1.0s 34.4Mpx/s peak=30MB
+the counted size 20.013021167336657
+step one.py A1.npy N20.npy peak MB 30 s 8
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 256x128 frames=1000 rois=853 iscell=597 time=11s peak=942MB
+step s2p_run.py N20.npy sN20 peak MB 942 s 20
+ratio N20 20.013021167336657
+ratio exact 1.5923371882847368
+4d1d5e020870e0e7088e7cf241670f03d37fc10df7d1fa069997a340e5608dd0  A1.npy
+aadd93b53749bb93247bd4487f672d976d0ceca4f485fdc65cd23cd348d2e165  N20.npy
+noise N20 gain=1862.205->1753.192 pix_sd_ratio_median=0.9986
+s2p N20 cells A=851 B=597 matched=0.3913 new=0.3102 pairs=399 corr median=0.7794 p2=0.3309 min=0.0233 event_f1 median=1.0000 p2=0.2843
+cm N20 cells A=10 B=9 matched=0.2000 new=0.7000 pairs=6 corr median=0.9127 p2=0.8322 min=0.8262 event_f1 median=0.7548 p2=0.5957
+fm N20 cells=851 corr median=0.7823 p2=0.7466 bin4 median=0.8895 p2=0.8570 ceil median=0.0043 p2=-0.0508 bin4 median=0.0106 p2=-0.1924 ceil2 median=0.0051 p2=-0.0689 bin4 median=0.0107 p2=-0.2009 tkept median=0.4663 p98=0.5722 tvar=1.0759
+truth N20 cells=851 corr median=0.1456 p2=0.0674 bin4 median=0.0711 p2=-0.0468 ceil median=-0.0023 p2=-0.0557 bin4 median=-0.0089 p2=-0.2153 ceil2 median=-0.0025 p2=-0.0772 bin4 median=-0.0068 p2=-0.2226 tkept median=-0.7199 p98=-0.3966 tvar=1.0801 k1=0.6728 k4=0.8478 k16=0.8839 truth median=0.8125 p98=0.9553
+s2p A2 cells A=851 B=840 matched=0.3890 new=0.5981 pairs=410 corr median=0.0131 p2=-0.0509 min=-0.0705 event_f1 median=1.0000 p2=0.2306
+cm A2 cells A=10 B=15 matched=0.0000 new=1.5000 pairs=4 corr median=0.6435 p2=0.4253 min=0.4125 event_f1 median=0.5192 p2=0.4747
+fm A2 cells=851 corr median=0.0100 p2=-0.0501 bin4 median=0.0168 p2=-0.0919 ceil median=0.0043 p2=-0.0508 bin4 median=0.0106 p2=-0.1924 ceil2 median=0.0051 p2=-0.0689 bin4 median=0.0107 p2=-0.2009 tkept median=-0.9541 p98=-0.5606 tvar=0.9928
+s2p B2 cells A=820 B=847 matched=0.3951 new=0.6378 pairs=406 corr median=0.0114 p2=-0.0436 min=-0.0671 event_f1 median=1.0000 p2=0.2536
+cm B2 cells A=9 B=13 matched=0.1111 new=1.3333 pairs=3 corr median=0.6948 p2=0.4111 min=0.3993 event_f1 median=0.6122 p2=0.5157
+fm B2 cells=820 corr median=0.0090 p2=-0.0464 bin4 median=0.0142 p2=-0.0891 ceil median=0.0027 p2=-0.0490 bin4 median=0.0031 p2=-0.1951 ceil2 median=0.0052 p2=-0.0723 bin4 median=0.0058 p2=-0.1972 tkept median=-0.9603 p98=-0.5283 tvar=0.9938
+PIPE_DONE

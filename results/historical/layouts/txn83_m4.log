@@ -1,0 +1,25 @@
+M4.npy out b 3 side 4 R px 24130 (0.368 of frame) blocks 2028 ring px 3182 noise gain median 1.013 diff bytes 2441712 peak 553MB
+dq4.zst bytes 472982 ratio 17.03
+gain=78.752->79.163 pix_sd_ratio_median=0.9979
+A1-M4 cells=42 corr median=0.9895 p2=0.8879 bin4 median=0.9972 p2=0.9596 ceil median=0.7575 p2=0.4433 bin4 median=0.9230 p2=0.7425 ceil2 median=0.7842 p2=0.4702 bin4 median=0.9319 p2=0.7550 tkept median=0.9157 p98=0.9980 tvar=1.0051
+/home/lab/tmp/c70/shen2/A1.npy cells=42 A2 f1=0.6413 k1=-1.000
+M4.npy D f1=0.8534 k1=0.970
+peak=795MB
+2ace2a9228fdfb5ee3f50dc341de03b321b27ac505d3244811cb06577c1d378f  M4.npy
+shen2 M4 crop y0=0 x0=0 512x128 frames=1803 rois=392 iscell=33 time=8s peak=1301MB
+cells A=33 B=33 matched=0.4545 new=0.5455 corr median=0.9733 p2=0.9019 min=0.8906 event_f1 median=0.7917 p2=0.6586
+sM4 best_iou median 0.830 p25 0.757 frac>=0.8 0.576 frac>=0.5 1.000 size A 89 B 73 extra/|A| median 0.06 missing/|A| 0.12 extra in ring 1.00
+shen2 DONE 10:03
+M4.npy out b 10 side 4 R px 223645 (0.853 of frame) blocks 15063 ring px 9051 noise gain median 1.010 diff bytes 3042726 peak 1789MB
+dq4.zst bytes 654461 ratio 34.54
+gain=68.544->68.690 pix_sd_ratio_median=0.9990
+A1-M4 cells=131 corr median=0.9737 p2=0.7115 bin4 median=0.9912 p2=0.8699 ceil median=0.7187 p2=0.3837 bin4 median=0.9086 p2=0.7057 ceil2 median=0.7333 p2=0.3858 bin4 median=0.9130 p2=0.7107 tkept median=0.7711 p98=0.9862 tvar=0.9961
+/home/lab/tmp/c70/allen512/A1.npy cells=131 A2 f1=0.5385 k1=-1.000
+M4.npy D f1=0.7778 k1=0.897
+peak=1054MB
+5513f9ac5102d2e2d8800ee8e5dbc99214594d1a4c31a86968138426f393d150  M4.npy
+allen512 M4 crop y0=0 x0=0 512x512 frames=1000 rois=171 iscell=95 time=9s peak=1932MB
+cells A=96 B=95 matched=0.3750 new=0.6146 corr median=0.9480 p2=0.8652 min=0.7482 event_f1 median=0.7732 p2=0.3532
+sM4 best_iou median 0.770 p25 0.698 frac>=0.8 0.417 frac>=0.5 0.938 size A 62 B 70 extra/|A| median 0.02 missing/|A| 0.18 extra in ring 1.00
+allen512 DONE 10:04
+TXN4_DONE

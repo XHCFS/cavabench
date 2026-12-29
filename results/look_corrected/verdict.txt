@@ -1,0 +1,79 @@
+noise in common, lowest: -0.032 in d000727_fly105_20200704142706
+
+N20
+cm corr files 25 left out 15 median d +0.1927 [+0.0920, +0.2749] floor -0.005 pass
+cm f1 files 25 left out 15 median d +0.1772 [+0.1510, +0.2494] floor -0.02 pass
+cm matched files 31 left out 9 median d +0.0000 [+0.0000, +0.2500] floor -0.02 pass
+cm new files 31 left out 9 median d +0.2500 [+0.1042, +0.4243] floor -0.02 pass
+fm fm files 26 left out 14 median d +0.3308 [+0.2497, +0.8243] floor -0.005 pass
+s2p corr files 21 left out 19 median d +0.5040 [+0.3512, +0.7231] floor -0.005 pass
+s2p f1 files 21 left out 19 median d +0.0454 [+0.0000, +0.1781] floor -0.02 pass
+s2p matched files 26 left out 14 median d +0.0019 [+0.0000, +0.1033] floor -0.02 pass
+s2p new files 26 left out 14 median d +0.3048 [+0.1435, +0.4929] floor -0.02 pass
+ratio files 40 median 20.01x [20.01, 20.01] bar 20x pass
+GATE3B PASS
+
+N10
+cm corr files 25 left out 15 median d +0.2020 [+0.0947, +0.3308] floor -0.005 pass
+cm f1 files 25 left out 15 median d +0.2368 [+0.2118, +0.3569] floor -0.02 pass
+cm matched files 31 left out 9 median d +0.0972 [+0.0000, +0.2500] floor -0.02 pass
+cm new files 31 left out 9 median d +0.2587 [+0.1666, +0.3750] floor -0.02 pass
+fm fm files 26 left out 14 median d +0.3742 [+0.2737, +0.9040] floor -0.005 pass
+s2p corr files 21 left out 19 median d +0.5772 [+0.4413, +0.8681] floor -0.005 pass
+s2p f1 files 21 left out 19 median d +0.1225 [+0.0556, +0.2712] floor -0.02 pass
+s2p matched files 26 left out 14 median d +0.1528 [+0.0364, +0.3524] floor -0.02 pass
+s2p new files 26 left out 14 median d +0.4201 [+0.2544, +0.6932] floor -0.02 pass
+ratio files 40 median 10.00x [10.00, 10.00] bar 10x pass
+GATE3B PASS
+
+N2
+cm corr files 25 left out 15 median d +0.2085 [+0.0927, +0.3545] floor -0.005 pass
+cm f1 files 25 left out 15 median d +0.2721 [+0.2166, +0.3988] floor -0.02 pass
+cm matched files 31 left out 9 median d +0.0000 [+0.0000, +0.0979] floor -0.02 pass
+cm new files 31 left out 9 median d +0.1250 [+0.0000, +0.3333] floor -0.02 pass
+fm fm files 26 left out 14 median d +0.3481 [+0.2451, +0.4820] floor -0.005 pass
+s2p corr files 21 left out 19 median d +0.5242 [+0.3930, +0.5702] floor -0.005 pass
+s2p f1 files 21 left out 19 median d +0.0986 [+0.0000, +0.5063] floor -0.02 pass
+s2p matched files 26 left out 14 median d +0.0053 [-0.0136, +0.5834] floor -0.02 pass
+s2p new files 26 left out 14 median d +0.4747 [+0.1111, +0.8750] floor -0.02 pass
+ratio files 40 median 4.46x [4.02, 5.02] bar 1x pass
+GATE3B PASS
+
+N3
+cm corr files 25 left out 15 median d +0.2081 [+0.1461, +0.3543] floor -0.005 pass
+cm f1 files 25 left out 15 median d +0.3144 [+0.2660, +0.4525] floor -0.02 pass
+cm matched files 31 left out 9 median d +0.2500 [+0.0833, +0.4167] floor -0.02 pass
+cm new files 31 left out 9 median d +0.3000 [+0.0903, +0.6250] floor -0.02 pass
+fm fm files 26 left out 14 median d +0.3831 [+0.2809, +0.9191] floor -0.005 pass
+s2p corr files 21 left out 19 median d +0.6385 [+0.4969, +0.9361] floor -0.005 pass
+s2p f1 files 21 left out 19 median d +0.1429 [+0.0556, +0.3927] floor -0.02 pass
+s2p matched files 26 left out 14 median d +0.3784 [+0.3354, +0.7699] floor -0.02 pass
+s2p new files 26 left out 14 median d +0.5193 [+0.4009, +0.8438] floor -0.02 pass
+ratio files 40 median 3.77x [3.71, 3.78] bar 1x pass
+GATE3B PASS
+
+N20.0
+cm corr files 25 left out 15 median d +0.1398 [+0.0759, +0.2962] floor -0.005 pass
+cm f1 files 25 left out 15 median d +0.1200 [+0.0286, +0.1912] floor -0.02 pass
+cm matched files 31 left out 9 median d +0.0000 [+0.0000, +0.1316] floor -0.02 pass
+cm new files 31 left out 9 median d +0.0000 [-0.2500, +0.0279] floor -0.02 FAIL
+fm fm files 26 left out 14 median d +0.1223 [-0.0029, +0.2377] floor -0.005 pass
+s2p corr files 21 left out 19 median d -0.0445 [-0.0535, +0.2711] floor -0.005 FAIL
+s2p f1 files 21 left out 19 median d -0.3102 [-0.8889, +0.0000] floor -0.02 FAIL
+s2p matched files 26 left out 14 median d +0.0000 [-0.4374, +0.0000] floor -0.02 FAIL
+s2p new files 26 left out 14 median d -0.2737 [-1.5764, +0.4435] floor -0.02 FAIL
+ratio files 40 median 20.08x [20.05, 20.12] bar 20x pass
+GATE3B FAIL
+
+N20.00
+cm corr files 25 left out 15 median d +0.1625 [+0.0698, +0.3094] floor -0.005 pass
+cm f1 files 25 left out 15 median d +0.1648 [+0.0566, +0.2463] floor -0.02 pass
+cm matched files 31 left out 9 median d +0.0000 [-0.0001, +0.0000] floor -0.02 pass
+cm new files 31 left out 9 median d -0.1181 [-0.3750, +0.0000] floor -0.02 FAIL
+fm fm files 26 left out 14 median d +0.1293 [-0.0045, +0.2410] floor -0.005 pass
+s2p corr files 21 left out 19 median d -0.0422 [-0.0525, +0.3146] floor -0.005 FAIL
+s2p f1 files 21 left out 19 median d -0.2278 [-0.8889, +0.1661] floor -0.02 FAIL
+s2p matched files 26 left out 14 median d +0.0000 [-0.4157, +0.0000] floor -0.02 FAIL
+s2p new files 26 left out 14 median d -0.6576 [-2.3611, +0.4770] floor -0.02 FAIL
+ratio files 40 median 20.09x [20.07, 20.12] bar 20x pass
+GATE3B FAIL

@@ -1,0 +1,494 @@
+/kaggle/input/datasets/<account>/lab96-t2/sub-sub-09_ses-20250831T190904.npy seed=-21 W=0 gain=621.429->1242.190 corr_x=0.020->0.012 corr_y=0.037->0.033 pix_sd_ratio_median=1.4126 common=0.0016 peak=97MB
+/kaggle/input/datasets/<account>/lab96-t2/sub-sub-09_ses-20250831T190904.npy seed=21 W=0 gain=621.429->1233.025 corr_x=0.020->0.012 corr_y=0.037->0.033 pix_sd_ratio_median=1.4125 common=0.0016 peak=97MB
+step twin_noise.py sub-sub-09_ses-20250831T190904.npy A2.npy peak MB 97 s 28
+step twin_noise.py sub-sub-09_ses-20250831T190904.npy A1.npy peak MB 97 s 28
+/kaggle/input/datasets/<account>/lab96-t2/sub-sub-09_ses-20250831T190904.npy seed=-22 W=0 gain=621.429->1226.806 corr_x=0.020->0.013 corr_y=0.037->0.032 pix_sd_ratio_median=1.4129 common=0.0016 peak=97MB
+/kaggle/input/datasets/<account>/lab96-t2/sub-sub-09_ses-20250831T190904.npy seed=22 W=0 gain=621.429->1234.706 corr_x=0.020->0.012 corr_y=0.037->0.033 pix_sd_ratio_median=1.4121 common=0.0016 peak=97MB
+step twin_noise.py sub-sub-09_ses-20250831T190904.npy B2.npy peak MB 97 s 5
+step twin_noise.py sub-sub-09_ses-20250831T190904.npy B1.npy peak MB 97 s 5
+halves A1 A2 1: +0.003 [-0.034 +0.039] | 4: +0.009 [-0.042 +0.097] | 8: +0.043 [-0.033 +0.167] | 16: +0.095 [+0.042 +0.355]
+step halves.py A1.npy A2.npy peak MB 83 s 1
+halves B1 B2 1: +0.003 [-0.033 +0.038] | 4: +0.009 [-0.042 +0.094] | 8: +0.042 [-0.032 +0.176] | 16: +0.111 [+0.044 +0.319]
+step halves.py B1.npy B2.npy peak MB 83 s 1
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+crop y0=0 x0=0 96x64 frames=2275 rois=2 iscell=0 time=1s peak=642MB
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=1 iscell=1 time=1s peak=641MB
+step s2p_run.py A1.npy sA1 peak MB 642 s 12
+step s2p_run.py A2.npy sA2 peak MB 641 s 12
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=0 iscell=0 time=1s peak=642MB
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=1 iscell=1 time=1s peak=641MB
+step s2p_run.py B1.npy sB1 peak MB 642 s 12
+step s2p_run.py B2.npy sB2 peak MB 641 s 12
+A1.npy ratio=1.399 bits=11.437 size=19981981 nb=1 enc=1.4s 10.1Mpx/s peak=14MB
+step A1.npy A1.nbc peak MB 14 s 1
+A1.nbc dec=1.5s 9.6Mpx/s peak=14MB
+step -d A1.nbc A1.back peak MB 14 s 1
+A1.npy ratio=20.006 bits=0.800 size=1397329 lossy enc=2.8s 5.0Mpx/s peak=30MB
+N20.nbl dec=0.5s 26.8Mpx/s peak=30MB
+the counted size 20.006168912260463
+step one.py A1.npy N20.npy peak MB 31 s 4
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=1 iscell=1 time=1s peak=642MB
+step s2p_run.py N20.npy sN20 peak MB 642 s 11
+A1.npy ratio=10.004 bits=1.599 size=2794374 lossy enc=2.7s 5.2Mpx/s peak=31MB
+N10.nbl dec=0.5s 27.0Mpx/s peak=31MB
+the counted size 10.004101097419314
+step one.py A1.npy N10.npy peak MB 31 s 3
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=1 iscell=0 time=1s peak=641MB
+step s2p_run.py N10.npy sN10 peak MB 641 s 12
+gain 1233 dark level 159.9 values -3262 to 14168
+blosc size 5.7337
+the counted size 4.8563
+step in noise sd 1.1398
+step one.py A1.npy N2.npy peak MB 148 s 32
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=0 iscell=0 time=1s peak=641MB
+step s2p_run.py N2.npy sN2 peak MB 641 s 10
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+gain 1233 dark level 159.9 values -3262 to 14168
+blosc size 3.5041
+the counted size 3.6158
+step in noise sd 0.5001
+step one.py A1.npy N3.npy peak MB 150 s 33
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=2 iscell=0 time=1s peak=641MB
+step s2p_run.py N3.npy sN3 peak MB 641 s 12
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+gain 1233 dark level 159.9 values -3262 to 14168
+crf 0.00 ratio 2.693
+crf 51.00 ratio 443.952
+crf 20.08 ratio 8.023
+crf 35.54 ratio 429.776
+crf 27.81 ratio 27.179
+crf 25.90 ratio 17.525
+crf 26.50 ratio 19.897
+crf 27.16 ratio 22.794
+crf 26.55 ratio 20.121
+the counted size 20.1207 at crf 26.55
+step one.py A1.npy N20.0.npy peak MB 135 s 103
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=74 iscell=9 time=2s peak=641MB
+step s2p_run.py N20.0.npy sN20.0 peak MB 641 s 11
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+set_mempolicy: Operation not permitted
+gain 1233 dark level 159.9 values -3262 to 14168
+crf 0.00 ratio 3.148
+crf 51.00 ratio 331.321
+crf 20.31 ratio 13.426
+crf 35.66 ratio 329.288
+crf 25.96 ratio 45.918
+crf 22.16 ratio 18.426
+crf 22.67 ratio 20.794
+crf 22.42 ratio 19.770
+crf 22.50 ratio 19.962
+crf 22.56 ratio 20.195
+the counted size 20.1950 at crf 22.56
+step one.py A1.npy N20.00.npy peak MB 135 s 99
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 96x64 frames=2275 rois=51 iscell=7 time=2s peak=642MB
+step s2p_run.py N20.00.npy sN20.00 peak MB 642 s 11
+ratio N20 20.006168912260463
+ratio N10 10.004101097419314
+ratio N2 4.8563
+ratio N3 3.6158
+ratio N20.0 20.1207
+ratio N20.00 20.1950
+ratio exact 1.39902044747215
+d7a4f8c25436716a590810013a9076868e1656e28f5f0179d96ca163d8b0c9af  A1.npy
+f45f7032d4b9f4e1e4f57d24e2b4919c52542f18551c52a617358c18035193f5  N10.npy
+23869b2b525bb41af3d5d9c3daed2a6fa3d4b28bb2b2a0983afe03095e68ebdc  N20.00.npy
+7d08b5b3c7a6006520d723608a337c74fd200520919537a30bd15b6b1a4e0657  N20.0.npy
+927f9209ed62880552829e0fa2b4d85451b5ae6d30a8fa7b47bc0c0f24984096  N20.npy
+4a87286f4b7dc5b6a8f31b139f68134d70068eb90b903dcc1a6b6c2d7cc97fde  N2.npy
+371830610b8cd65b32baf8b7c425c3cd921c51b09d239bd44ca3ad7e74869c8a  N3.npy
+noise N20 gain=1233.025->1227.274 pix_sd_ratio_median=1.0010
+s2p N20 
+cm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20 
+noise N10 gain=1233.025->1224.374 pix_sd_ratio_median=1.0003
+s2p N10 
+cm N10 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N10 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N10 
+noise N2 gain=1233.025->1264.193 pix_sd_ratio_median=1.0718
+s2p N2 
+cm N2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N2 
+noise N3 gain=1233.025->1258.936 pix_sd_ratio_median=1.0104
+s2p N3 
+cm N3 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N3 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N3 
+noise N20.0 gain=1233.025->898.750 pix_sd_ratio_median=0.7035
+s2p N20.0 
+cm N20.0 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20.0 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20.0 
+noise N20.00 gain=1233.025->949.961 pix_sd_ratio_median=0.6534
+s2p N20.00 
+cm N20.00 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20.00 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20.00 
+s2p A2 
+cm A2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm A2 
+s2p B2 
+cm B2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm B2 
+PIPE_DONE

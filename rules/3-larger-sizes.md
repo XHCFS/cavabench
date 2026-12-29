@@ -16,4 +16,4 @@ Rule written 27 December 2026, 11:15, before the run. T3 is the second store and
 >   | 80x | 0.438 | 0.875 | 0.857 | 0.714 | **0.412** | 0.824 | 1.000 | 0.933 | 1.000 | **0.412, stays out** |
 > - The rule asks for 0.65. Hypothesis (40x enters, 80x does not): right on both. **The look reads 20x, then 40x if 20x passes, and nothing beyond.**
 
-These are the files of the prototype. The final program was read again on 28 December at 02:13. It met all ten conditions at 20 times and failed one at 40 times, CaImAn's cells found again. Its files are in `results/choice`.
+These are the files of the prototype. The final program was read again on 28 December at 02:13. It met all ten conditions at 20 times and failed one at 40 times, CaImAn's cells found again. Its files are in `results/historical/choice`.

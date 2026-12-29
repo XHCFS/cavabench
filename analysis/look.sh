@@ -14,10 +14,11 @@ export NOISE=${NOISE:-corrected} SEEDS="21 22"
 [ "$NOISE" = first ] && RUNGS="20 40" || RUNGS=${RUNGS:-20 10}
 export RUNGS
 "$here/run.sh" "$1" test "$2"
-"$PY" "$here/../benchmark/settings.py" test | cut -d' ' -f1 | sed 's|.*/||' > "$2/names.txt"
+if [ "$NOISE" = first ]; then ref=historical/look; else ref=look_corrected; fi
+tail -n +2 "$here/../results/$ref/r_N20.tsv" | cut -f1 > "$2/names.txt"
 if [ "$NOISE" = first ]; then
   "$PY" "$here/look.py" "$2" "$2/names.txt" N20 N40 | tee "$2/verdict.txt"
-  "$PY" "$here/compare.py" "$2" "$here/../results/look" 20 40
+  "$PY" "$here/compare.py" "$2" "$here/../results/historical/look" 20 40
 else
   "$here/read.sh" "$2" "$2/names.txt" $RUNGS | tee "$2/verdict.txt"
   "$PY" "$here/compare.py" "$2" "$here/../results/look_corrected" 20 10

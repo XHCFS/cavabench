@@ -12,3 +12,4 @@ zstandard==0.26.0
 numcodecs==0.18.0
 tifffile==2026.12.12
 anscombe-transform==1.0.1
+imagecodecs==2026.11.11

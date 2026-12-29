@@ -1,0 +1,16 @@
+202dfbd7a1560414b7d6f1ff1de86819840917a12ae797905c9b5421ce683922  /home/lab/tmp/e111/pl/anscombe_tables.py
+b666be6d85a96dd763cdf5f42794fe49925265045364843fbf9f623c26504e3d  /home/lab/tmp/e111/pl/cm_run.py
+2a90bb3271e5f83cc72902b324556bff439dcfa43226007c5a2122d09d6684fa  /home/lab/tmp/e111/pl/fixed_mask.py
+6bd6c4cb1cefdc9c9baa7bc7e39712b2428b00a6bb8cbbcadbaedcba8214d8d8  /home/lab/tmp/e111/pl/gate3b.py
+3440dc05f6979a54b013e0eb90e41067fbcb46c1ecc7278c328551e850136488  /home/lab/tmp/e111/pl/halves.py
+846f6512cd10425b337110e3d8fb453472e662da5db63a56ee8804415407f9ec  /home/lab/tmp/e111/pl/local_noise.py
+48b0187ef269743c772bab9a4358a7fe3c421052bcb6014a4555f0da2799e632  /home/lab/tmp/e111/pl/metrics_tsv.py
+6a817a61b63e434b7dc57ad069233d74fd99e95104db5a8564d69ff27f8e11eb  /home/lab/tmp/e111/pl/nbl
+2ba093a97b31998e4272475156223da2f24957bc1e611a41c317f21ffd600988  /home/lab/tmp/e111/pl/noise_fit.py
+73d714770f8ab54500abfe941f48b379d98dcc82a1099823ad1d89ae3a86d831  /home/lab/tmp/e111/pl/one.py
+78f9a2987359b7c1a8156f653592b1290a5bf80c7fd24d0e72a4455543b6b393  /home/lab/tmp/e111/pl/pipe.sh
+75eef4e542bd3eec845aaad926c00e4f983d86cc40f5c044428420a3a4d6ea27  /home/lab/tmp/e111/pl/pix_sd.py
+869862abdc55e30b5f958419583b8d85f5a03530aa90cf7f648cfd57404e65f5  /home/lab/tmp/e111/pl/s2p_compare.py
+1704960710aac8f54a7fdc6db62e84693dfb0a580b71794571465d037e4edc2d  /home/lab/tmp/e111/pl/s2p_run.py
+5b4e6d68e4319f843e97bf8dfe1bae059d1480e5edebf3710854fb039ac548b6  /home/lab/tmp/e111/pl/test_batch.sh
+c3ce10a34e9f307af8aa899ff356e255fcf4603554d262e0b75abd35ae380cba  /home/lab/tmp/e111/pl/twin_noise.py

@@ -1,0 +1,6 @@
+/content/w/shen_M4.npy 512x128 frames=1803 components=150 accepted=99 mask_mean/frame_mean=1.321 time=232s peak=2111MB
+/content/w/allen_M4.npy 512x512 frames=1000 components=686 accepted=163 mask_mean/frame_mean=1.125 time=539s peak=3746MB
+cells A=103 B=99 matched=0.7864 new=0.1748 corr median=0.9865 p2=0.9340 min=0.8707 event_f1 median=0.8634 p2=0.6565
+cm/c_shen_M4 best_iou median 0.879 p25 0.823 frac>=0.8 0.786 frac>=0.5 0.961 size A 117 B 134 extra/|A| median 0.05 missing/|A| 0.06 extra in ring 1.00
+cells A=174 B=163 matched=0.5115 new=0.4253 corr median=0.9666 p2=0.8184 min=0.7842 event_f1 median=0.8421 p2=0.5575
+cm/c_allen_M4 best_iou median 0.805 p25 0.707 frac>=0.8 0.523 frac>=0.5 0.948 size A 39 B 93 extra/|A| median 0.08 missing/|A| 0.08 extra in ring 1.00

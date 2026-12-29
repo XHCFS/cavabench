@@ -1,0 +1,153 @@
+not complete: none | crashes: none
+19 validation: noise shared over 1 pixels, lower of both pairs: median +0.002, range -0.030 to +0.077
+19 validation: noise shared over 4 pixels, lower of both pairs: median +0.007, range -0.058 to +0.481
+19 validation: noise shared over 8 pixels, lower of both pairs: median +0.035, range -0.112 to +0.773
+19 validation: noise shared over 16 pixels, lower of both pairs: median +0.138, range -0.324 to +0.932
+  below -0.10 at 8 pixels: {'d001861_ACC10_k1': -0.112}
+8 tuning: noise shared over 1 pixels, lower of both pairs: median +0.002, range -0.010 to +0.058
+8 tuning: noise shared over 4 pixels, lower of both pairs: median +0.016, range -0.009 to +0.054
+8 tuning: noise shared over 8 pixels, lower of both pairs: median +0.026, range -0.066 to +0.070
+8 tuning: noise shared over 16 pixels, lower of both pairs: median +0.063, range -0.055 to +0.219
+  below -0.10 at 8 pixels: none
+size 20: 20.00 to 20.03 
+size 10: 10.00 to 10.01 
+size 40: 40.01 to 40.06 
+size 80: 80.03 to 80.29 
+
+our store at 20 times, 19 validation recordings
+  s2p matched  15 files median d +0.1210 [+0.0000, +0.2338] floor -0.02 pass
+  s2p new      15 files median d +0.3242 [+0.1832, +0.4345] floor -0.02 pass
+  s2p corr     14 files median d +0.1576 [+0.0502, +0.4542] floor -0.005 pass
+  s2p f1       14 files median d +0.0718 [+0.0360, +0.1312] floor -0.02 pass
+  cm  matched  16 files median d +0.1278 [+0.0441, +0.1764] floor -0.02 pass
+  cm  new      16 files median d +0.1786 [+0.0926, +0.2276] floor -0.02 pass
+  cm  corr     16 files median d +0.0910 [+0.0135, +0.2253] floor -0.005 pass
+  cm  f1       16 files median d +0.1028 [+0.0793, +0.1307] floor -0.02 pass
+  fm  fm       15 files median d +0.0524 [+0.0278, +0.2349] floor -0.005 pass
+  9 of nine hold
+  all ten conditions PASS
+  without d001861_ACC10_k1
+  s2p matched  14 files median d +0.1326 [+0.0076, +0.2338] floor -0.02 pass
+  s2p new      14 files median d +0.3313 [+0.2611, +0.4786] floor -0.02 pass
+  s2p corr     13 files median d +0.1920 [+0.0722, +0.4542] floor -0.005 pass
+  s2p f1       13 files median d +0.0683 [+0.0360, +0.1289] floor -0.02 pass
+  cm  matched  15 files median d +0.1361 [+0.0363, +0.1805] floor -0.02 pass
+  cm  new      15 files median d +0.1831 [+0.1268, +0.2192] floor -0.02 pass
+  cm  corr     15 files median d +0.0959 [+0.0135, +0.2253] floor -0.005 pass
+  cm  f1       15 files median d +0.1086 [+0.0759, +0.1492] floor -0.02 pass
+  fm  fm       14 files median d +0.0608 [+0.0278, +0.4209] floor -0.005 pass
+  9 of nine hold
+
+our store at 40 times, 19 validation recordings
+  s2p matched  15 files median d +0.0000 [-0.0374, +0.1047] floor -0.02 FAIL
+  s2p new      15 files median d +0.3035 [+0.1620, +0.5023] floor -0.02 pass
+  s2p corr     14 files median d +0.1411 [+0.0381, +0.4009] floor -0.005 pass
+  s2p f1       14 files median d +0.0509 [+0.0132, +0.0824] floor -0.02 pass
+  cm  matched  16 files median d +0.0105 [-0.0160, +0.0308] floor -0.02 pass
+  cm  new      16 files median d +0.1116 [-0.0006, +0.2778] floor -0.02 pass
+  cm  corr     16 files median d +0.0779 [+0.0081, +0.1552] floor -0.005 pass
+  cm  f1       16 files median d +0.0643 [+0.0418, +0.0788] floor -0.02 pass
+  fm  fm       15 files median d +0.0461 [+0.0176, +0.1771] floor -0.005 pass
+  8 of nine hold
+  all ten conditions FAIL
+  without d001861_ACC10_k1
+  s2p matched  14 files median d +0.0000 [-0.0377, +0.0717] floor -0.02 FAIL
+  s2p new      14 files median d +0.3492 [+0.2116, +0.5023] floor -0.02 pass
+  s2p corr     13 files median d +0.1626 [+0.0561, +0.5196] floor -0.005 pass
+  s2p f1       13 files median d +0.0496 [+0.0000, +0.0778] floor -0.02 pass
+  cm  matched  15 files median d +0.0105 [-0.0160, +0.0352] floor -0.02 pass
+  cm  new      15 files median d +0.1198 [+0.0516, +0.2778] floor -0.02 pass
+  cm  corr     15 files median d +0.0785 [+0.0081, +0.1552] floor -0.005 pass
+  cm  f1       15 files median d +0.0619 [+0.0280, +0.0901] floor -0.02 pass
+  fm  fm       14 files median d +0.0495 [+0.0176, +0.3106] floor -0.005 pass
+  8 of nine hold
+
+our store at 80 times, 19 validation recordings
+  s2p matched  15 files median d -0.0511 [-0.1381, +0.0000] floor -0.02 FAIL
+  s2p new      15 files median d +0.3819 [+0.0364, +0.5796] floor -0.02 pass
+  s2p corr     14 files median d +0.0442 [+0.0142, +0.1734] floor -0.005 pass
+  s2p f1       14 files median d +0.0248 [-0.0378, +0.0821] floor -0.02 FAIL
+  cm  matched  16 files median d -0.0593 [-0.1315, -0.0180] floor -0.02 FAIL
+  cm  new      16 files median d +0.1413 [+0.0429, +0.2909] floor -0.02 pass
+  cm  corr     16 files median d +0.0631 [+0.0069, +0.1514] floor -0.005 pass
+  cm  f1       16 files median d +0.0407 [+0.0297, +0.0593] floor -0.02 pass
+  fm  fm       15 files median d +0.0176 [+0.0018, +0.0915] floor -0.005 pass
+  6 of nine hold
+  all ten conditions FAIL
+  without d001861_ACC10_k1
+  s2p matched  14 files median d -0.0434 [-0.1897, +0.0000] floor -0.02 FAIL
+  s2p new      14 files median d +0.3830 [+0.1408, +0.5796] floor -0.02 pass
+  s2p corr     13 files median d +0.0459 [+0.0142, +0.1734] floor -0.005 pass
+  s2p f1       13 files median d +0.0229 [-0.0378, +0.0574] floor -0.02 FAIL
+  cm  matched  15 files median d -0.0485 [-0.1573, +0.0057] floor -0.02 FAIL
+  cm  new      15 files median d +0.1470 [+0.0498, +0.2913] floor -0.02 pass
+  cm  corr     15 files median d +0.0689 [+0.0069, +0.1600] floor -0.005 pass
+  cm  f1       15 files median d +0.0355 [+0.0297, +0.0593] floor -0.02 pass
+  fm  fm       14 files median d +0.0221 [+0.0018, +0.1598] floor -0.005 pass
+  6 of nine hold
+
+our store at 10 times, 19 validation recordings
+  s2p matched  15 files median d +0.3399 [+0.2019, +0.3937] floor -0.02 pass
+  s2p new      15 files median d +0.3965 [+0.2142, +0.6099] floor -0.02 pass
+  s2p corr     14 files median d +0.2013 [+0.0573, +0.5943] floor -0.005 pass
+  s2p f1       14 files median d +0.1534 [+0.1227, +0.1895] floor -0.02 pass
+  cm  matched  16 files median d +0.1777 [+0.0595, +0.3201] floor -0.02 pass
+  cm  new      16 files median d +0.2495 [+0.0926, +0.3825] floor -0.02 pass
+  cm  corr     16 files median d +0.0997 [+0.0155, +0.2569] floor -0.005 pass
+  cm  f1       16 files median d +0.1435 [+0.1111, +0.1923] floor -0.02 pass
+  fm  fm       15 files median d +0.0551 [+0.0296, +0.2597] floor -0.005 pass
+  9 of nine hold
+  all ten conditions PASS
+  without d001861_ACC10_k1
+  s2p matched  14 files median d +0.3464 [+0.2455, +0.3937] floor -0.02 pass
+  s2p new      14 files median d +0.4089 [+0.2999, +0.6099] floor -0.02 pass
+  s2p corr     13 files median d +0.2524 [+0.0795, +0.6578] floor -0.005 pass
+  s2p f1       13 files median d +0.1353 [+0.1227, +0.1895] floor -0.02 pass
+  cm  matched  15 files median d +0.2173 [+0.0725, +0.3201] floor -0.02 pass
+  cm  new      15 files median d +0.2708 [+0.0926, +0.3859] floor -0.02 pass
+  cm  corr     15 files median d +0.1042 [+0.0155, +0.2569] floor -0.005 pass
+  cm  f1       15 files median d +0.1477 [+0.0933, +0.1941] floor -0.02 pass
+  fm  fm       14 files median d +0.0668 [+0.0296, +0.4647] floor -0.005 pass
+  9 of nine hold
+
+the programs against themselves, 8 tuning recordings, both pairs
+d000728_509522931 s2p A1 A2: cells A=95 B=105 matched=0.0632 new=1.0421 pairs=72 corr median=0.7969 p2=0.4652 min=0.3450 event_f1 median=0.7692 p2=0.2385
+d000728_509522931 s2p B1 B2: cells A=104 B=108 matched=0.0192 new=1.0192 pairs=71 corr median=0.8011 p2=0.4174 min=0.3176 event_f1 median=0.7273 p2=0.2070
+d000728_509522931 cm A1 A2: cells A=180 B=184 matched=0.5389 new=0.4833 pairs=154 corr median=0.8267 p2=0.4788 min=0.3937 event_f1 median=0.8235 p2=0.5476
+d000728_509522931 cm B1 B2: cells A=183 B=185 matched=0.5519 new=0.4590 pairs=161 corr median=0.8220 p2=0.4564 min=0.3751 event_f1 median=0.8000 p2=0.4891
+d000728_509522931 | fm A2 cells=95 corr median=0.7706 p2=0.4407 bin4 median=0.9243 p2=0.7460 ceil median=0.7677 p2=0.4573 bin4 median=0.9277 p2=0.7673 ceil2 median=0.7787 p2=0.4643 bin4 median=0.9325 p2=0.7703 tkept median=-0.8719 p98=-0.3946 tvar=0.9739 | fm B2 cells=104 corr median=0.7540 p2=0.4278 bin4 median=0.9202 p2=0.7398 ceil median=0.7476 p2=0.4319 bin4 median=0.9209 p2=0.7261 ceil2 median=0.7609 p2=0.4539 bin4 median=0.9240 p2=0.7377 tkept median=-0.8962 p98=-0.4937 tvar=0.9743
+d001430_m001_obj-43j6c1 s2p A1 A2: cells A=33 B=33 matched=0.4242 new=0.5758 pairs=21 corr median=0.8375 p2=0.5103 min=0.4936 event_f1 median=0.7543 p2=0.4111
+d001430_m001_obj-43j6c1 s2p B1 B2: cells A=35 B=33 matched=0.4571 new=0.4857 pairs=22 corr median=0.8313 p2=0.5029 min=0.4460 event_f1 median=0.6890 p2=0.4256
+d001430_m001_obj-43j6c1 cm A1 A2: cells A=107 B=112 matched=0.7757 new=0.2710 pairs=101 corr median=0.9135 p2=0.6709 min=0.6124 event_f1 median=0.7692 p2=0.5085
+d001430_m001_obj-43j6c1 cm B1 B2: cells A=113 B=117 matched=0.7168 new=0.3186 pairs=104 corr median=0.9137 p2=0.7068 min=0.6045 event_f1 median=0.7641 p2=0.5111
+d001430_m001_obj-43j6c1 | fm A2 cells=33 corr median=0.8921 p2=0.6496 bin4 median=0.9670 p2=0.8614 ceil median=0.8277 p2=0.5619 bin4 median=0.9484 p2=0.8167 ceil2 median=0.8573 p2=0.6029 bin4 median=0.9572 p2=0.8331 tkept median=-0.2584 p98=0.6073 tvar=0.9909 | fm B2 cells=35 corr median=0.8696 p2=0.6369 bin4 median=0.9600 p2=0.8536 ceil median=0.8113 p2=0.5265 bin4 median=0.9431 p2=0.7986 ceil2 median=0.8387 p2=0.5598 bin4 median=0.9508 p2=0.8126 tkept median=-0.3258 p98=0.6040 tvar=0.9872
+d000566_fly01 s2p A1 A2: cells A=71 B=71 matched=0.2394 new=0.7606 pairs=30 corr median=0.9178 p2=0.5916 min=0.5150 event_f1 median=0.9081 p2=0.7848
+d000566_fly01 s2p B1 B2: cells A=50 B=67 matched=0.1800 new=1.1600 pairs=23 corr median=0.8893 p2=0.3712 min=0.2919 event_f1 median=0.8894 p2=0.5345
+d000566_fly01 cm A1 A2: cells A=1 B=2 matched=1.0000 new=1.0000 pairs=1 corr median=0.9776 p2=0.9776 min=0.9776 event_f1 median=0.7979 p2=0.7979
+d000566_fly01 cm B1 B2: cells A=2 B=1 matched=0.5000 new=0.0000 pairs=1 corr median=0.9780 p2=0.9780 min=0.9780 event_f1 median=0.8053 p2=0.8053
+d000566_fly01 | fm A2 cells=71 corr median=0.9683 p2=0.9345 bin4 median=0.9917 p2=0.9819 ceil median=0.9509 p2=0.9108 bin4 median=0.9870 p2=0.9755 ceil2 median=0.9647 p2=0.9298 bin4 median=0.9906 p2=0.9807 tkept median=-0.4435 p98=0.0944 tvar=0.9995 | fm B2 cells=50 corr median=0.9678 p2=0.9308 bin4 median=0.9915 p2=0.9808 ceil median=0.9538 p2=0.9099 bin4 median=0.9878 p2=0.9752 ceil2 median=0.9648 p2=0.9291 bin4 median=0.9907 p2=0.9805 tkept median=-0.3749 p98=0.0898 tvar=0.9993
+d000625_tg19_21322 s2p A1 A2: 
+d000625_tg19_21322 s2p B1 B2: cells A=1 B=1 matched=0 new=1.0000
+d000625_tg19_21322 cm A1 A2: 
+d000625_tg19_21322 cm B1 B2: 
+d000625_tg19_21322 | fm A2  | fm B2 cells=1 corr median=0.3682 p2=0.3682 bin4 median=0.6757 p2=0.6757 ceil median=0.3208 p2=0.3208 bin4 median=0.6525 p2=0.6525 ceil2 median=0.3241 p2=0.3241 bin4 median=0.6542 p2=0.6542 tkept median=-0.9006 p98=-0.9006 tvar=1.0536
+d000347_132_003200 s2p A1 A2: cells A=16 B=17 matched=0.0000 new=1.0625 pairs=3 corr median=0.3742 p2=0.0938 min=0.0822 event_f1 median=0.3636 p2=0.1840
+d000347_132_003200 s2p B1 B2: cells A=21 B=10 matched=0.0952 new=0.3810 pairs=3 corr median=0.2227 p2=0.1126 min=0.1080 event_f1 median=0.3636 p2=0.1830
+d000347_132_003200 cm A1 A2: cells A=8 B=9 matched=0.0000 new=1.1250 pairs=1 corr median=0.7147 p2=0.7147 min=0.7147 event_f1 median=0.7848 p2=0.7848
+d000347_132_003200 cm B1 B2: cells A=10 B=10 matched=0.1000 new=0.9000 pairs=4 corr median=0.5494 p2=0.4973 min=0.4941 event_f1 median=0.6795 p2=0.5100
+d000347_132_003200 | fm A2 cells=16 corr median=0.2127 p2=-0.0243 bin4 median=0.4594 p2=0.0057 ceil median=0.2273 p2=0.0052 bin4 median=0.4754 p2=0.0269 ceil2 median=0.2599 p2=-0.0044 bin4 median=0.4968 p2=0.0170 tkept median=-0.9372 p98=-0.5191 tvar=0.9891 | fm B2 cells=21 corr median=0.3120 p2=0.0641 bin4 median=0.4934 p2=0.1221 ceil median=0.1881 p2=0.0704 bin4 median=0.4325 p2=0.1496 ceil2 median=0.2075 p2=0.0826 bin4 median=0.4461 p2=0.1555 tkept median=-0.8572 p98=-0.4586 tvar=0.9799
+d001430_m001_ophys s2p A1 A2: 
+d001430_m001_ophys s2p B1 B2: cells A=2 B=1 matched=0 new=0.5000
+d001430_m001_ophys cm A1 A2: cells A=17 B=15 matched=0.6471 new=0.2353 pairs=13 corr median=0.5274 p2=0.3366 min=0.3170 event_f1 median=0.5600 p2=0.3017
+d001430_m001_ophys cm B1 B2: cells A=18 B=14 matched=0.5556 new=0.2222 pairs=11 corr median=0.5518 p2=0.3130 min=0.3037 event_f1 median=0.6267 p2=0.2022
+d001430_m001_ophys | fm A2  | fm B2 cells=2 corr median=0.7042 p2=0.6060 bin4 median=0.8942 p2=0.8501 ceil median=0.6387 p2=0.5344 bin4 median=0.8651 p2=0.8114 ceil2 median=0.6594 p2=0.5649 bin4 median=0.8730 p2=0.8238 tkept median=-0.6154 p98=-0.5073 tvar=1.0165
+d000625_tg19_21324 s2p A1 A2: 
+d000625_tg19_21324 s2p B1 B2: 
+d000625_tg19_21324 cm A1 A2: 
+d000625_tg19_21324 cm B1 B2: 
+d000625_tg19_21324 | fm A2  | fm B2 
+d000625_tg19_21333 s2p A1 A2: cells A=2 B=3 matched=0 new=1.5000
+d000625_tg19_21333 s2p B1 B2: cells A=1 B=3 matched=0 new=3.0000
+d000625_tg19_21333 cm A1 A2: 
+d000625_tg19_21333 cm B1 B2: 
+d000625_tg19_21333 | fm A2 cells=2 corr median=0.3877 p2=0.2205 bin4 median=0.6804 p2=0.5381 ceil median=0.3921 p2=0.2629 bin4 median=0.6981 p2=0.5849 ceil2 median=0.3945 p2=0.2659 bin4 median=0.6993 p2=0.5867 tkept median=-0.9634 p98=-0.8841 tvar=0.9725 | fm B2 cells=1 corr median=0.3842 p2=0.3842 bin4 median=0.7038 p2=0.7038 ceil median=0.3606 p2=0.3606 bin4 median=0.6904 p2=0.6904 ceil2 median=0.3638 p2=0.3638 bin4 median=0.6920 p2=0.6920 tkept median=-0.9125 p98=-0.9125 tvar=0.9926

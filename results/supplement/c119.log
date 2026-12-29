@@ -1,0 +1,110 @@
+undefined values 0
+
+== simulated less real second recording
+  s2p matched  7 files +0.1660 [+0.0500, +0.3571] other draws [+0.0500, +0.3571] median over low end over  each [0.0, 0.05, 0.068, 0.166, 0.238, 0.357, 0.46]
+  s2p new      7 files +0.1294 [-0.0286, +0.1863] other draws [-0.0286, +0.1863] median over low end UNDER  each [-0.08, -0.029, 0.069, 0.129, 0.137, 0.186, 0.189]
+  s2p corr     7 files +0.0389 [-0.0146, +0.0504] other draws [-0.0146, +0.0504] median over low end UNDER  each [-0.024, -0.015, 0.03, 0.039, 0.049, 0.05, 0.057]
+  s2p f1       7 files +0.0612 [+0.0146, +0.0887] other draws [+0.0146, +0.0887] median over low end over  each [0.008, 0.015, 0.051, 0.061, 0.072, 0.089, 0.101]
+  fm  fm       7 files +0.0201 [+0.0119, +0.0411] other draws [+0.0119, +0.0411] median over low end over  each [0.012, 0.012, 0.016, 0.02, 0.034, 0.041, 0.054]
+  cm  matched  7 files +0.1000 [+0.0684, +0.1743] other draws [+0.0684, +0.1743] median over low end over  each [0.054, 0.068, 0.086, 0.1, 0.115, 0.174, 0.179]
+  cm  new      7 files -0.2003 [-0.2869, -0.1256] other draws [-0.2869, -0.1256] median UNDER low end UNDER  each [-0.563, -0.287, -0.266, -0.2, -0.167, -0.126, 0.003]
+  cm  corr     7 files +0.0177 [+0.0084, +0.0427] other draws [+0.0084, +0.0427] median over low end over  each [0.008, 0.008, 0.015, 0.018, 0.039, 0.043, 0.048]
+  cm  f1       7 files +0.0595 [+0.0415, +0.0747] other draws [+0.0415, +0.0747] median over low end over  each [0.02, 0.041, 0.057, 0.059, 0.064, 0.075, 0.081]
+  low end over the limit in 6 of 9
+
+== store at 20 times less real
+  s2p matched  7 files +0.5609 [+0.0116, +0.6800] other draws [+0.0116, +0.6800] median over low end over  each [0.0, 0.012, 0.458, 0.561, 0.6, 0.68, 0.716]
+  s2p new      7 files +0.1800 [+0.1117, +0.5726] other draws [+0.1117, +0.5726] median over low end over  each [-0.574, 0.112, 0.171, 0.18, 0.46, 0.573, 0.639]
+  s2p corr     7 files +0.1406 [+0.1076, +0.1931] other draws [+0.1076, +0.1931] median over low end over  each [0.105, 0.108, 0.127, 0.141, 0.149, 0.193, 0.201]
+  s2p f1       7 files +0.1737 [+0.1227, +0.2035] other draws [+0.1227, +0.2035] median over low end over  each [0.117, 0.123, 0.147, 0.174, 0.192, 0.204, 0.208]
+  fm  fm       7 files +0.0694 [+0.0405, +0.1829] other draws [+0.0405, +0.1829] median over low end over  each [0.04, 0.04, 0.062, 0.069, 0.096, 0.183, 0.37]
+  cm  matched  7 files +0.1833 [+0.1482, +0.2341] other draws [+0.1482, +0.2341] median over low end over  each [0.145, 0.148, 0.176, 0.183, 0.215, 0.234, 0.267]
+  cm  new      7 files +0.0844 [-0.0076, +0.1583] other draws [-0.0076, +0.1583] median over low end over  each [-0.234, -0.008, 0.024, 0.084, 0.15, 0.158, 0.215]
+  cm  corr     7 files +0.2638 [+0.2004, +0.2890] other draws [+0.2004, +0.2890] median over low end over  each [0.188, 0.2, 0.244, 0.264, 0.267, 0.289, 0.332]
+  cm  f1       7 files +0.1553 [+0.1143, +0.1611] other draws [+0.1143, +0.1611] median over low end over  each [0.09, 0.114, 0.127, 0.155, 0.161, 0.161, 0.233]
+  low end over the limit in 9 of 9
+
+== store at 20 times less simulated
+  s2p matched  7 files +0.2429 [-0.0500, +0.4583] other draws [-0.0500, +0.4583] median over low end UNDER  each [-0.057, -0.05, 0.22, 0.243, 0.395, 0.458, 0.478]
+  s2p new      7 files +0.2600 [-0.0747, +0.3836] other draws [-0.0747, +0.3836] median over low end UNDER  each [-0.703, -0.075, 0.2, 0.26, 0.324, 0.384, 0.569]
+  s2p corr     7 files +0.0972 [+0.0664, +0.1631] other draws [+0.0664, +0.1631] median over low end over  each [0.057, 0.066, 0.084, 0.097, 0.153, 0.163, 0.217]
+  s2p f1       7 files +0.1149 [+0.1024, +0.1358] other draws [+0.1024, +0.1358] median over low end over  each [0.028, 0.102, 0.112, 0.115, 0.132, 0.136, 0.141]
+  fm  fm       7 files +0.0290 [+0.0278, +0.1419] other draws [+0.0278, +0.1419] median over low end over  each [0.016, 0.028, 0.028, 0.029, 0.08, 0.142, 0.35]
+  cm  matched  7 files +0.0798 [+0.0587, +0.1214] other draws [+0.0587, +0.1214] median over low end over  each [0.036, 0.059, 0.06, 0.08, 0.083, 0.121, 0.152]
+  cm  new      7 files +0.2839 [+0.2247, +0.3293] other draws [+0.2247, +0.3293] median over low end over  each [0.212, 0.225, 0.279, 0.284, 0.317, 0.329, 0.35]
+  cm  corr     7 files +0.2407 [+0.1849, +0.2584] other draws [+0.1849, +0.2584] median over low end over  each [0.18, 0.185, 0.201, 0.241, 0.246, 0.258, 0.293]
+  cm  f1       7 files +0.0859 [+0.0698, +0.1017] other draws [+0.0698, +0.1017] median over low end over  each [0.057, 0.07, 0.081, 0.086, 0.097, 0.102, 0.153]
+  low end over the limit in 7 of 9
+  size: 7 values, 20.00219182701778 to 20.00621017427859, median 20.0049
+  means correlate: 14 values, 0.9626 to 0.9851, median 0.9778
+  noise of the paths: 14 values, -0.0325 to -0.0215, median -0.0271
+  drawn: 14 values, 0.925 to 0.946, median 0.9350
+  variance over twice L's: 14 values, 0.998 to 0.998, median 0.9980
+
+== JPEG XL 0.13 over ours, test half
+  effort 7     median 1.0133 [0.9928, 1.0260] ours smaller on 24 of 40
+  effort 9     median 1.0147 [1.0005, 1.0324] ours smaller on 27 of 40
+  effort 10    median 1.0096 [0.9644, 1.0168] ours smaller on 22 of 40
+  effort bench median 1.0148 [0.9966, 1.0272] ours smaller on 25 of 40
+  effort best  median 1.0088 [0.9644, 1.0134] ours smaller on 22 of 40
+  effort 7: 0.6868 million pixels a second of processor time
+  effort 9: 0.1727 million pixels a second of processor time
+  effort 10: 0.0185 million pixels a second of processor time
+
+== two new draws, 19 recordings, size median 20.006, 20.001 to 20.015
+
+-- store from seed 13 less the mean of the new pairs, overlap 0.8
+  s2p matched 15 files +0.2044 [+0.0996, +0.2815] other draws [+0.0996, +0.3000] median over low end over  each 
+  s2p new     15 files +0.3025 [+0.1923, +0.3767] other draws [+0.2261, +0.5000] median over low end over  each 
+  s2p corr    14 files +0.1540 [+0.0472, +0.4818] other draws [+0.0472, +0.4950] median over low end over  each 
+  s2p f1      14 files +0.0712 [+0.0325, +0.1026] other draws [+0.0251, +0.1026] median over low end over  each 
+  fm  fm      15 files +0.0506 [+0.0269, +0.4268] other draws [+0.0269, +0.7440] median over low end over  each 
+  cm  matched 18 files +0.0664 [+0.0000, +0.1095] other draws [+0.0000, +0.1095] median over low end over  each 
+  cm  new     18 files +0.2585 [+0.1180, +0.3714] other draws [+0.1180, +0.3806] median over low end over  each 
+  cm  corr    17 files +0.0917 [+0.0128, +0.2435] other draws [+0.0128, +0.2435] median over low end over  each 
+  cm  f1      17 files +0.0934 [+0.0673, +0.1220] other draws [+0.0673, +0.1220] median over low end over  each 
+  low end over the limit in 9 of 9
+
+-- the same without d001861_ACC10_k1, overlap 0.8
+  s2p matched 14 files +0.2218 [+0.0996, +0.3000] other draws [+0.0996, +0.3000] median over low end over  each 
+  s2p new     14 files +0.3051 [+0.2261, +0.4613] other draws [+0.2261, +0.4687] median over low end over  each 
+  s2p corr    13 files +0.1827 [+0.0750, +0.5258] other draws [+0.0750, +0.5258] median over low end over  each 
+  s2p f1      13 files +0.0655 [+0.0246, +0.0939] other draws [+0.0246, +0.0939] median over low end over  each 
+  fm  fm      14 files +0.0656 [+0.0269, +0.5854] other draws [+0.0269, +0.5944] median over low end over  each 
+  cm  matched 17 files +0.0737 [+0.0000, +0.1149] other draws [+0.0000, +0.1149] median over low end over  each 
+  cm  new     17 files +0.2822 [+0.1336, +0.3898] other draws [+0.1336, +0.3898] median over low end over  each 
+  cm  corr    16 files +0.1133 [+0.0204, +0.2435] other draws [+0.0204, +0.2435] median over low end over  each 
+  cm  f1      16 files +0.0979 [+0.0673, +0.1353] other draws [+0.0673, +0.1381] median over low end over  each 
+  low end over the limit in 9 of 9
+  overlap 0.8, new for the store, against the old, undefined as a store: all nine 0 of 2000, each [0.526, 0.125, 0.068, 1.0, 0.942, 0.128, 0.018, 0.03, 0.876]
+  overlap 0.8, new for the store, against the old, undefined left out: all nine 0 of 2000, each [0.526, 0.125, 0.183, 1.0, 0.942, 0.128, 0.018, 0.163, 0.968]
+  overlap 0.8, old for the store, against the new, undefined as a store: all nine 0 of 2000, each [0.706, 0.246, 0.485, 0.428, 0.28, 0.012, 0.45, 0.778, 0.874]
+  overlap 0.8, old for the store, against the new, undefined left out: all nine 0 of 2000, each [0.706, 0.246, 0.485, 0.428, 0.28, 0.012, 0.45, 0.826, 0.897]
+
+-- store from seed 13 less the mean of the new pairs, overlap 0.5
+  s2p matched 15 files +0.0980 [+0.0000, +0.1660] other draws [+0.0000, +0.1660] median over low end over  each 
+  s2p new     15 files +0.2175 [+0.1294, +0.4107] other draws [+0.1294, +0.4107] median over low end over  each 
+  s2p corr    14 files +0.1540 [+0.0472, +0.4818] other draws [+0.0472, +0.4950] median over low end over  each 
+  s2p f1      14 files +0.0712 [+0.0325, +0.1026] other draws [+0.0251, +0.1026] median over low end over  each 
+  fm  fm      15 files +0.0506 [+0.0269, +0.4268] other draws [+0.0269, +0.7440] median over low end over  each 
+  cm  matched 18 files +0.0200 [-0.0227, +0.0422] other draws [-0.0316, +0.0422] median over low end UNDER  each 
+  cm  new     18 files +0.1908 [+0.0565, +0.2854] other draws [+0.0598, +0.3151] median over low end over  each 
+  cm  corr    17 files +0.0917 [+0.0128, +0.2435] other draws [+0.0128, +0.2435] median over low end over  each 
+  cm  f1      17 files +0.0934 [+0.0673, +0.1220] other draws [+0.0673, +0.1220] median over low end over  each 
+  low end over the limit in 8 of 9
+
+-- the same without d001861_ACC10_k1, overlap 0.5
+  s2p matched 14 files +0.0964 [+0.0022, +0.1660] other draws [+0.0022, +0.1660] median over low end over  each 
+  s2p new     14 files +0.2532 [+0.1190, +0.4025] other draws [+0.1190, +0.4025] median over low end over  each 
+  s2p corr    13 files +0.1827 [+0.0750, +0.5258] other draws [+0.0750, +0.5258] median over low end over  each 
+  s2p f1      13 files +0.0655 [+0.0246, +0.0939] other draws [+0.0246, +0.0939] median over low end over  each 
+  fm  fm      14 files +0.0656 [+0.0269, +0.5854] other draws [+0.0269, +0.5944] median over low end over  each 
+  cm  matched 17 files +0.0250 [-0.0178, +0.0462] other draws [-0.0178, +0.0462] median over low end over  each 
+  cm  new     17 files +0.1957 [+0.0599, +0.3615] other draws [+0.0599, +0.3615] median over low end over  each 
+  cm  corr    16 files +0.1133 [+0.0204, +0.2435] other draws [+0.0204, +0.2435] median over low end over  each 
+  cm  f1      16 files +0.0979 [+0.0673, +0.1353] other draws [+0.0673, +0.1381] median over low end over  each 
+  low end over the limit in 9 of 9
+  overlap 0.5, new for the store, against the old, undefined as a store: all nine 0 of 2000, each [0.052, 0.25, 0.068, 1.0, 0.942, 0.304, 0.0, 0.03, 0.876]
+  overlap 0.5, new for the store, against the old, undefined left out: all nine 0 of 2000, each [0.052, 0.25, 0.183, 1.0, 0.942, 0.304, 0.0, 0.163, 0.968]
+  overlap 0.5, old for the store, against the new, undefined as a store: all nine 0 of 2000, each [0.566, 0.271, 0.485, 0.428, 0.28, 0.016, 0.848, 0.778, 0.874]
+  overlap 0.5, old for the store, against the new, undefined left out: all nine 0 of 2000, each [0.566, 0.271, 0.485, 0.428, 0.28, 0.016, 0.848, 0.826, 0.897]

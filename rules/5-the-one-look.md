@@ -32,10 +32,10 @@ Forecast of 27 December, 21:24, and its change of 28 December, 02:13, both befor
 
 ## What came out (28 December 2026, 04:20, by a script and read once)
 
-**20 times passes all ten conditions. 40 times fails three.** The full output is `results/look/verdict.txt`. No program crashed and every file reached both sizes. The script that fetches the results was stopped once by a restart of its server, before a verdict existed, and was started again unchanged. Two further programs, written from the rule alone, give the same verdict.
+**20 times passes all ten conditions. 40 times fails three.** The full output is `results/historical/look/verdict.txt`. No program crashed and every file reached both sizes. The script that fetches the results was stopped once by a restart of its server, before a verdict existed, and was started again unchanged. Two further programs, written from the rule alone, give the same verdict.
 
 Two-photon alone (31 recordings) and camera voltage alone (7) both fail at 20 times on the lower end of CaImAn's cells found again. They were planned as readings beside the verdict and decide nothing.
 
 ## A fault found after it (28 December 2026, 12:38)
 
-The noise drawn for the second recordings is too strong on 17 of the 40 recordings when it is summed over 8 by 8 pixels, about the size of a cell. The rule is too lenient on those. A second reading with corrected noise has its own rule, written before it ran, and joins this folder when it has been read.
+The noise drawn for the second recordings is too strong on 17 of the 40 recordings when it is summed over 8 by 8 pixels, about the size of a cell. The rule is too lenient on those. `7-corrected-look.md` has the second look with corrected noise, whose rule was written before it ran.

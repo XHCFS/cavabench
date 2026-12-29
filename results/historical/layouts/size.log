@@ -1,0 +1,9 @@
+Qi.npy in b 3 side 1 R px 38224 (0.583 of frame) blocks 38224 split 0/38224 ring px 3182 noise gain median 0.990 diff bytes 46021696 peak 1216MB
+Q1.npy out b 3 side 1 R px 24130 (0.368 of frame) blocks 24130 split 0/24130 ring px 3182 noise gain median 0.992 diff bytes 29052520 peak 874MB
+shen2 dqi 2738536 dqo 1770727 ratio 15.11
+9cf99bb3efd4252313df79c878790e800ff94e189cede051c81955f11f07ce7a  Q1.npy
+Qi.npy in b 10 side 1 R px 29448 (0.112 of frame) blocks 29448 split 0/29448 ring px 9051 noise gain median 1.014 diff bytes 5948496 peak 707MB
+Q1.npy out b 10 side 1 R px 223645 (0.853 of frame) blocks 223645 split 0/223645 ring px 9051 noise gain median 1.010 diff bytes 45176290 peak 1269MB
+allen512 dqi 402520 dqo 3003727 ratio 29.86
+b2d38f8c545d4409b274fea84c0ec04a651340aab733c624d249efa7af21992e  Q1.npy
+SIZE_DONE

@@ -1,0 +1,451 @@
+noise two halves share over 1 pixels, the lower of both pairs: median +0.001, range -0.036 to +0.037
+noise two halves share over 4 pixels, the lower of both pairs: median +0.003, range -0.493 to +0.068
+noise two halves share over 8 pixels, the lower of both pairs: median +0.017, range -0.032 to +0.243
+noise two halves share over 16 pixels, the lower of both pairs: median +0.069, range -0.040 to +0.753
+drawn noise still too strong at 8 pixels: none
+steps of 2 in noise sd: median 0.946, range 0.501 to 1.960, above 0.55 on 33, above 0.75 on 23
+steps of 3 in noise sd: median 0.500, range 0.500 to 0.514, above 0.55 on 0, above 0.75 on 0
+  0.56 0.72 1.79 1.53 1.09 1.14 0.51 1.05 0.59 0.54 1.31 1.24 1.96 0.94 0.52 0.80 0.69 1.07 1.74 0.90 1.38 0.96 0.65 0.50 0.58 0.65 0.62 1.12 1.10 1.12 1.34 0.51 0.63 0.52 0.57 0.51 1.47 1.00 0.97 1.42
+gain not positive, 2 is then 3: ['z8176722_somarchon']
+size of 20.0: 20.00 to 20.19
+size of 20.00: 20.00 to 20.20
+
+our store at 20 times (20), all 40
+  s2p matched  26 files median d +0.0019 [+0.0000, +0.1033] floor -0.02 pass
+  s2p new      26 files median d +0.3048 [+0.1435, +0.4929] floor -0.02 pass
+  s2p corr     21 files median d +0.5040 [+0.3512, +0.7231] floor -0.005 pass
+  s2p f1       21 files median d +0.0454 [+0.0000, +0.1781] floor -0.02 pass
+  cm  matched  31 files median d +0.0000 [+0.0000, +0.2500] floor -0.02 pass
+  cm  new      31 files median d +0.2500 [+0.1042, +0.4243] floor -0.02 pass
+  cm  corr     25 files median d +0.1927 [+0.0920, +0.2749] floor -0.005 pass
+  cm  f1       25 files median d +0.1772 [+0.1510, +0.2494] floor -0.02 pass
+  fm  fm       26 files median d +0.3308 [+0.2497, +0.8243] floor -0.005 pass
+  9 of nine hold
+  size median 20.01 [20.01, 20.01] range 20.00 to 20.02
+  d001559_20250531T144231_obj-1rr4pt0 has a value in 2 of the nine
+  without it
+  s2p matched  26 files median d +0.0019 [+0.0000, +0.1033] floor -0.02 pass
+  s2p new      26 files median d +0.3048 [+0.1435, +0.4929] floor -0.02 pass
+  s2p corr     21 files median d +0.5040 [+0.3512, +0.7231] floor -0.005 pass
+  s2p f1       21 files median d +0.0454 [+0.0000, +0.1781] floor -0.02 pass
+  cm  matched  30 files median d +0.0417 [+0.0000, +0.2500] floor -0.02 pass
+  cm  new      30 files median d +0.2917 [+0.1146, +0.4622] floor -0.02 pass
+  cm  corr     25 files median d +0.1927 [+0.0920, +0.2749] floor -0.005 pass
+  cm  f1       25 files median d +0.1772 [+0.1510, +0.2494] floor -0.02 pass
+  fm  fm       26 files median d +0.3308 [+0.2497, +0.8243] floor -0.005 pass
+  9 of nine hold
+  all ten conditions at 20 times PASS
+
+our store at 10 times (10), all 40
+  s2p matched  26 files median d +0.1528 [+0.0364, +0.3524] floor -0.02 pass
+  s2p new      26 files median d +0.4201 [+0.2544, +0.6932] floor -0.02 pass
+  s2p corr     21 files median d +0.5772 [+0.4413, +0.8681] floor -0.005 pass
+  s2p f1       21 files median d +0.1225 [+0.0556, +0.2712] floor -0.02 pass
+  cm  matched  31 files median d +0.0972 [+0.0000, +0.2500] floor -0.02 pass
+  cm  new      31 files median d +0.2587 [+0.1666, +0.3750] floor -0.02 pass
+  cm  corr     25 files median d +0.2020 [+0.0947, +0.3308] floor -0.005 pass
+  cm  f1       25 files median d +0.2368 [+0.2118, +0.3569] floor -0.02 pass
+  fm  fm       26 files median d +0.3742 [+0.2737, +0.9040] floor -0.005 pass
+  9 of nine hold
+  size median 10.00 [10.00, 10.00] range 10.00 to 10.00
+  d001559_20250531T144231_obj-1rr4pt0 has a value in 2 of the nine
+  without it
+  s2p matched  26 files median d +0.1528 [+0.0364, +0.3524] floor -0.02 pass
+  s2p new      26 files median d +0.4201 [+0.2544, +0.6932] floor -0.02 pass
+  s2p corr     21 files median d +0.5772 [+0.4413, +0.8681] floor -0.005 pass
+  s2p f1       21 files median d +0.1225 [+0.0556, +0.2712] floor -0.02 pass
+  cm  matched  30 files median d +0.0975 [+0.0000, +0.2708] floor -0.02 pass
+  cm  new      30 files median d +0.2960 [+0.1458, +0.4375] floor -0.02 pass
+  cm  corr     25 files median d +0.2020 [+0.0947, +0.3308] floor -0.005 pass
+  cm  f1       25 files median d +0.2368 [+0.2118, +0.3569] floor -0.02 pass
+  fm  fm       26 files median d +0.3742 [+0.2737, +0.9040] floor -0.005 pass
+  9 of nine hold
+  all ten conditions at 10 times PASS
+
+the Anscombe codec with the fitted gain (2), all 40
+  s2p matched  26 files median d +0.0053 [-0.0136, +0.5834] floor -0.02 pass
+  s2p new      26 files median d +0.4747 [+0.1111, +0.8750] floor -0.02 pass
+  s2p corr     21 files median d +0.5242 [+0.3930, +0.5702] floor -0.005 pass
+  s2p f1       21 files median d +0.0986 [+0.0000, +0.5063] floor -0.02 pass
+  cm  matched  31 files median d +0.0000 [+0.0000, +0.0979] floor -0.02 pass
+  cm  new      31 files median d +0.1250 [+0.0000, +0.3333] floor -0.02 pass
+  cm  corr     25 files median d +0.2085 [+0.0927, +0.3545] floor -0.005 pass
+  cm  f1       25 files median d +0.2721 [+0.2166, +0.3988] floor -0.02 pass
+  fm  fm       26 files median d +0.3481 [+0.2451, +0.4820] floor -0.005 pass
+  9 of nine hold
+  size median 4.46 [4.02, 5.02] range 3.53 to 8.88
+  d001559_20250531T144231_obj-1rr4pt0 has a value in 2 of the nine
+  without it
+  s2p matched  26 files median d +0.0053 [-0.0136, +0.5834] floor -0.02 pass
+  s2p new      26 files median d +0.4747 [+0.1111, +0.8750] floor -0.02 pass
+  s2p corr     21 files median d +0.5242 [+0.3930, +0.5702] floor -0.005 pass
+  s2p f1       21 files median d +0.0986 [+0.0000, +0.5063] floor -0.02 pass
+  cm  matched  30 files median d +0.0000 [+0.0000, +0.1323] floor -0.02 pass
+  cm  new      30 files median d +0.1458 [+0.0198, +0.3542] floor -0.02 pass
+  cm  corr     25 files median d +0.2085 [+0.0927, +0.3545] floor -0.005 pass
+  cm  f1       25 files median d +0.2721 [+0.2166, +0.3988] floor -0.02 pass
+  fm  fm       26 files median d +0.3481 [+0.2451, +0.4820] floor -0.005 pass
+  9 of nine hold
+  size of dj-photon-codecs' coder median 4.50 [3.97, 5.56] range 2.65 to 8.93
+
+every pixel in steps of half its noise (3), all 40
+  s2p matched  26 files median d +0.3784 [+0.3354, +0.7699] floor -0.02 pass
+  s2p new      26 files median d +0.5193 [+0.4009, +0.8438] floor -0.02 pass
+  s2p corr     21 files median d +0.6385 [+0.4969, +0.9361] floor -0.005 pass
+  s2p f1       21 files median d +0.1429 [+0.0556, +0.3927] floor -0.02 pass
+  cm  matched  31 files median d +0.2500 [+0.0833, +0.4167] floor -0.02 pass
+  cm  new      31 files median d +0.3000 [+0.0903, +0.6250] floor -0.02 pass
+  cm  corr     25 files median d +0.2081 [+0.1461, +0.3543] floor -0.005 pass
+  cm  f1       25 files median d +0.3144 [+0.2660, +0.4525] floor -0.02 pass
+  fm  fm       26 files median d +0.3831 [+0.2809, +0.9191] floor -0.005 pass
+  9 of nine hold
+  size median 3.77 [3.71, 3.78] range 3.60 to 3.98
+  d001559_20250531T144231_obj-1rr4pt0 has a value in 2 of the nine
+  without it
+  s2p matched  26 files median d +0.3784 [+0.3354, +0.7699] floor -0.02 pass
+  s2p new      26 files median d +0.5193 [+0.4009, +0.8438] floor -0.02 pass
+  s2p corr     21 files median d +0.6385 [+0.4969, +0.9361] floor -0.005 pass
+  s2p f1       21 files median d +0.1429 [+0.0556, +0.3927] floor -0.02 pass
+  cm  matched  30 files median d +0.2500 [+0.0903, +0.4271] floor -0.02 pass
+  cm  new      30 files median d +0.3132 [+0.1076, +0.6458] floor -0.02 pass
+  cm  corr     25 files median d +0.2081 [+0.1461, +0.3543] floor -0.005 pass
+  cm  f1       25 files median d +0.3144 [+0.2660, +0.4525] floor -0.02 pass
+  fm  fm       26 files median d +0.3831 [+0.2809, +0.9191] floor -0.005 pass
+  9 of nine hold
+  with z8176722_somarchon as the exact movie
+  s2p matched  26 files median d +0.3784 [+0.3354, +0.7699] floor -0.02 pass
+  s2p new      26 files median d +0.5193 [+0.4009, +0.8438] floor -0.02 pass
+  s2p corr     21 files median d +0.6385 [+0.4969, +0.9361] floor -0.005 pass
+  s2p f1       21 files median d +0.1429 [+0.0556, +0.3927] floor -0.02 pass
+  cm  matched  31 files median d +0.2500 [+0.0972, +0.4167] floor -0.02 pass
+  cm  new      31 files median d +0.3265 [+0.1250, +0.6250] floor -0.02 pass
+  cm  corr     25 files median d +0.2081 [+0.1461, +0.3543] floor -0.005 pass
+  cm  f1       25 files median d +0.3144 [+0.2749, +0.4525] floor -0.02 pass
+  fm  fm       26 files median d +0.3831 [+0.2809, +0.9191] floor -0.005 pass
+  9 of nine hold
+  size of dj-photon-codecs' coder median 3.23 [3.03, 3.38] range 2.67 to 3.94
+
+x265 on the Anscombe transform (20.0), all 40
+  s2p matched  26 files median d +0.0000 [-0.4374, +0.0000] floor -0.02 FAIL
+  s2p new      26 files median d -0.2737 [-1.5764, +0.4435] floor -0.02 FAIL
+  s2p corr     21 files median d -0.0445 [-0.0535, +0.2711] floor -0.005 FAIL
+  s2p f1       21 files median d -0.3102 [-0.8889, +0.0000] floor -0.02 FAIL
+  cm  matched  31 files median d +0.0000 [+0.0000, +0.1316] floor -0.02 pass
+  cm  new      31 files median d +0.0000 [-0.2500, +0.0279] floor -0.02 FAIL
+  cm  corr     25 files median d +0.1398 [+0.0759, +0.2962] floor -0.005 pass
+  cm  f1       25 files median d +0.1200 [+0.0286, +0.1912] floor -0.02 pass
+  fm  fm       26 files median d +0.1223 [-0.0029, +0.2377] floor -0.005 pass
+  4 of nine hold
+  size median 20.08 [20.05, 20.12] range 20.00 to 20.19
+  d001559_20250531T144231_obj-1rr4pt0 has a value in 2 of the nine
+  without it
+  s2p matched  26 files median d +0.0000 [-0.4374, +0.0000] floor -0.02 FAIL
+  s2p new      26 files median d -0.2737 [-1.5764, +0.4435] floor -0.02 FAIL
+  s2p corr     21 files median d -0.0445 [-0.0535, +0.2711] floor -0.005 FAIL
+  s2p f1       21 files median d -0.3102 [-0.8889, +0.0000] floor -0.02 FAIL
+  cm  matched  30 files median d +0.0000 [+0.0000, +0.1491] floor -0.02 pass
+  cm  new      30 files median d +0.0000 [-0.2083, +0.0640] floor -0.02 FAIL
+  cm  corr     25 files median d +0.1398 [+0.0759, +0.2962] floor -0.005 pass
+  cm  f1       25 files median d +0.1200 [+0.0286, +0.1912] floor -0.02 pass
+  fm  fm       26 files median d +0.1223 [-0.0029, +0.2377] floor -0.005 pass
+  4 of nine hold
+  all ten conditions at 20 times FAIL
+
+x265 on the values (20.00), all 40
+  s2p matched  26 files median d +0.0000 [-0.4157, +0.0000] floor -0.02 FAIL
+  s2p new      26 files median d -0.6576 [-2.3611, +0.4770] floor -0.02 FAIL
+  s2p corr     21 files median d -0.0422 [-0.0525, +0.3146] floor -0.005 FAIL
+  s2p f1       21 files median d -0.2278 [-0.8889, +0.1661] floor -0.02 FAIL
+  cm  matched  31 files median d +0.0000 [-0.0001, +0.0000] floor -0.02 pass
+  cm  new      31 files median d -0.1181 [-0.3750, +0.0000] floor -0.02 FAIL
+  cm  corr     25 files median d +0.1625 [+0.0698, +0.3094] floor -0.005 pass
+  cm  f1       25 files median d +0.1648 [+0.0566, +0.2463] floor -0.02 pass
+  fm  fm       26 files median d +0.1293 [-0.0045, +0.2410] floor -0.005 pass
+  4 of nine hold
+  size median 20.09 [20.07, 20.12] range 20.00 to 20.20
+  d001559_20250531T144231_obj-1rr4pt0 has a value in 2 of the nine
+  without it
+  s2p matched  26 files median d +0.0000 [-0.4157, +0.0000] floor -0.02 FAIL
+  s2p new      26 files median d -0.6576 [-2.3611, +0.4770] floor -0.02 FAIL
+  s2p corr     21 files median d -0.0422 [-0.0525, +0.3146] floor -0.005 FAIL
+  s2p f1       21 files median d -0.2278 [-0.8889, +0.1661] floor -0.02 FAIL
+  cm  matched  30 files median d +0.0000 [-0.0278, +0.0000] floor -0.02 FAIL
+  cm  new      30 files median d -0.0835 [-0.3541, +0.0000] floor -0.02 FAIL
+  cm  corr     25 files median d +0.1625 [+0.0698, +0.3094] floor -0.005 pass
+  cm  f1       25 files median d +0.1648 [+0.0566, +0.2463] floor -0.02 pass
+  fm  fm       26 files median d +0.1293 [-0.0045, +0.2410] floor -0.005 pass
+  3 of nine hold
+  all ten conditions at 20 times FAIL
+
+our store at 20 times, corrected less first noise, the same recordings
+  s2p matched  25 files +0.0000 [-0.0089, +0.0124]
+  s2p new      25 files +0.0000 [-0.1388, +0.1268]
+  s2p corr     19 files -0.0003 [-0.0096, +0.0036]
+  s2p f1       19 files +0.0000 [-0.0318, +0.0050]
+   cm matched  29 files +0.0000 [-0.1328, +0.1250]
+   cm new      29 files +0.0903 [-0.1643, +0.5000]
+   cm corr     24 files -0.0104 [-0.0256, -0.0020]
+   cm f1       24 files +0.0174 [-0.0166, +0.0427]
+   fm fm       25 files +0.0043 [-0.0034, +0.0074]
+
+our store at 20 times (20), without the nine fly recordings, beside the verdict
+  s2p matched  17 files median d +0.0000 [+0.0000, +0.2727] floor -0.02 pass
+  s2p new      17 files median d +0.4929 [+0.0833, +1.0000] floor -0.02 pass
+  s2p corr     12 files median d +0.3383 [+0.0602, +0.3855] floor -0.005 pass
+  s2p f1       12 files median d +0.1936 [+0.0000, +0.2548] floor -0.02 pass
+  cm  matched  23 files median d +0.0000 [+0.0000, +0.1842] floor -0.02 pass
+  cm  new      23 files median d +0.3333 [+0.0921, +0.4243] floor -0.02 pass
+  cm  corr     20 files median d +0.1941 [+0.1075, +0.2890] floor -0.005 pass
+  cm  f1       20 files median d +0.1851 [+0.1422, +0.2445] floor -0.02 pass
+  fm  fm       17 files median d +0.2497 [+0.1719, +0.3305] floor -0.005 pass
+  9 of nine hold
+
+our store at 20 times (20), the 31 two-photon recordings, beside the verdict
+  s2p matched  22 files median d +0.0056 [+0.0000, +0.1128] floor -0.02 pass
+  s2p new      22 files median d +0.3048 [+0.1626, +0.4965] floor -0.02 pass
+  s2p corr     18 files median d +0.6176 [+0.3796, +0.7249] floor -0.005 pass
+  s2p f1       18 files median d +0.0505 [+0.0000, +0.2092] floor -0.02 pass
+  cm  matched  22 files median d +0.1250 [+0.0000, +0.3333] floor -0.02 pass
+  cm  new      22 files median d +0.3334 [+0.1771, +0.6666] floor -0.02 pass
+  cm  corr     17 files median d +0.2061 [+0.0920, +0.2858] floor -0.005 pass
+  cm  f1       17 files median d +0.1603 [+0.1427, +0.2396] floor -0.02 pass
+  fm  fm       22 files median d +0.4128 [+0.3036, +0.8260] floor -0.005 pass
+  9 of nine hold
+
+our store at 20 times (20), the 7 camera recordings, beside the verdict
+  s2p matched   2 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  s2p new       2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p corr      1 files median d +0.0382 [+0.0382, +0.0382] floor -0.005 pass
+  s2p f1        1 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  cm  matched   7 files median d +0.0000 [-0.0833, +0.1666] floor -0.02 FAIL
+  cm  new       7 files median d +0.1250 [-0.3334, +0.3357] floor -0.02 FAIL
+  cm  corr      6 files median d +0.1520 [+0.0464, +0.2440] floor -0.005 pass
+  cm  f1        6 files median d +0.2631 [+0.1431, +0.3100] floor -0.02 pass
+  fm  fm        2 files median d +0.0046 [+0.0044, +0.0047] floor -0.005 pass
+  7 of nine hold
+
+our store at 10 times (10), without the nine fly recordings, beside the verdict
+  s2p matched  17 files median d +0.3333 [+0.0000, +0.5556] floor -0.02 pass
+  s2p new      17 files median d +0.6932 [+0.2396, +1.0000] floor -0.02 pass
+  s2p corr     12 files median d +0.4079 [+0.0932, +0.5288] floor -0.005 pass
+  s2p f1       12 files median d +0.2912 [+0.1299, +0.4384] floor -0.02 pass
+  cm  matched  23 files median d +0.0833 [+0.0000, +0.2500] floor -0.02 pass
+  cm  new      23 files median d +0.3333 [+0.2152, +0.5556] floor -0.02 pass
+  cm  corr     20 files median d +0.2203 [+0.1129, +0.3399] floor -0.005 pass
+  cm  f1       20 files median d +0.2367 [+0.1784, +0.3570] floor -0.02 pass
+  fm  fm       17 files median d +0.2737 [+0.1832, +0.3675] floor -0.005 pass
+  9 of nine hold
+
+our store at 10 times (10), the 31 two-photon recordings, beside the verdict
+  s2p matched  22 files median d +0.1605 [+0.0775, +0.4000] floor -0.02 pass
+  s2p new      22 files median d +0.4201 [+0.2615, +0.6511] floor -0.02 pass
+  s2p corr     18 files median d +0.7902 [+0.5029, +0.8684] floor -0.005 pass
+  s2p f1       18 files median d +0.1322 [+0.0505, +0.3113] floor -0.02 pass
+  cm  matched  22 files median d +0.1667 [+0.0000, +0.3646] floor -0.02 pass
+  cm  new      22 files median d +0.3333 [+0.2152, +0.5556] floor -0.02 pass
+  cm  corr     17 files median d +0.2399 [+0.0947, +0.3688] floor -0.005 pass
+  cm  f1       17 files median d +0.2368 [+0.1867, +0.3572] floor -0.02 pass
+  fm  fm       22 files median d +0.4518 [+0.3338, +0.9069] floor -0.005 pass
+  9 of nine hold
+
+our store at 10 times (10), the 7 camera recordings, beside the verdict
+  s2p matched   2 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  s2p new       2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p corr      1 files median d +0.0457 [+0.0457, +0.0457] floor -0.005 pass
+  s2p f1        1 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  cm  matched   7 files median d +0.0972 [-0.0833, +0.2500] floor -0.02 FAIL
+  cm  new       7 files median d +0.1666 [+0.0903, +0.2587] floor -0.02 pass
+  cm  corr      6 files median d +0.1647 [+0.0579, +0.2664] floor -0.005 pass
+  cm  f1        6 files median d +0.3550 [+0.2014, +0.4301] floor -0.02 pass
+  fm  fm        2 files median d +0.0050 [+0.0047, +0.0053] floor -0.005 pass
+  8 of nine hold
+
+the Anscombe codec with the fitted gain (2), without the nine fly recordings, beside the verdict
+  s2p matched  17 files median d +0.5625 [+0.0000, +0.8921] floor -0.02 pass
+  s2p new      17 files median d +0.8750 [+0.2188, +1.0000] floor -0.02 pass
+  s2p corr     12 files median d +0.4717 [+0.2622, +0.6279] floor -0.005 pass
+  s2p f1       12 files median d +0.5063 [+0.2475, +0.5425] floor -0.02 pass
+  cm  matched  23 files median d +0.0000 [+0.0000, +0.1666] floor -0.02 pass
+  cm  new      23 files median d +0.1250 [+0.0000, +0.3750] floor -0.02 pass
+  cm  corr     20 files median d +0.2141 [+0.1339, +0.3583] floor -0.005 pass
+  cm  f1       20 files median d +0.3010 [+0.2323, +0.4245] floor -0.02 pass
+  fm  fm       17 files median d +0.2807 [+0.1896, +0.3757] floor -0.005 pass
+  9 of nine hold
+
+the Anscombe codec with the fitted gain (2), the 31 two-photon recordings, beside the verdict
+  s2p matched  22 files median d +0.0000 [-0.0425, +0.5625] floor -0.02 FAIL
+  s2p new      22 files median d +0.4747 [+0.1052, +0.8403] floor -0.02 pass
+  s2p corr     18 files median d +0.5455 [+0.4060, +0.5926] floor -0.005 pass
+  s2p f1       18 files median d +0.0980 [-0.0512, +0.5136] floor -0.02 FAIL
+  cm  matched  22 files median d +0.0000 [+0.0000, +0.2083] floor -0.02 pass
+  cm  new      22 files median d +0.2917 [+0.1000, +0.5000] floor -0.02 pass
+  cm  corr     17 files median d +0.2544 [-0.7974, +0.3967] floor -0.005 FAIL
+  cm  f1       17 files median d +0.2696 [-0.3788, +0.3580] floor -0.02 FAIL
+  fm  fm       22 files median d +0.3788 [+0.2963, +0.4983] floor -0.005 pass
+  5 of nine hold
+
+the Anscombe codec with the fitted gain (2), the 7 camera recordings, beside the verdict
+  s2p matched   2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p new       2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p corr      1 files median d +0.0495 [+0.0495, +0.0495] floor -0.005 pass
+  s2p f1        1 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  cm  matched   7 files median d +0.0833 [+0.0000, +0.0979] floor -0.02 pass
+  cm  new       7 files median d +0.0000 [-0.1667, +0.1819] floor -0.02 FAIL
+  cm  corr      6 files median d +0.1773 [+0.0608, +0.2815] floor -0.005 pass
+  cm  f1        6 files median d +0.4678 [+0.2602, +0.5285] floor -0.02 pass
+  fm  fm        2 files median d +0.0053 [+0.0050, +0.0056] floor -0.005 pass
+  8 of nine hold
+
+our store at 20 times less the Anscombe codec with the fitted gain, paired, decides nothing
+  s2p matched  26 files +0.0000 [-0.4078, +0.0284]
+  s2p new      26 files -0.0388 [-0.3153, +0.0000]
+  s2p corr     21 files -0.0493 [-0.1490, +0.1548]
+  s2p f1       21 files -0.0986 [-0.2656, +0.0000]
+   cm matched  31 files +0.0000 [+0.0000, +0.0000]
+   cm new      31 files +0.0000 [+0.0000, +0.1667]
+   cm corr     25 files -0.0243 [-0.0675, -0.0156]
+   cm f1       25 files -0.1052 [-0.1624, -0.0492]
+   fm fm       26 files -0.0066 [-0.0287, +0.2056]
+
+every pixel in steps of half its noise (3), without the nine fly recordings, beside the verdict
+  s2p matched  17 files median d +0.7273 [+0.2000, +1.0000] floor -0.02 pass
+  s2p new      17 files median d +0.8438 [+0.5000, +1.0000] floor -0.02 pass
+  s2p corr     12 files median d +0.4479 [+0.1265, +0.6014] floor -0.005 pass
+  s2p f1       12 files median d +0.4286 [+0.2588, +0.5696] floor -0.02 pass
+  cm  matched  23 files median d +0.1666 [+0.0833, +0.3286] floor -0.02 pass
+  cm  new      23 files median d +0.2632 [+0.0000, +0.6250] floor -0.02 pass
+  cm  corr     20 files median d +0.2262 [+0.1555, +0.3649] floor -0.005 pass
+  cm  f1       20 files median d +0.3246 [+0.2869, +0.4654] floor -0.02 pass
+  fm  fm       17 files median d +0.2809 [+0.1902, +0.3773] floor -0.005 pass
+  9 of nine hold
+
+every pixel in steps of half its noise (3), the 31 two-photon recordings, beside the verdict
+  s2p matched  22 files median d +0.3784 [+0.3438, +0.7273] floor -0.02 pass
+  s2p new      22 files median d +0.5193 [+0.4024, +0.8502] floor -0.02 pass
+  s2p corr     18 files median d +0.8176 [+0.5745, +0.9369] floor -0.005 pass
+  s2p f1       18 files median d +0.1327 [+0.0505, +0.4644] floor -0.02 pass
+  cm  matched  22 files median d +0.3250 [+0.1250, +0.5000] floor -0.02 pass
+  cm  new      22 files median d +0.6156 [+0.2500, +0.8334] floor -0.02 pass
+  cm  corr     17 files median d +0.2593 [+0.1649, +0.4017] floor -0.005 pass
+  cm  f1       17 files median d +0.3144 [+0.2660, +0.4783] floor -0.02 pass
+  fm  fm       22 files median d +0.4621 [+0.3428, +0.9223] floor -0.005 pass
+  9 of nine hold
+
+every pixel in steps of half its noise (3), the 7 camera recordings, beside the verdict
+  s2p matched   2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p new       2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p corr      1 files median d +0.0495 [+0.0495, +0.0495] floor -0.005 pass
+  s2p f1        1 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  cm  matched   7 files median d +0.0833 [+0.0000, +0.3286] floor -0.02 pass
+  cm  new       7 files median d +0.0903 [-0.1667, +0.2587] floor -0.02 FAIL
+  cm  corr      6 files median d +0.1767 [+0.0617, +0.2812] floor -0.005 pass
+  cm  f1        6 files median d +0.4496 [+0.2598, +0.5226] floor -0.02 pass
+  fm  fm        2 files median d +0.0053 [+0.0050, +0.0056] floor -0.005 pass
+  8 of nine hold
+
+our store at 20 times less every pixel in steps of half its noise, paired, decides nothing
+  s2p matched  26 files -0.3656 [-0.5000, -0.3130]
+  s2p new      26 files -0.1460 [-0.2963, -0.0561]
+  s2p corr     21 files -0.2080 [-0.2127, -0.1497]
+  s2p f1       21 files -0.1429 [-0.2749, +0.0000]
+   cm matched  31 files +0.0000 [-0.0921, +0.0000]
+   cm new      31 files +0.0000 [-0.1711, +0.0000]
+   cm corr     25 files -0.0489 [-0.0774, -0.0227]
+   cm f1       25 files -0.1598 [-0.2031, -0.1051]
+   fm fm       26 files -0.0501 [-0.0943, -0.0354]
+
+x265 on the Anscombe transform (20.0), without the nine fly recordings, beside the verdict
+  s2p matched  17 files median d +0.0000 [+0.0000, +0.0833] floor -0.02 pass
+  s2p new      17 files median d -1.4166 [-3.5000, -0.3251] floor -0.02 FAIL
+  s2p corr     12 files median d +0.2750 [-0.0708, +0.4305] floor -0.005 FAIL
+  s2p f1       12 files median d +0.0306 [-0.1868, +0.2262] floor -0.02 FAIL
+  cm  matched  23 files median d +0.0000 [-0.0833, +0.1666] floor -0.02 FAIL
+  cm  new      23 files median d +0.0000 [-0.3750, +0.0279] floor -0.02 FAIL
+  cm  corr     20 files median d +0.1443 [+0.1024, +0.3000] floor -0.005 pass
+  cm  f1       20 files median d +0.1219 [+0.0831, +0.1935] floor -0.02 pass
+  fm  fm       17 files median d +0.2301 [+0.1549, +0.2940] floor -0.005 pass
+  4 of nine hold
+
+x265 on the Anscombe transform (20.0), the 31 two-photon recordings, beside the verdict
+  s2p matched  22 files median d +0.0000 [-0.4383, +0.0000] floor -0.02 FAIL
+  s2p new      22 files median d -0.6988 [-2.2972, +0.4919] floor -0.02 FAIL
+  s2p corr     18 files median d -0.0503 [-0.0542, +0.2711] floor -0.005 FAIL
+  s2p f1       18 files median d -0.7159 [-0.9218, -0.0165] floor -0.02 FAIL
+  cm  matched  22 files median d +0.1042 [+0.0000, +0.2500] floor -0.02 pass
+  cm  new      22 files median d +0.0000 [-0.1458, +0.2500] floor -0.02 FAIL
+  cm  corr     17 files median d +0.2198 [+0.0944, +0.3322] floor -0.005 pass
+  cm  f1       17 files median d +0.1477 [+0.0803, +0.2124] floor -0.02 pass
+  fm  fm       22 files median d +0.1960 [-0.0128, +0.2561] floor -0.005 FAIL
+  3 of nine hold
+
+x265 on the Anscombe transform (20.0), the 7 camera recordings, beside the verdict
+  s2p matched   2 files median d -0.5000 [-1.0000, +0.0000] floor -0.02 FAIL
+  s2p new       2 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  s2p corr      1 files median d +0.0272 [+0.0272, +0.0272] floor -0.005 pass
+  s2p f1        1 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  cm  matched   7 files median d -0.0833 [-0.2868, -0.0833] floor -0.02 FAIL
+  cm  new       7 files median d -0.3750 [-0.5000, +0.0000] floor -0.02 FAIL
+  cm  corr      6 files median d +0.0844 [+0.0350, +0.1543] floor -0.005 pass
+  cm  f1        6 files median d +0.0743 [+0.0116, +0.1575] floor -0.02 pass
+  fm  fm        2 files median d +0.0031 [+0.0019, +0.0043] floor -0.005 pass
+  6 of nine hold
+
+our store at 20 times less x265 on the Anscombe transform, paired, decides nothing
+  s2p matched  26 files +0.2475 [+0.0000, +0.4281]
+  s2p new      26 files +0.9091 [-0.2227, +1.5000]
+  s2p corr     21 files +0.0801 [+0.0000, +0.7748]
+  s2p f1       21 files +0.1458 [+0.0132, +1.0000]
+   cm matched  31 files +0.0000 [+0.0000, +0.1539]
+   cm new      31 files +0.3334 [+0.0000, +0.5000]
+   cm corr     25 files -0.0055 [-0.0230, +0.0216]
+   cm f1       25 files +0.0609 [+0.0033, +0.1531]
+   fm fm       26 files +0.0336 [+0.0080, +0.8149]
+
+x265 on the values (20.00), without the nine fly recordings, beside the verdict
+  s2p matched  17 files median d +0.0000 [+0.0000, +0.1389] floor -0.02 pass
+  s2p new      17 files median d -2.0000 [-7.5000, -0.8081] floor -0.02 FAIL
+  s2p corr     12 files median d +0.3202 [+0.0698, +0.4739] floor -0.005 pass
+  s2p f1       12 files median d +0.1822 [-0.0478, +0.3037] floor -0.02 FAIL
+  cm  matched  23 files median d +0.0000 [-0.0833, +0.0625] floor -0.02 FAIL
+  cm  new      23 files median d -0.1579 [-0.3750, +0.0000] floor -0.02 FAIL
+  cm  corr     20 files median d +0.1834 [+0.0989, +0.3144] floor -0.005 pass
+  cm  f1       20 files median d +0.1946 [+0.0869, +0.2607] floor -0.02 pass
+  fm  fm       17 files median d +0.2410 [+0.1608, +0.3070] floor -0.005 pass
+  5 of nine hold
+
+x265 on the values (20.00), the 31 two-photon recordings, beside the verdict
+  s2p matched  22 files median d +0.0000 [-0.4383, +0.0000] floor -0.02 FAIL
+  s2p new      22 files median d -1.1055 [-3.8698, +0.4986] floor -0.02 FAIL
+  s2p corr     18 files median d -0.0467 [-0.0538, +0.3146] floor -0.005 FAIL
+  s2p f1       18 files median d -0.5837 [-0.9218, +0.1984] floor -0.02 FAIL
+  cm  matched  22 files median d +0.0000 [+0.0000, +0.0417] floor -0.02 pass
+  cm  new      22 files median d +0.0000 [-0.3248, +0.2083] floor -0.02 FAIL
+  cm  corr     17 files median d +0.2453 [+0.0546, +0.3476] floor -0.005 pass
+  cm  f1       17 files median d +0.1648 [-0.0017, +0.2955] floor -0.02 pass
+  fm  fm       22 files median d +0.2017 [-0.0188, +0.2693] floor -0.005 FAIL
+  3 of nine hold
+
+x265 on the values (20.00), the 7 camera recordings, beside the verdict
+  s2p matched   2 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  s2p new       2 files median d +0.5000 [+0.0000, +1.0000] floor -0.02 pass
+  s2p corr      1 files median d +0.0457 [+0.0457, +0.0457] floor -0.005 pass
+  s2p f1        1 files median d +0.0000 [+0.0000, +0.0000] floor -0.02 pass
+  cm  matched   7 files median d -0.0833 [-0.1328, +0.0000] floor -0.02 FAIL
+  cm  new       7 files median d -0.5000 [-1.0347, -0.0490] floor -0.02 FAIL
+  cm  corr      6 files median d +0.1321 [+0.0466, +0.2568] floor -0.005 pass
+  cm  f1        6 files median d +0.2225 [+0.0513, +0.2607] floor -0.02 pass
+  fm  fm        2 files median d +0.0044 [+0.0043, +0.0046] floor -0.005 pass
+  7 of nine hold
+
+our store at 20 times less x265 on the values, paired, decides nothing
+  s2p matched  26 files +0.0277 [+0.0000, +0.4000]
+  s2p new      26 files +0.9445 [-0.2221, +3.0000]
+  s2p corr     21 files +0.0366 [-0.0075, +0.7748]
+  s2p f1       21 files +0.0955 [+0.0000, +1.0000]
+   cm matched  31 files +0.0000 [+0.0000, +0.2222]
+   cm new      31 files +0.3334 [+0.0000, +0.6667]
+   cm corr     25 files -0.0115 [-0.0311, +0.0103]
+   cm f1       25 files +0.0036 [-0.0441, +0.0944]
+   fm fm       26 files +0.0240 [+0.0012, +0.8314]
+
+BY THE RULE: the claim stands at 20 times under both yardsticks

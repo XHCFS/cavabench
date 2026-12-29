@@ -1,0 +1,1255 @@
+line	printed	value	verdict	source	how
+26	two	2	ok	wording	the sentence counts them
+26	2	1.92308	ok	helper/paper_src/e112/v/root/*.log	s2p, smallest share found again at 0.8, percent
+26	46	45.7143	ok	helper/paper_src/e112/v/root/*.log	s2p, largest share found again at 0.8, percent
+26	54	53.8889	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.8, percent
+26	78	77.5701	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.8, percent
+26	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+26	63	62.8571	ok	helper/paper_src/e112/v/root/*.log	s2p, smallest share found again at 0.5, percent
+26	76	75.7895	ok	helper/paper_src/e112/v/root/*.log	s2p, largest share found again at 0.5, percent
+26	86	85.5556	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.5, percent
+26	94	94.3925	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.5, percent
+26	0.5	0.5	ok	JOURNAL.md:4497	stated there
+28	ten	10	ok	results/txr_test/m.tsv	measures and the size
+28	48	48	ok	repo/results/shapes.tsv	files counted
+28	12	12	ok	repo/figures/labs.tsv	labs of the 48 files counted
+30	40	40	ok	repo/results/shapes.tsv	files counted
+30	ten	10	ok	results/txr_test/m.tsv	measures and the size
+30	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+30	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+30	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+30	two	2	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	measures that fail
+30	0.5	0.5	ok	JOURNAL.md:4497	stated there
+30	75	75.395	ok	results/txr_test/r_full.tsv	median
+32	4.5	4.4551	ok	helper/paper_src/e110/n/root/r_2.tsv	median size
+32	five	5	ok	helper/paper_src/e110/n/root/m_20.00.tsv	measures that fail
+32	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+45	20	20	ok	paper/NOVELTY.md:6	from the cited paper
+45	300	300	ok	paper/NOVELTY.md:6	from the cited paper
+46	1,000	1000	ok	helper2/novelty_fc.md:6	from the cited project
+57	48	48	ok	repo/results/shapes.tsv	files counted
+59	One	1	ok	wording	the first store
+59	40	40	ok	repo/results/shapes.tsv	files counted
+59	one	1	ok	results/txr_test/m.tsv	conditions that fail
+59	ten	10	ok	results/txr_test/m.tsv	measures and the size
+60	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+61	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+61	4.5	4.4551	ok	helper/paper_src/e110/n/root/r_2.tsv	median size
+66	16	16	ok	data/bench/README.md:4	stated there
+71	8	8	ok	results/baselines.csv	codecs counted
+71	two	2	ok	results/baselines.csv	zstd19 and zstd22long
+76	8	8	ok	repo/codec/FORMAT.md:59	stated there
+76	ten	10	ok	repo/codec/FORMAT.md:27	stated there
+76	six	6	ok	repo/codec/FORMAT.md	terms of the prediction counted
+76	four	4	ok	repo/codec/FORMAT.md	terms of the prediction counted
+76	two	2	ok	repo/codec/FORMAT.md:84	p1 and p2, the two frames before
+77	100	100	ok	repo/codec/FORMAT.md:129	frames 8 to 108
+78	one	1	ok	wording	a table a bin
+78	64	64	ok	repo/codec/FORMAT.md:61	stated there
+83	two	2	ok	wording	a pair
+85	half	0.5	ok	JOURNAL.md:2378	stated there
+86	two	2	ok	helper/paper_src/e100/m_dev8_T20.tsv	columns a and b
+90	one	1	ok	wording	the whole frame
+92	two	2	ok	wording	a pair
+92	1.2	1.2	ok	helper/paper_src/e110/yard/part*.txt	largest difference at one pixel, percent
+92	40	40	ok	repo/results/shapes.tsv	files counted
+93	8	8	ok	JOURNAL.md:4114	stated there
+93	8	8	ok	JOURNAL.md:4114	stated there
+93	1.07	1.06865	ok	helper/paper_src/e110/yard/part*.txt	median at 8 pixels
+93	0.97	0.9738	ok	helper/paper_src/e110/yard/part*.txt	smallest
+93	2.49	2.4898	ok	helper/paper_src/e110/yard/part*.txt	largest
+93	1.10	1.1	ok	JOURNAL.md:4110	stated there
+93	17	17	ok	helper/paper_src/e110/yard/part*.txt	files above 1.10 at 8 pixels
+94	1.08	1.081	ok	helper/paper_src/e111/yard27/out.txt	tuning, median at 8 pixels
+94	1.05	1.048	ok	helper/paper_src/e111/yard27/out.txt	smallest
+94	1.38	1.384	ok	helper/paper_src/e111/yard27/out.txt	largest
+94	1.21	1.205	tie	helper/paper_src/e111/yard27/out.txt	validation, median at 8 pixels
+94	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+94	0.91	0.908	ok	helper/paper_src/e111/yard27/out.txt	smallest
+94	17.2	17.204	ok	helper/paper_src/e111/yard27/out.txt	largest
+94	1.10	1.1	ok	JOURNAL.md:4110	stated there
+94	2	2	ok	helper/paper_src/e111/yard27/out.txt	tuning files above 1.10
+94	12	12	ok	helper/paper_src/e111/yard27/out.txt	validation files above 1.10
+96	two	2	ok	wording	a pair
+96	two	2	ok	wording	a pair
+97	16	16	ok	helper/paper_src/e111/pl/local_noise.py:5	stated there
+97	16	16	ok	helper/paper_src/e111/pl/local_noise.py:5	stated there
+97	6	6	ok	helper/paper_src/e111/pl/local_noise.py:6	read
+97	8	8	ok	helper/paper_src/e111/pl/local_noise.py:6	read
+98	two	2	ok	wording	a pair
+100	one	1	ok	helper/paper_src/e112/v/root/*.log	recordings under the limit
+100	27	27	ok	helper/paper_src/e112/v/root/*.log	recordings counted
+100	two	2	ok	wording	the sentence counts them
+100	$-0.11$	-0.112	ok	helper/paper_src/e112/v/root/*.log	lower of both pairs, 8 pixels
+100	8	8	ok	JOURNAL.md:4114	stated there
+100	8	8	ok	JOURNAL.md:4114	stated there
+100	$-0.10$	-0.1	ok	JOURNAL.md:4125	stated there
+105	two	2	ok	wording	a pair
+105	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+107	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+107	0.5	0.5	ok	repo/pipeline/s2p_compare.py:4	stated there
+108	4	4	ok	repo/pipeline/fixed_mask.py:18	stated there
+111	98	98	ok	/srv/lab-goal/GOAL.md:49	stated there
+111	2	2	ok	/srv/lab-goal/GOAL.md:49	stated there
+111	0.99	0.99	ok	/srv/lab-goal/GOAL.md:49	stated there
+111	0.97	0.97	ok	/srv/lab-goal/GOAL.md:49	stated there
+112	two	2	ok	wording	a pair
+114	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+114	10,000	10000	ok	repo/pipeline/gate3b.py:10	stated there
+114	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+114	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+115	20	20	ok	repo/pipeline/gate3b.py:8	stated there
+116	16	16	ok	data/bench/README.md:4	stated there
+117	16	16	ok	JOURNAL.md:2386	stated there
+120	256	256	ok	repo/codec/FORMAT.md:241	stated there
+121	two	2	ok	wording	the mean and the noise
+122	Two	2	ok	repo/codec/FORMAT.md:159	along x and along y
+122	three	3	ok	repo/codec/FORMAT.md:159	stated there
+124	32	32	ok	repo/codec/FORMAT.md:147	stated there
+124	32	32	ok	repo/codec/FORMAT.md:147	stated there
+125	once	1	ok	repo/codec/FORMAT.md:222	filter 2 after filter 1
+125	8	8	ok	repo/codec/FORMAT.md:209	stated there
+125	four	4	ok	repo/codec/FORMAT.md:156	bands 0 to 3
+127	four	4	ok	repo/codec/FORMAT.md:156	bands 0 to 3
+127	1.7	1.7	ok	repo/codec/FORMAT.md:246	read
+127	2.3	2.3	ok	repo/codec/FORMAT.md:246	read
+127	3.4	3.4	ok	repo/codec/FORMAT.md:246	read
+127	4.8	4.8	ok	repo/codec/FORMAT.md:246	read
+127	one	1	ok	wording	one scale
+128	43	43	ok	repo/codec/FORMAT.md:158	stated there
+130	one	1	ok	wording	one gain a band
+133	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+134	16	16	ok	JOURNAL.md:2803	read
+134	400	400	ok	JOURNAL.md:2803	read
+135	Eleven	11	ok	JOURNAL.md:2804	read
+135	one	1	ok	wording	one frame in k
+135	three	3	ok	JOURNAL.md:2804	stated there
+135	27	27	ok	JOURNAL.md:2804	stated there
+135	40	40	ok	repo/results/shapes.tsv	files counted
+137	0.65	0.65	ok	JOURNAL.md:2809	stated there
+141	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+141	four	4	ok	JOURNAL.md:3350	stated there
+142	99.9	99.9	ok	JOURNAL.md:3351	stated there
+142	one	1	ok	JOURNAL.md:3351	stated there
+143	two	2	ok	JOURNAL.md:3352	this server and Kaggle
+144	nine	9	ok	JOURNAL.md:3353	stated there
+144	four	4	ok	JOURNAL.md:3354	stated there
+145	three	3	ok	JOURNAL.md:3355	stated there
+146	Two	2	ok	JOURNAL.md:3355	stated there
+146	once	1	ok	JOURNAL.md:3355	stated there
+146	five	5	ok	JOURNAL.md:3355	stated there
+146	twice	2	ok	JOURNAL.md:3354	stated there
+147	two	2	ok	JOURNAL.md:3312	this one and the curve points read at the nearest value
+148	7	7	ok	JOURNAL.md:3312	read
+148	65,536	65536	ok	JOURNAL.md:3312	stated there
+148	two	2	ok	JOURNAL.md:3488	stated there
+148	one	1	ok	JOURNAL.md:3488	stated there
+149	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+151	two	2	ok	JOURNAL.md:4221	the look and the corrected look
+152	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+154	65	65	ok	JOURNAL.md:3040	percent
+154	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+154	80	80	ok	helper/paper_src/e108/x80/root/r_N80.tsv	the size asked for, median 80.09
+155	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+155	70	70	ok	JOURNAL.md:3685	read
+155	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+155	one	1	ok	wording	a probability
+155	30	30	ok	JOURNAL.md:3685	read
+155	45	45	ok	JOURNAL.md:3685	read
+157	once	1	ok	JOURNAL.md:3911	one restart
+158	once	1	ok	JOURNAL.md:3780	the one look
+161	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+161	10	10	ok	helper/paper_src/e110/n/root/r_10.tsv	the size asked for, median 10.00
+162	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+162	50	50	ok	JOURNAL.md:4133	read
+163	two	2	ok	wording	a pair
+163	$-0.10$	-0.1	ok	JOURNAL.md:4125	stated there
+163	8	8	ok	JOURNAL.md:4114	stated there
+163	8	8	ok	JOURNAL.md:4114	stated there
+164	$-0.03$	-0.032	ok	helper/paper_src/e110/n/root/*.log	lowest of both pairs, 8 pixels
+164	$-0.28$	-0.28	ok	JOURNAL.md:4117	read
+165	one	1	ok	wording	d001559_20250531T144231_obj-1rr4pt0
+165	two	2	ok	repo/figures/labs.tsv	test files with the laser blocked
+166	nine	9	ok	results/txr_test/m.tsv	measures counted
+166	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+166	0.09	0.0902778	ok	helper/paper_src/e110/n/root/m_20.tsv	largest median change against the first run
+166	$-0.010$	-0.010375	ok	helper/paper_src/e110/n/root/m_20.tsv	change against the first run, median
+166	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+166	$-0.026$	-0.0256	ok	helper/paper_src/e110/n/root/m_20.tsv	change against the first run, low end
+166	$-0.002$	-0.00205	ok	helper/paper_src/e110/n/root/m_20.tsv	change against the first run, high end
+169	half	0.5	ok	JOURNAL.md:4064	stated there
+170	19	19	ok	helper/paper_src/e111/pl/one.py:32	read
+171	4.50	4.50185	ok	helper/paper_src/e110/n/root/*.log	median size of store 2 with Blosc
+171	4.46	4.4551	ok	helper/paper_src/e110/n/root/r_2.tsv	median size
+173	0.95	0.94555	ok	helper/paper_src/e110/n/root/*.log	median step of store 2 over the noise
+173	0.50	0.5009	ok	helper/paper_src/e110/n/root/*.log	smallest
+173	1.96	1.9596	ok	helper/paper_src/e110/n/root/*.log	largest
+173	0.31	0.306186	ok	computed	half a noise sd at no light, 0.5 sqrt(3/8) of the gain
+174	twice	2	ok	results/txn82_step01.log:1	fitted gain of the half over the recording's
+174	twice	2	ok	results/txn82_step01.log:1	fitted gain of the half over the recording's
+174	1.4	1.41421	ok	computed	twice the gain over sqrt 2 times the noise
+175	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+176	one	1	ok	helper/paper_src/e110/n/root/*.log	files with a gain of 0 or less
+177	12	12	ok	helper/paper_src/e111/pl/one.py:47	stated there
+177	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+177	once	1	ok	wording	one run each
+177	once	1	ok	wording	one run each
+179	once	1	ok	JOURNAL.md:4056	the run with the package's own gain
+180	three	3	ok	helper/paper_src/e110/bl/root/m_N1.tsv	measures that fail
+180	nine	9	ok	results/txr_test/m.tsv	measures counted
+180	4.2	4.17835	ok	helper/paper_src/e110/bl/root/r_N1.tsv	median size
+181	twice	2	ok	results/txn82_step01.log:1	fitted gain of the half over the recording's
+181	zero	0	ok	wording	below the dark level
+182	13	13	ok	helper/paper_src/e110/bl/root/r_N20.tsv and r_N20.0.tsv	files over 25 times
+182	80	80	ok	helper/paper_src/e110/bl/root/r_N20.tsv and r_N20.0.tsv	files counted
+182	63	63.4365	ok	helper/paper_src/e110/bl/root/r_N20.tsv and r_N20.0.tsv	largest but one
+182	one	1	ok	wording	the largest
+182	5,124	5123.96	ok	helper/paper_src/e110/bl/root/r_N20.tsv and r_N20.0.tsv	largest
+183	one	1	ok	JOURNAL.md:4212	one check
+184	2.9	2.9	ok	JOURNAL.md:4216	read
+184	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+184	0.65	0.6535	ok	helper/paper_src/e110/n/root/*.log	step of store 3 there
+185	nine	9	ok	results/txr_test/m.tsv	measures counted
+188	1000	1000	ok	helper/paper_src/e102/gain20.py:9	read
+188	64	64	ok	helper/paper_src/e102/gain20.py:9	read
+188	64	64	ok	helper/paper_src/e102/gain20.py:9	read
+188	one	1	ok	wording	one disc a movie
+188	3.5	3.5	ok	helper/paper_src/e102/gain20.py:12	read
+188	6	6	ok	helper/paper_src/e102/gain20.py:12	read
+188	6	6	ok	helper/paper_src/e102/gain20.py:17	stated there
+189	6	6	ok	helper/paper_src/e102/gain20.py:15	stated there
+192	two	2	ok	wording	the sentence counts them
+192	2	1.45379	ok	helper/paper_src/e115/final_height.txt	largest change of the three medians, percent
+192	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+193	2	2	ok	helper/paper_src/e115/height.py:2	stated there
+194	3	3	ok	helper/paper_src/e115/height.py:12	stated there
+194	8	8	ok	helper/paper_src/e115/height.py:12	stated there
+196	one	1	ok	wording	the sentence counts them
+196	half	0.5	ok	wording	the sentence counts them
+196	half	0.5	ok	wording	the sentence counts them
+197	twice	2	ok	results/txn82_step01.log:1	fitted gain of the half over the recording's
+199	Three	3	ok	JOURNAL.md	d000289_1, d000289_10 and d000249_EV104
+199	one	1	ok	JOURNAL.md:4492	stated there
+199	three	3	ok	JOURNAL.md:4492	stated there
+200	99.7	99.7	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 1 to inf, median, percent
+200	95.3	95.3	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0.25 to 1, median, percent
+200	105.6	105.6	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0 to 0.25, median, percent
+200	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+200	55.4	55.4	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0.25 to 1, low end, percent
+200	98.3	98.3	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0.25 to 1, high end, percent
+200	93.8	93.8	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0 to 0.25, low end, percent
+200	156.9	156.9	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0 to 0.25, high end, percent
+200	two	2	ok	wording	the sentence counts them
+201	once	1	ok	helper/paper_src/e105/ws0_verdict.txt	long N1
+201	once	1	ok	helper/paper_src/e105/ws0_verdict.txt	short N1
+201	1000	1000	ok	helper/paper_src/e105/ws0_verdict.txt	first column
+204	one	1	ok	wording	the server's core of the speed runs
+205	three	3	ok	helper2/LOG.md:178	stated there
+206	7.1	7.1	ok	ffmpeg -version	read on this server
+206	0.11	0.11	ok	dpkg -l libjxl0.11	read on this server
+206	one	1	ok	wording	-threads 1
+207	1	1	ok	helper/paper_src/e109/speed/*.txt	effort
+207	40	40	ok	helper/paper_src/e109/speed/*.txt	files counted
+208	3	3	ok	helper/paper_src/e109/speed/*.txt	effort
+208	7	7	ok	helper/paper_src/e109/speed/*.txt	effort
+208	4	4	ok	helper/paper_src/e109/speed/speed.py:7	PIX, millions
+208	7	7	ok	helper/paper_src/e109/speed/*.txt	effort
+209	one	1	ok	wording	one.txt has one file
+209	7	7	ok	helper/paper_src/e109/speed/*.txt	effort
+209	2	1.68347	ok	helper/paper_src/e109/speed/*.txt	whole file against piece, percent
+209	15	15.1146	ok	helper/paper_src/e109/speed/*.txt	whole file against piece, percent
+210	17	17.1159	ok	helper/paper_src/e109/speed/*.txt	piece files, ours, all pixels over all seconds
+210	1	1	ok	helper/paper_src/e109/speed/*.txt	effort
+210	12	11.7843	ok	helper/paper_src/e109/speed/*.txt	piece files, jxl1, all pixels over all seconds
+210	once	1	ok	wording	wording
+214	5.5	5.5	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+214	5.6	5.6	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+214	5.5	5.5	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+214	5.5	5.5	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+214	5.2	5.2	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+215	4	4	ok	/home/lab/.gemini/antigravity-cli/log/*.log	model of the runs, read on this server
+215	two	2	ok	helper/paper_src/e101/verdict2d.txt	columns T1 and T3
+216	two	2	ok	JOURNAL.md:3949	stated there
+216	two	2	ok	JOURNAL.md:3949	stated there
+222	12	12	ok	repo/figures/labs.tsv	labs of the 48 files counted
+223	48	48	ok	repo/results/shapes.tsv	files counted
+223	12	12	ok	repo/figures/labs.tsv	labs of the 48 files counted
+224	8	8	ok	repo/results/shapes.tsv	files counted
+224	40	40	ok	repo/results/shapes.tsv	files counted
+225	33	33	ok	repo/figures/labs.tsv	test files not from a camera
+225	7	7	ok	repo/figures/labs.tsv	test files from a camera
+226	Two	2	ok	repo/figures/labs.tsv	test files with the laser blocked
+226	33	33	ok	repo/figures/labs.tsv	test files not from a camera
+232	48	48	ok	repo/results/shapes.tsv	files counted
+235	three	3	ok	repo/figures/labs.tsv	species counted
+235	three	3	ok	repo/figures/labs.tsv	signals counted
+235	1,150	1150	ok	repo/results/shapes.tsv	smallest frame
+235	262,144	262144	ok	repo/results/shapes.tsv	largest frame
+235	480	480	ok	repo/results/shapes.tsv	shortest
+235	14,873	14873	ok	repo/results/shapes.tsv	longest
+240	2	2	ok	results/baselines.csv	median of the best one, JPEG XL, to a whole number
+242	8	8	ok	results/baselines.csv	codecs counted
+242	2	2	ok	results/lossy_refs.csv	codecs counted
+242	48	48	ok	repo/results/shapes.tsv	files counted
+243	37	37	ok	results/baselines.csv	files where JPEG XL is the smallest
+243	40	40	ok	repo/results/shapes.tsv	files counted
+243	1.83	1.8345	ok	results/baselines.csv	median of JPEG XL
+244	10	10	ok	results/baselines.csv	round trips that fail
+244	40	40	ok	repo/results/shapes.tsv	files counted
+246	6.2	6.1802	ok	results/lossy_refs.csv	median of anscombe_blosc
+246	4.6	4.6496	ok	results/lossy_refs.csv	median of atlab_diff_zstd
+246	4	4	ok	results/lossy_refs.csv	files without a ratio
+251	40	40	ok	repo/results/shapes.tsv	files counted
+254	eight	8	ok	results/baselines.csv	codecs counted
+254	10	10	ok	results/baselines.csv	round trips that fail
+255	two	2	ok	wording	the first and the second store
+257	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+257	20.00	20.0011	ok	helper/paper_src/e110/n/root/r_20.tsv	smallest
+257	20.02	20.0237	ok	helper/paper_src/e110/n/root/r_20.tsv	largest
+258	5	5	ok	results/baselines.csv	the largest ratio lies under it
+262	8	8	ok	repo/codec/FORMAT.md:59	stated there
+262	two	2	ok	repo/codec/FORMAT.md:84	p1 and p2, the two frames before
+263	8	8	ok	helper/paper_src/h110/nbc3_dev.tsv and baselines.csv	round trips that hold
+263	40	40	ok	helper/paper_src/e109/lossless/w*.txt	files that came back the same
+264	once	1	ok	JOURNAL.md:3958	stated there
+264	1.01	1.01477	ok	helper/paper_src/e109/lossless/w*.txt	median of our ratio over the best baseline's
+264	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+264	0.99	0.989323	ok	helper/paper_src/e109/lossless/w*.txt	low end
+264	1.02	1.02407	ok	helper/paper_src/e109/lossless/w*.txt	high end
+264	0.92	0.916865	ok	helper/paper_src/e109/lossless/w*.txt	smallest
+264	1.09	1.09256	ok	helper/paper_src/e109/lossless/w*.txt	largest
+264	25	25	ok	helper/paper_src/e109/lossless/w*.txt	margins above 1
+264	40	40	ok	repo/results/shapes.tsv	files counted
+265	1.87	1.8713	ok	helper/paper_src/e109/lossless/w*.txt	median of our ratio
+265	1.83	1.8345	ok	results/baselines.csv	median of JPEG XL
+266	six	6	ok	repo/figures/labs.tsv	files of the lab
+266	1.05	1.05031	ok	helper/paper_src/e109/lossless/w*.txt	median margin of the lab
+266	nine	9	ok	helper/paper_src/e109/lossless/w*.txt	margins under 1
+266	ten	10	ok	repo/figures/labs.tsv	files of the lab
+266	96	96	ok	repo/results/shapes.tsv	frame
+266	64	64	ok	repo/results/shapes.tsv	frame
+266	128	128	ok	repo/results/shapes.tsv	frame
+266	64	64	ok	repo/results/shapes.tsv	frame
+267	1.09	1.09027	ok	helper/paper_src/h110/nbc3_dev.tsv and baselines.csv	median of our ratio over the best baseline's
+267	0.97	0.965292	ok	helper/paper_src/h110/nbc3_dev.tsv and baselines.csv	smallest margin
+267	1.26	1.26212	ok	helper/paper_src/h110/nbc3_dev.tsv and baselines.csv	largest margin
+267	1.5	1.5	ok	/srv/lab-goal/GOAL.md:45	our target
+268	three	3	ok	helper/paper_src/e109/speed/*.txt	settings counted
+269	50	50.119	ok	helper/paper_src/e109/speed/*.txt	whole files, ours, all pixels over all seconds
+269	45	45.3382	ok	helper/paper_src/e109/speed/*.txt	whole files, ours, all pixels over all seconds
+269	12	12	ok	helper/paper_src/e109/lossless/w*.txt	largest peak
+270	0.9	0.911323	ok	helper/paper_src/e109/speed/*.txt	piece files, jxl7, all pixels over all seconds
+270	6	6.20474	ok	helper/paper_src/e109/speed/*.txt	piece files, jxl7, all pixels over all seconds
+270	7	7	ok	helper/paper_src/e109/speed/*.txt	effort
+270	18	17.593	ok	helper/paper_src/e109/speed/*.txt	whole files, jxl1, all pixels over all seconds
+270	20	20.302	ok	helper/paper_src/e109/speed/*.txt	whole files, jxl1, all pixels over all seconds
+270	1	1	ok	helper/paper_src/e109/speed/*.txt	effort
+270	3	3.24605	ok	helper/paper_src/e109/speed/*.txt	median over the files, percent
+275	2.95	2.94532	ok	results/s2p35_near_lossless_colab.log	raw over coded bytes at a step of 7
+278	two	2	ok	wording	a pair
+279	two	2	ok	wording	a pair
+280	2	1.92308	ok	helper/paper_src/e112/v/root/*.log	s2p, smallest share found again at 0.8, percent
+280	6	6.31579	ok	helper/paper_src/e112/v/root/*.log	s2p, largest share found again at 0.8, percent
+280	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+280	54	53.8889	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.8, percent
+280	55	55.1913	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.8, percent
+281	42	42.4242	ok	helper/paper_src/e112/v/root/*.log	s2p, smallest share found again at 0.8, percent
+281	46	45.7143	ok	helper/paper_src/e112/v/root/*.log	s2p, largest share found again at 0.8, percent
+281	72	71.6814	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.8, percent
+281	78	77.5701	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.8, percent
+282	two	2	ok	helper/paper_src/e112/v/root/*.log	most cells found again on the macaque
+284	0.5	0.5	ok	JOURNAL.md:4497	stated there
+284	68	68.2692	ok	helper/paper_src/e112/v/root/*.log	s2p, smallest share found again at 0.5, percent
+284	76	75.7895	ok	helper/paper_src/e112/v/root/*.log	s2p, largest share found again at 0.5, percent
+284	86	85.5556	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.5, percent
+284	88	87.9781	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.5, percent
+285	twice	2	ok	results/txn82_step01.log:1	fitted gain of the half over the recording's
+285	two	2	ok	wording	a pair
+287	40	40	ok	repo/results/shapes.tsv	files counted
+290	two	2	ok	wording	a pair
+291	two	2	ok	wording	a pair
+291	two	2	ok	wording	a pair
+293	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+294	4	4	ok	repo/pipeline/fixed_mask.py:18	stated there
+297	three	3	ok	repo/results/shapes.tsv	files of the data set
+297	four	4	ok	helper/paper_src/e112/v/root/*.log	accepted cells of both programs
+297	six	6	ok	computed	two pairs for each recording
+305	95	95	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p, cells of the first half
+305	104	104	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p, cells of the first half
+305	0.06	0.0631579	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p matched at 0.8
+305	0.02	0.0192308	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p matched at 0.8
+305	1.04	1.04211	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p new at 0.8
+305	1.02	1.01923	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p new at 0.8
+305	180	180	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm, cells of the first half
+305	183	183	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm, cells of the first half
+305	0.54	0.538889	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm matched at 0.8
+305	0.55	0.551913	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm matched at 0.8
+305	0.48	0.483333	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm new at 0.8
+305	0.46	0.459016	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm new at 0.8
+305	0.92	0.9243	ok	helper/paper_src/e112/v/root/d000728_509522931.log	same masks, means of 4 frames
+305	0.92	0.9202	ok	helper/paper_src/e112/v/root/d000728_509522931.log	same masks, means of 4 frames
+306	33	33	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p, cells of the first half
+306	35	35	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p, cells of the first half
+306	0.42	0.424242	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p matched at 0.8
+306	0.46	0.457143	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p matched at 0.8
+306	0.58	0.575758	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p new at 0.8
+306	0.49	0.485714	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p new at 0.8
+306	107	107	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm, cells of the first half
+306	113	113	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm, cells of the first half
+306	0.78	0.775701	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm matched at 0.8
+306	0.72	0.716814	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm matched at 0.8
+306	0.27	0.271028	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm new at 0.8
+306	0.32	0.318584	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm new at 0.8
+306	0.97	0.967	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	same masks, means of 4 frames
+306	0.96	0.96	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	same masks, means of 4 frames
+307	0	0	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p, cells of the first half
+307	2	2	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p, cells of the first half
+307	0.00	0	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p matched at 0.8
+307	0.50	0.5	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p new at 0.8
+307	17	17	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm, cells of the first half
+307	18	18	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm, cells of the first half
+307	0.65	0.647059	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm matched at 0.8
+307	0.56	0.555556	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm matched at 0.8
+307	0.24	0.235294	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm new at 0.8
+307	0.22	0.222222	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm new at 0.8
+307	0.89	0.8942	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	same masks, means of 4 frames
+308	16	16	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p, cells of the first half
+308	21	21	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p, cells of the first half
+308	0.00	0	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p matched at 0.8
+308	0.10	0.0952381	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p matched at 0.8
+308	1.06	1.0625	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p new at 0.8
+308	0.38	0.380952	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p new at 0.8
+308	8	8	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm, cells of the first half
+308	10	10	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm, cells of the first half
+308	0.00	0	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm matched at 0.8
+308	0.10	0.1	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm matched at 0.8
+308	1.12	1.125	tie	helper/paper_src/e112/v/root/d000347_132_003200.log	cm new at 0.8
+308	0.90	0.9	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm new at 0.8
+308	0.46	0.4594	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	same masks, means of 4 frames
+308	0.49	0.4934	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	same masks, means of 4 frames
+309	71	71	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p, cells of the first half
+309	50	50	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p, cells of the first half
+309	0.24	0.239437	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p matched at 0.8
+309	0.18	0.18	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p matched at 0.8
+309	0.76	0.760563	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p new at 0.8
+309	1.16	1.16	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p new at 0.8
+309	1	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm, cells of the first half
+309	2	2	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm, cells of the first half
+309	1.00	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm matched at 0.8
+309	0.50	0.5	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm matched at 0.8
+309	1.00	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm new at 0.8
+309	0.00	0	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm new at 0.8
+309	0.99	0.9917	ok	helper/paper_src/e112/v/root/d000566_fly01.log	same masks, means of 4 frames
+309	0.99	0.9915	ok	helper/paper_src/e112/v/root/d000566_fly01.log	same masks, means of 4 frames
+319	40	40	ok	repo/results/shapes.tsv	files counted
+320	half	0.5	ok	JOURNAL.md:2378	correlation of the noise
+321	19	19	ok	results/txr_test/clipped_halves.txt	files counted
+323	0	0	ok	results/txr_test/m.tsv	median of a2
+323	11	11	ok	results/txr_test/m.tsv	files with cells, not cut
+323	25	25	ok	results/txr_test/m.tsv	median of a2
+323	17	17	ok	results/txr_test/m.tsv	files with cells, not cut
+323	0.99	0.99	ok	results/txr_test/m.tsv	the largest is 0.9543
+324	98	98	ok	results/txr_test/*/?A1/iscell.npy	all recordings above it had one accepted cell
+328	one	1	ok	results/txr_test/m.tsv	conditions that fail
+328	ten	10	ok	results/txr_test/m.tsv	measures and the size
+330	three	3	ok	JOURNAL.md:1804	stated there
+331	half	0.5	ok	JOURNAL.md:2179	fs x tau / 2
+334	once	1	ok	JOURNAL.md:2177	stated there
+334	40	40	ok	repo/results/shapes.tsv	files counted
+335	20	20	ok	repo/pipeline/gate3b.py:8	stated there
+335	nine	9	ok	results/txr_test/m.tsv	measures counted
+337	one	1	ok	results/txr_test/m.tsv	conditions that fail
+337	ten	10	ok	results/txr_test/m.tsv	measures and the size
+338	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+338	0.125	0.125	ok	results/txr_test/m.tsv	low end for CaImAn's cells found again
+338	0.02	0.02	ok	repo/pipeline/gate3b.py	FLOOR
+339	0.35	0.354167	ok	results/txr_test/m.tsv	median loss of CaImAn's cells
+339	six	6	ok	results/txr_test/m.tsv	camera files with a value
+339	three	3	ok	results/txr_test/m.tsv	camera files with no matched and no new cell
+340	nine	9	ok	results/txr_test/m.tsv	conditions that pass
+341	75.4	75.395	ok	results/txr_test/r_full.tsv	median
+341	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+341	51	51.33	ok	results/txr_test/r_full.tsv	low end
+341	108	107.61	ok	results/txr_test/r_full.tsv	high end
+341	4.2	4.2	ok	results/txr_test/r_full.tsv	smallest
+341	163	163.06	ok	results/txr_test/r_full.tsv	largest
+341	11	11	ok	results/txr_test/r_full.tsv	files under 20
+341	40	40	ok	repo/results/shapes.tsv	files counted
+341	20	20	ok	repo/pipeline/gate3b.py:8	stated there
+345	40	40	ok	repo/results/shapes.tsv	files counted
+345	one	1	ok	wording	the test half was read once
+346	two	2	ok	results/txr_test/m.tsv	columns a2 and a3
+347	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+349	one	1	ok	JOURNAL.md:2182	stated there
+354	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+356	29	29	ok	results/txr_test/m.tsv	files used
+356	0.000	0	ok	results/txr_test/m.tsv	median
+356	$-0.125$	-0.125	ok	results/txr_test/m.tsv	low end
+356	0.000	0	ok	results/txr_test/m.tsv	high end
+356	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+357	29	29	ok	results/txr_test/m.tsv	files used
+357	0.250	0.25	ok	results/txr_test/m.tsv	median
+357	0.136	0.136364	ok	results/txr_test/m.tsv	low end
+357	0.500	0.5	ok	results/txr_test/m.tsv	high end
+357	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+358	13	13	ok	results/txr_test/m.tsv	files used
+358	0.089	0.0892	ok	results/txr_test/m.tsv	median
+358	0.025	0.0254	ok	results/txr_test/m.tsv	low end
+358	0.106	0.1062	ok	results/txr_test/m.tsv	high end
+358	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+359	13	13	ok	results/txr_test/m.tsv	files used
+359	0.065	0.0648	ok	results/txr_test/m.tsv	median
+359	0.032	0.03235	ok	results/txr_test/m.tsv	low end
+359	0.141	0.14115	ok	results/txr_test/m.tsv	high end
+359	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+360	24	24	ok	results/txr_test/m.tsv	files used
+360	0.064	0.0643236	ok	results/txr_test/m.tsv	median
+360	0.000	0	ok	results/txr_test/m.tsv	low end
+360	0.125	0.124929	ok	results/txr_test/m.tsv	high end
+360	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+361	24	24	ok	results/txr_test/m.tsv	files used
+361	0.267	0.267489	ok	results/txr_test/m.tsv	median
+361	0.100	0.1	ok	results/txr_test/m.tsv	low end
+361	0.323	0.322694	ok	results/txr_test/m.tsv	high end
+361	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+362	13	13	ok	results/txr_test/m.tsv	files used
+362	0.630	0.6302	ok	results/txr_test/m.tsv	median
+362	0.281	0.28095	ok	results/txr_test/m.tsv	low end
+362	0.649	0.64905	ok	results/txr_test/m.tsv	high end
+362	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+363	13	13	ok	results/txr_test/m.tsv	files used
+363	0.000	0	ok	results/txr_test/m.tsv	median
+363	0.000	0	ok	results/txr_test/m.tsv	low end
+363	0.000	0	ok	results/txr_test/m.tsv	high end
+363	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+364	24	24	ok	results/txr_test/m.tsv	files used
+364	0.462	0.462275	ok	results/txr_test/m.tsv	median
+364	0.221	0.221	ok	results/txr_test/m.tsv	low end
+364	0.654	0.6535	tie	results/txr_test/m.tsv	high end
+364	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+366	40	40	ok	repo/results/shapes.tsv	files counted
+366	75.4	75.395	ok	results/txr_test/r_full.tsv	median
+366	51.3	51.33	ok	results/txr_test/r_full.tsv	low end
+366	107.6	107.61	ok	results/txr_test/r_full.tsv	high end
+366	20	20	ok	repo/pipeline/gate3b.py:8	stated there
+375	one	1	ok	wording	a panel a measure
+375	nine	9	ok	results/txr_test/m.tsv	measures counted
+376	two	2	ok	results/txr_test/m.tsv	columns a2 and a3
+378	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+378	10,000	10000	ok	repo/pipeline/gate3b.py:10	stated there
+380	19	19	ok	results/txr_test/clipped_halves.txt	files counted
+380	40	40	ok	repo/results/shapes.tsv	files counted
+385	5.4	5.36	ok	results/txr_test/r_full.tsv	median of the lab
+385	154.7	154.74	ok	results/txr_test/r_full.tsv	median of the lab
+386	ten	10	ok	repo/figures/labs.tsv	files of the lab
+386	one	1	ok	wording	the lab of that data set
+392	two	2	ok	results/txr_test/m.tsv	columns a2 and a3
+400	10	10	ok	repo/figures/labs.tsv	files of the lab
+400	0	0	ok	results/txr_test/clipped_halves.txt	files of the lab
+400	72.3	72.28	ok	results/txr_test/r_full.tsv	median of the lab
+400	35.8	35.84	ok	results/txr_test/r_full.tsv	smallest
+400	112.6	112.6	ok	results/txr_test/r_full.tsv	largest
+400	8	8	ok	results/txr_test/m.tsv	files used
+400	0.08	0.0844828	ok	results/txr_test/m.tsv	store, median
+400	0.03	0.0278515	ok	results/txr_test/m.tsv	second recordings, median
+400	9	9	ok	results/txr_test/m.tsv	files used
+400	0.25	0.25	ok	results/txr_test/m.tsv	store, median
+400	0.25	0.25	ok	results/txr_test/m.tsv	second recordings, median
+401	10	10	ok	repo/figures/labs.tsv	files of the lab
+401	9	9	ok	results/txr_test/clipped_halves.txt	files of the lab
+401	110.1	110.055	ok	results/txr_test/r_full.tsv	median of the lab
+401	14.5	14.46	ok	results/txr_test/r_full.tsv	smallest
+401	132.3	132.29	ok	results/txr_test/r_full.tsv	largest
+401	4	4	ok	results/txr_test/m.tsv	files used
+401	0.00	0	ok	results/txr_test/m.tsv	store, median
+401	0.00	0	ok	results/txr_test/m.tsv	second recordings, median
+401	3	3	ok	results/txr_test/m.tsv	files used
+401	0.00	0	ok	results/txr_test/m.tsv	store, median
+401	0.00	0	ok	results/txr_test/m.tsv	second recordings, median
+402	9	9	ok	repo/figures/labs.tsv	files of the lab
+402	9	9	ok	results/txr_test/clipped_halves.txt	files of the lab
+402	5.4	5.36	ok	results/txr_test/r_full.tsv	median of the lab
+402	4.2	4.2	ok	results/txr_test/r_full.tsv	smallest
+402	6.8	6.8466	ok	results/txr_test/r_full.tsv	largest
+402	9	9	ok	results/txr_test/m.tsv	files used
+402	0.68	0.683706	ok	results/txr_test/m.tsv	store, median
+402	0.50	0.498403	ok	results/txr_test/m.tsv	second recordings, median
+402	9	9	ok	results/txr_test/m.tsv	files used
+402	0.00	0	ok	results/txr_test/m.tsv	store, median
+402	0.00	0	ok	results/txr_test/m.tsv	second recordings, median
+403	2	2	ok	repo/figures/labs.tsv	files of the lab
+403	1	1	ok	results/txr_test/clipped_halves.txt	files of the lab
+403	41.0	41	ok	results/txr_test/r_full.tsv	median of the lab
+403	19.0	19.01	ok	results/txr_test/r_full.tsv	smallest
+403	63.0	62.99	ok	results/txr_test/r_full.tsv	largest
+403	2	2	ok	results/txr_test/m.tsv	files used
+403	0.32	0.324675	ok	results/txr_test/m.tsv	store, median
+403	0.32	0.316558	ok	results/txr_test/m.tsv	second recordings, median
+403	2	2	ok	results/txr_test/m.tsv	files used
+403	0.42	0.422348	ok	results/txr_test/m.tsv	store, median
+403	0.60	0.598485	ok	results/txr_test/m.tsv	second recordings, median
+404	2	2	ok	repo/figures/labs.tsv	files of the lab
+404	0	0	ok	results/txr_test/clipped_halves.txt	files of the lab
+404	94.4	94.44	ok	results/txr_test/r_full.tsv	median of the lab
+404	71.8	71.78	ok	results/txr_test/r_full.tsv	smallest
+404	117.1	117.1	ok	results/txr_test/r_full.tsv	largest
+404	0	0	ok	results/txr_test/m.tsv	files used
+404	0	0	ok	results/txr_test/m.tsv	files used
+405	6	6	ok	repo/figures/labs.tsv	files of the lab
+405	0	0	ok	results/txr_test/clipped_halves.txt	files of the lab
+405	154.7	154.74	ok	results/txr_test/r_full.tsv	median of the lab
+405	140.5	140.5	ok	results/txr_test/r_full.tsv	smallest
+405	163.1	163.06	ok	results/txr_test/r_full.tsv	largest
+405	1	1	ok	results/txr_test/m.tsv	files used
+405	1.00	1	ok	results/txr_test/m.tsv	store, median
+405	1.00	1	ok	results/txr_test/m.tsv	second recordings, median
+405	5	5	ok	results/txr_test/m.tsv	files used
+405	0.00	0	ok	results/txr_test/m.tsv	store, median
+405	0.83	0.833333	ok	results/txr_test/m.tsv	second recordings, median
+406	1	1	ok	repo/figures/labs.tsv	files of the lab
+406	0	0	ok	results/txr_test/clipped_halves.txt	files of the lab
+406	71.1	71.0522	ok	results/txr_test/r_full.tsv	median of the lab
+406	0	0	ok	results/txr_test/m.tsv	files used
+406	1	1	ok	results/txr_test/m.tsv	files used
+406	0.50	0.5	ok	results/txr_test/m.tsv	store, median
+406	0.38	0.375	tie	results/txr_test/m.tsv	second recordings, median
+412	nine	9	ok	repo/figures/labs.tsv	files of the lab
+412	one	1	ok	wording	the lab of that data set
+412	1,366	1366	ok	results/txr_test/*/?A1/iscell.npy	fewest accepted regions
+412	2,710	2710	ok	results/txr_test/*/?A1/iscell.npy	most accepted regions
+412	two	2	ok	JOURNAL.md:2382	read
+413	one	1	ok	JOURNAL.md:2382	stated there
+413	half	0.5	ok	JOURNAL.md:2382	stated there
+413	94	94	ok	JOURNAL.md:2382	read
+414	nine	9	ok	repo/figures/labs.tsv	files of the lab
+414	9	9	ok	results/txr_test/m.tsv	of them from this lab
+414	24	24	ok	results/txr_test/m.tsv	files used
+414	9	9	ok	results/txr_test/m.tsv	of them from this lab
+414	13	13	ok	results/txr_test/m.tsv	files used
+414	4.2	4.2	ok	results/txr_test/r_full.tsv	smallest
+414	6.8	6.8466	ok	results/txr_test/r_full.tsv	largest of the lab
+416	3	3	ok	results/txr_test/*/?A1/iscell.npy	median of accepted cells
+416	29	29	ok	results/txr_test/*/?A1/iscell.npy	files with a cell
+416	tenth	0.1	ok	results/txr_test/*/?A1/iscell.npy	26 of them with fewer than ten cells
+418	two	2	ok	JOURNAL.md:2378	this one and the cut noise
+419	One	1	ok	JOURNAL.md:2378	A3
+419	two	2	ok	results/txr_test/m.tsv	columns a2 and a3
+419	half	0.5	ok	JOURNAL.md:2378	stated there
+420	19	19	ok	results/txr_test/clipped_halves.txt	files counted
+420	40	40	ok	repo/results/shapes.tsv	files counted
+421	21	21	ok	results/txr_test/clipped_halves.txt	files not in the list
+422	19	19	ok	results/txr_test/clipped_halves.txt	files counted
+423	17	17	ok	helper/paper_src/e110/yard/part*.txt	files above 1.10 at 8 pixels
+423	40	40	ok	repo/results/shapes.tsv	files counted
+424	nine	9	ok	results/txr_test/m.tsv	conditions that pass
+426	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+428	32	32	ok	repo/codec/FORMAT.md:147	stated there
+428	32	32	ok	repo/codec/FORMAT.md:147	stated there
+429	8	8	ok	repo/codec/FORMAT.md:209	stated there
+431	20	20	ok	helper/paper_src/e107/root/r_N20.tsv	the size asked for, median 20.01
+433	Two	2	ok	helper/paper_src/e101/verdict2d.txt	columns T1 and T3
+433	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+433	11	11	ok	helper/paper_src/e107/v19.txt	data sets counted
+436	82	82.4	ok	helper/paper_src/e101/verdict2d.txt	smallest share of T3
+436	100	100	ok	helper/paper_src/e101/verdict2d.txt	largest share of T3
+436	71	70.6	ok	helper/paper_src/e101/verdict2d.txt	smallest share of T1
+436	100	100	ok	helper/paper_src/e101/verdict2d.txt	largest share of T1
+440	20	20	ok	helper/paper_src/e107/root/r_N20.tsv	the size asked for, median 20.01
+440	40	40	ok	helper/paper_src/e107/root/r_N40.tsv	the size asked for, median 40.02
+440	80	80	ok	helper/paper_src/e108/x80/root/r_N80.tsv	the size asked for, median 80.09
+441	ten	10	ok	results/txr_test/m.tsv	measures and the size
+441	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+441	10	10	ok	helper/paper_src/e112/v/root/r_10.tsv	the size asked for, median 10.00
+442	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+442	one	1	ok	helper/paper_src/e112/v/root/m_40.tsv	measures that fail
+443	Two	2	ok	wording	the sentence counts them
+444	two	2	ok	JOURNAL.md:3312	this one and the curve points read at the nearest value
+444	40	40	ok	helper/paper_src/e107/root/r_N40.tsv	the size asked for, median 40.02
+445	0.000	0	ok	helper/paper_src/e107/root/m_N40.tsv	cm matched, median
+445	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+445	$-0.059$	-0.0588235	ok	helper/paper_src/e107/root/m_N40.tsv	cm matched, low end
+445	0.051	0.0510204	ok	helper/paper_src/e107/root/m_N40.tsv	cm matched, high end
+446	40	40	ok	helper/paper_src/e107/root/r_N40.tsv	the size asked for, median 40.02
+447	80	80	ok	helper/paper_src/e112/v/root/r_80.tsv	the size asked for, median 80.10
+447	three	3	ok	helper/paper_src/e112/v/root/m_80.tsv	measures that fail
+448	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+448	1.001	1.0009	ok	helper/paper_src/e112/v/root/*.log	median of tvar
+448	0.916	0.9159	ok	helper/paper_src/e112/v/root/*.log	smallest
+448	1.077	1.0774	ok	helper/paper_src/e112/v/root/*.log	largest
+448	15	15	ok	helper/paper_src/e112/v/root/*.log	logs with a value
+448	1.3	1.27	ok	helper/paper_src/e112/v/root/*.log	largest change of the pixel noise, percent
+448	19	19	ok	helper/paper_src/e112/v/root/*.log	logs with a value
+453	1.09	1.086	ok	helper/paper_src/e112/v/root/*.log	median
+453	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+453	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+453	1.01	1.0084	ok	helper/paper_src/e112/v/root/*.log	low end
+453	1.09	1.091	ok	helper/paper_src/e112/v/root/*.log	high end
+453	15	15	ok	helper/paper_src/e112/v/root/*.log	logs with a value
+453	1.13	1.1331	ok	helper/paper_src/e112/v/root/*.log	median
+453	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+453	1.07	1.0676	ok	helper/paper_src/e112/v/root/*.log	low end
+453	1.15	1.1549	ok	helper/paper_src/e112/v/root/*.log	high end
+454	1.38	1.3759	ok	helper/paper_src/e112/v/root/*.log	largest
+454	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+454	1.54	1.5351	ok	helper/paper_src/e112/v/root/*.log	largest
+454	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+455	20	20	ok	helper/paper_src/e107/root/r_N20.tsv	the size asked for, median 20.01
+455	1.00	1.0003	ok	helper/paper_src/e107/root/*.log	median
+460	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+461	two	2	ok	helper/paper_src/e107/root/m_N20.tsv	columns a and b
+461	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+463	Zero	0	ok	computed	no difference
+469	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+469	three	3	ok	helper/paper_src/e107/root	sizes counted
+470	two	2	ok	helper/paper_src/e107/root/m_N20.tsv	columns a and b
+470	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+473	one	1	ok	wording	any cell of the original
+473	0.5	0.5	ok	repo/pipeline/s2p_compare.py:4	stated there
+473	0	0	ok	JOURNAL.md:3159	stated there
+476	one	1	ok	helper/paper_src/e112/v/root/*.log	recordings whose halves share too little
+482	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+482	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+482	80	80	ok	helper/paper_src/e112/v/root/r_80.tsv	the size asked for, median 80.10
+484	16	16	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+484	0.128	0.127814	ok	helper/paper_src/e112/v/root/m_20.tsv	cm matched, median
+484	0.044	0.0441176	ok	helper/paper_src/e112/v/root/m_20.tsv	cm matched, low end
+484	0.176	0.176471	ok	helper/paper_src/e112/v/root/m_20.tsv	cm matched, high end
+484	0.010	0.0104759	ok	helper/paper_src/e112/v/root/m_40.tsv	cm matched, median
+484	$-0.016$	-0.0160405	ok	helper/paper_src/e112/v/root/m_40.tsv	cm matched, low end
+484	0.031	0.0307971	ok	helper/paper_src/e112/v/root/m_40.tsv	cm matched, high end
+484	$-0.059$	-0.0592731	ok	helper/paper_src/e112/v/root/m_80.tsv	cm matched, median
+484	$-0.131$	-0.131466	ok	helper/paper_src/e112/v/root/m_80.tsv	cm matched, low end
+484	$-0.018$	-0.0179795	ok	helper/paper_src/e112/v/root/m_80.tsv	cm matched, high end
+484	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+485	16	16	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+485	0.179	0.178664	ok	helper/paper_src/e112/v/root/m_20.tsv	cm new, median
+485	0.093	0.0925926	ok	helper/paper_src/e112/v/root/m_20.tsv	cm new, low end
+485	0.228	0.227553	ok	helper/paper_src/e112/v/root/m_20.tsv	cm new, high end
+485	0.112	0.111673	ok	helper/paper_src/e112/v/root/m_40.tsv	cm new, median
+485	$-0.001$	-0.000595238	ok	helper/paper_src/e112/v/root/m_40.tsv	cm new, low end
+485	0.278	0.277778	ok	helper/paper_src/e112/v/root/m_40.tsv	cm new, high end
+485	0.141	0.141295	ok	helper/paper_src/e112/v/root/m_80.tsv	cm new, median
+485	0.043	0.042947	ok	helper/paper_src/e112/v/root/m_80.tsv	cm new, low end
+485	0.291	0.290912	ok	helper/paper_src/e112/v/root/m_80.tsv	cm new, high end
+485	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+486	16	16	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+486	0.091	0.091	ok	helper/paper_src/e112/v/root/m_20.tsv	cm corr, median
+486	0.013	0.0135	tie	helper/paper_src/e112/v/root/m_20.tsv	cm corr, low end
+486	0.225	0.22535	ok	helper/paper_src/e112/v/root/m_20.tsv	cm corr, high end
+486	0.078	0.07785	ok	helper/paper_src/e112/v/root/m_40.tsv	cm corr, median
+486	0.008	0.00815	ok	helper/paper_src/e112/v/root/m_40.tsv	cm corr, low end
+486	0.155	0.15515	ok	helper/paper_src/e112/v/root/m_40.tsv	cm corr, high end
+486	0.063	0.063075	ok	helper/paper_src/e112/v/root/m_80.tsv	cm corr, median
+486	0.007	0.00695	ok	helper/paper_src/e112/v/root/m_80.tsv	cm corr, low end
+486	0.151	0.1514	ok	helper/paper_src/e112/v/root/m_80.tsv	cm corr, high end
+486	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+487	16	16	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+487	0.103	0.10285	ok	helper/paper_src/e112/v/root/m_20.tsv	cm f1, median
+487	0.079	0.0793	ok	helper/paper_src/e112/v/root/m_20.tsv	cm f1, low end
+487	0.131	0.130675	ok	helper/paper_src/e112/v/root/m_20.tsv	cm f1, high end
+487	0.064	0.06425	ok	helper/paper_src/e112/v/root/m_40.tsv	cm f1, median
+487	0.042	0.04175	ok	helper/paper_src/e112/v/root/m_40.tsv	cm f1, low end
+487	0.079	0.078775	ok	helper/paper_src/e112/v/root/m_40.tsv	cm f1, high end
+487	0.041	0.040675	ok	helper/paper_src/e112/v/root/m_80.tsv	cm f1, median
+487	0.030	0.0297	ok	helper/paper_src/e112/v/root/m_80.tsv	cm f1, low end
+487	0.059	0.0593	ok	helper/paper_src/e112/v/root/m_80.tsv	cm f1, high end
+487	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+488	15	15	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+488	0.121	0.120954	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p matched, median
+488	0.000	0	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p matched, low end
+488	0.234	0.233796	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p matched, high end
+488	0.000	0	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p matched, median
+488	$-0.037$	-0.037471	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p matched, low end
+488	0.105	0.104747	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p matched, high end
+488	$-0.051$	-0.0510544	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p matched, median
+488	$-0.138$	-0.138204	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p matched, low end
+488	0.000	0	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p matched, high end
+488	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+489	15	15	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+489	0.324	0.324277	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p new, median
+489	0.183	0.183234	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p new, low end
+489	0.434	0.434469	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p new, high end
+489	0.303	0.303488	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p new, median
+489	0.162	0.162037	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p new, low end
+489	0.502	0.502329	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p new, high end
+489	0.382	0.381837	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p new, median
+489	0.036	0.0363845	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p new, low end
+489	0.580	0.579572	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p new, high end
+489	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+490	14	14	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+490	0.158	0.157625	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p corr, median
+490	0.050	0.050175	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p corr, low end
+490	0.454	0.4542	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p corr, high end
+490	0.141	0.141075	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p corr, median
+490	0.038	0.038125	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p corr, low end
+490	0.401	0.400875	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p corr, high end
+490	0.044	0.0442	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p corr, median
+490	0.014	0.0142	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p corr, low end
+490	0.173	0.1734	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p corr, high end
+490	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+491	14	14	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+491	0.072	0.071775	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p f1, median
+491	0.036	0.03605	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p f1, low end
+491	0.131	0.1312	ok	helper/paper_src/e112/v/root/m_20.tsv	s2p f1, high end
+491	0.051	0.050875	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p f1, median
+491	0.013	0.013225	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p f1, low end
+491	0.082	0.0824	ok	helper/paper_src/e112/v/root/m_40.tsv	s2p f1, high end
+491	0.025	0.024825	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p f1, median
+491	$-0.038$	-0.0378	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p f1, low end
+491	0.082	0.0821	ok	helper/paper_src/e112/v/root/m_80.tsv	s2p f1, high end
+491	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+492	15	15	ok	helper/paper_src/e112/v/root/m_20.tsv	files used
+492	0.052	0.05235	ok	helper/paper_src/e112/v/root/m_20.tsv	fm fm, median
+492	0.028	0.02775	ok	helper/paper_src/e112/v/root/m_20.tsv	fm fm, low end
+492	0.235	0.23485	ok	helper/paper_src/e112/v/root/m_20.tsv	fm fm, high end
+492	0.046	0.04605	ok	helper/paper_src/e112/v/root/m_40.tsv	fm fm, median
+492	0.018	0.01765	ok	helper/paper_src/e112/v/root/m_40.tsv	fm fm, low end
+492	0.177	0.17705	ok	helper/paper_src/e112/v/root/m_40.tsv	fm fm, high end
+492	0.018	0.01765	ok	helper/paper_src/e112/v/root/m_80.tsv	fm fm, median
+492	0.002	0.00175	ok	helper/paper_src/e112/v/root/m_80.tsv	fm fm, low end
+492	0.091	0.09145	ok	helper/paper_src/e112/v/root/m_80.tsv	fm fm, high end
+492	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+494	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+494	20.01	20.0062	ok	helper/paper_src/e112/v/root/r_20.tsv	median size
+494	40.03	40.0257	ok	helper/paper_src/e112/v/root/r_40.tsv	median size
+494	80.10	80.101	ok	helper/paper_src/e112/v/root/r_80.tsv	median size
+499	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+501	40	40	ok	repo/results/shapes.tsv	files counted
+503	Two	2	ok	helper/paper_src/e108/look/root/r_N20.tsv	sizes counted
+503	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+503	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+503	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+504	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+504	ten	10	ok	results/txr_test/m.tsv	measures and the size
+504	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+504	three	3	ok	helper/paper_src/e108/look/root/m_N40.tsv	measures that fail
+507	8	8	ok	JOURNAL.md:4114	stated there
+507	8	8	ok	JOURNAL.md:4114	stated there
+507	1.10	1.1	ok	JOURNAL.md:4110	stated there
+507	17	17	ok	helper/paper_src/e110/yard/part*.txt	files above 1.10 at 8 pixels
+507	40	40	ok	repo/results/shapes.tsv	files counted
+509	40	40	ok	repo/results/shapes.tsv	files counted
+510	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+510	10	10	ok	helper/paper_src/e110/n/root/r_10.tsv	the size asked for, median 10.00
+513	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+513	ten	10	ok	results/txr_test/m.tsv	measures and the size
+514	nine	9	ok	results/txr_test/m.tsv	measures counted
+515	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+515	3.1	3.125	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.8, mean of both pairs, percent
+515	26	26	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 1 cells
+515	29	28.9474	ok	helper/paper_src/e110/n/root/*.log	cm, median share found again at 0.8, mean of both pairs, percent
+515	31	31	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 1 cells
+515	two	2	ok	wording	the sentence counts them
+516	0.5	0.5	ok	JOURNAL.md:4497	stated there
+516	52	52.4476	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.5, mean of both pairs, percent
+516	62.5	62.5	ok	helper/paper_src/e110/n/root/*.log	cm, median share found again at 0.5, mean of both pairs, percent
+517	0.5	0.5	ok	JOURNAL.md:4497	stated there
+517	two	2	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	measures that fail
+517	four	4	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cells again and new cells of both programs
+518	0.000	0 and 0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	medians of both programs
+518	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+518	$-0.024$	-0.0238758	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p matched, low end
+518	0.021	0.021062	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p matched, high end
+518	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm matched, low end
+518	0.112	0.111842	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm matched, high end
+518	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+520	nine	9	ok	repo/figures/labs.tsv	files of the lab
+520	one	1	ok	wording	the sentence counts them
+520	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20 without them	s2p matched, median
+520	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20 without them	s2p matched, low end
+520	0.178	0.178322	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20 without them	s2p matched, high end
+521	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+521	four	4	ok	wording	the sentence counts them
+521	0.019	0.0190481	ok	helper/paper_src/e112/v/root/*.log at 0.5 without d001861_ACC10_k1	cm matched, median
+521	$-0.033$	-0.0333333	ok	helper/paper_src/e112/v/root/*.log at 0.5 without d001861_ACC10_k1	cm matched, low end
+521	0.118	0.117647	ok	helper/paper_src/e112/v/root/*.log at 0.5 without d001861_ACC10_k1	cm matched, high end
+521	once	1	ok	wording	the sentence counts them
+522	10	10	ok	helper/paper_src/e110/n/root/r_10.tsv	the size asked for, median 10.00
+522	nine	9	ok	results/txr_test/m.tsv	measures counted
+522	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+522	0.5	0.5	ok	JOURNAL.md:4497	stated there
+522	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm matched, median
+522	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm matched, low end
+522	0.052	0.0524476	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm matched, high end
+525	one	1	ok	wording	the sentence counts them
+525	two	2	ok	wording	the sentence counts them
+525	2,000	2000	ok	helper/null.txt	draws
+526	nine	9	ok	results/txr_test/m.tsv	measures counted
+526	39	39	ok	helper/null.txt	draws in which all nine held
+526	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+526	21	21	ok	helper/null.txt	draws in which all nine held
+526	0.5	0.5	ok	JOURNAL.md:4497	stated there
+526	15	15	ok	helper/null.txt	draws in which all nine held
+526	2	2	ok	helper/null.txt	draws in which all nine held
+527	one	1	ok	wording	the sentence counts them
+532	two	2	ok	wording	the Anscombe codec and x265
+532	40	40	ok	repo/results/shapes.tsv	files counted
+533	two	2	ok	helper/paper_src/e110/n/root/m_20.tsv	columns a and b
+533	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+536	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+544	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+544	10	10	ok	helper/paper_src/e110/n/root/r_10.tsv	the size asked for, median 10.00
+544	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+546	31	31	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_20.tsv	cm matched, median
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_20.tsv	cm matched, low end
+546	0.250	0.25	ok	helper/paper_src/e110/n/root/m_20.tsv	cm matched, high end
+546	0.097	0.0972222	ok	helper/paper_src/e110/n/root/m_10.tsv	cm matched, median
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_10.tsv	cm matched, low end
+546	0.250	0.25	ok	helper/paper_src/e110/n/root/m_10.tsv	cm matched, high end
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_2.tsv	cm matched, median
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_2.tsv	cm matched, low end
+546	0.098	0.0979021	ok	helper/paper_src/e110/n/root/m_2.tsv	cm matched, high end
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm matched, median
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm matched, low end
+546	0.000	0	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm matched, high end
+546	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+547	31	31	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+547	0.250	0.25	ok	helper/paper_src/e110/n/root/m_20.tsv	cm new, median
+547	0.104	0.104167	ok	helper/paper_src/e110/n/root/m_20.tsv	cm new, low end
+547	0.424	0.424242	ok	helper/paper_src/e110/n/root/m_20.tsv	cm new, high end
+547	0.259	0.258741	ok	helper/paper_src/e110/n/root/m_10.tsv	cm new, median
+547	0.167	0.166667	ok	helper/paper_src/e110/n/root/m_10.tsv	cm new, low end
+547	0.375	0.375	ok	helper/paper_src/e110/n/root/m_10.tsv	cm new, high end
+547	0.125	0.125	ok	helper/paper_src/e110/n/root/m_2.tsv	cm new, median
+547	0.000	0	ok	helper/paper_src/e110/n/root/m_2.tsv	cm new, low end
+547	0.333	0.333333	ok	helper/paper_src/e110/n/root/m_2.tsv	cm new, high end
+547	$-0.118$	-0.118056	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm new, median
+547	$-0.375$	-0.375	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm new, low end
+547	0.000	0	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm new, high end
+547	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+548	25	25	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+548	0.193	0.1927	ok	helper/paper_src/e110/n/root/m_20.tsv	cm corr, median
+548	0.092	0.092	ok	helper/paper_src/e110/n/root/m_20.tsv	cm corr, low end
+548	0.275	0.2749	ok	helper/paper_src/e110/n/root/m_20.tsv	cm corr, high end
+548	0.202	0.202	ok	helper/paper_src/e110/n/root/m_10.tsv	cm corr, median
+548	0.095	0.0947	ok	helper/paper_src/e110/n/root/m_10.tsv	cm corr, low end
+548	0.331	0.3308	ok	helper/paper_src/e110/n/root/m_10.tsv	cm corr, high end
+548	0.208	0.2085	tie	helper/paper_src/e110/n/root/m_2.tsv	cm corr, median
+548	0.093	0.09275	ok	helper/paper_src/e110/n/root/m_2.tsv	cm corr, low end
+548	0.354	0.3545	tie	helper/paper_src/e110/n/root/m_2.tsv	cm corr, high end
+548	0.163	0.1625	tie	helper/paper_src/e110/n/root/m_20.00.tsv	cm corr, median
+548	0.070	0.06975	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm corr, low end
+548	0.309	0.3094	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm corr, high end
+548	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+549	25	25	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+549	0.177	0.17715	ok	helper/paper_src/e110/n/root/m_20.tsv	cm f1, median
+549	0.151	0.15105	ok	helper/paper_src/e110/n/root/m_20.tsv	cm f1, low end
+549	0.249	0.2494	ok	helper/paper_src/e110/n/root/m_20.tsv	cm f1, high end
+549	0.237	0.2368	ok	helper/paper_src/e110/n/root/m_10.tsv	cm f1, median
+549	0.212	0.2118	ok	helper/paper_src/e110/n/root/m_10.tsv	cm f1, low end
+549	0.357	0.35695	ok	helper/paper_src/e110/n/root/m_10.tsv	cm f1, high end
+549	0.272	0.27205	ok	helper/paper_src/e110/n/root/m_2.tsv	cm f1, median
+549	0.217	0.2166	ok	helper/paper_src/e110/n/root/m_2.tsv	cm f1, low end
+549	0.399	0.3988	ok	helper/paper_src/e110/n/root/m_2.tsv	cm f1, high end
+549	0.165	0.16475	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm f1, median
+549	0.057	0.05665	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm f1, low end
+549	0.246	0.2463	ok	helper/paper_src/e110/n/root/m_20.00.tsv	cm f1, high end
+549	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+550	26	26	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+550	0.002	0.00189719	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p matched, median
+550	0.000	0	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p matched, low end
+550	0.103	0.103295	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p matched, high end
+550	0.153	0.152848	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p matched, median
+550	0.036	0.0364428	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p matched, low end
+550	0.352	0.352378	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p matched, high end
+550	0.005	0.00528326	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p matched, median
+550	$-0.014$	-0.0135536	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p matched, low end
+550	0.583	0.583333	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p matched, high end
+550	0.000	0	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p matched, median
+550	$-0.416$	-0.415637	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p matched, low end
+550	0.000	0	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p matched, high end
+550	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+551	26	26	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+551	0.305	0.304813	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p new, median
+551	0.144	0.143509	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p new, low end
+551	0.493	0.493007	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p new, high end
+551	0.420	0.420071	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p new, median
+551	0.254	0.254382	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p new, low end
+551	0.693	0.693182	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p new, high end
+551	0.475	0.474708	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p new, median
+551	0.111	0.111111	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p new, low end
+551	0.875	0.875	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p new, high end
+551	$-0.658$	-0.657537	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p new, median
+551	$-2.361$	-2.36111	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p new, low end
+551	0.477	0.476996	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p new, high end
+551	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+552	21	21	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+552	0.504	0.50405	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p corr, median
+552	0.351	0.3512	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p corr, low end
+552	0.723	0.72315	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p corr, high end
+552	0.577	0.57715	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p corr, median
+552	0.441	0.4413	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p corr, low end
+552	0.868	0.86815	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p corr, high end
+552	0.524	0.52425	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p corr, median
+552	0.393	0.39295	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p corr, low end
+552	0.570	0.57015	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p corr, high end
+552	$-0.042$	-0.0422	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p corr, median
+552	$-0.053$	-0.05255	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p corr, low end
+552	0.315	0.3146	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p corr, high end
+552	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+553	21	21	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+553	0.045	0.04545	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p f1, median
+553	0.000	0	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p f1, low end
+553	0.178	0.17805	ok	helper/paper_src/e110/n/root/m_20.tsv	s2p f1, high end
+553	0.122	0.1225	tie	helper/paper_src/e110/n/root/m_10.tsv	s2p f1, median
+553	0.056	0.05555	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p f1, low end
+553	0.271	0.27125	ok	helper/paper_src/e110/n/root/m_10.tsv	s2p f1, high end
+553	0.099	0.0986	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p f1, median
+553	0.000	0	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p f1, low end
+553	0.506	0.5063	ok	helper/paper_src/e110/n/root/m_2.tsv	s2p f1, high end
+553	$-0.228$	-0.2278	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p f1, median
+553	$-0.889$	-0.8889	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p f1, low end
+553	0.166	0.16605	ok	helper/paper_src/e110/n/root/m_20.00.tsv	s2p f1, high end
+553	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+554	26	26	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+554	0.331	0.330825	ok	helper/paper_src/e110/n/root/m_20.tsv	fm fm, median
+554	0.250	0.2497	ok	helper/paper_src/e110/n/root/m_20.tsv	fm fm, low end
+554	0.824	0.8243	ok	helper/paper_src/e110/n/root/m_20.tsv	fm fm, high end
+554	0.374	0.374225	ok	helper/paper_src/e110/n/root/m_10.tsv	fm fm, median
+554	0.274	0.2737	ok	helper/paper_src/e110/n/root/m_10.tsv	fm fm, low end
+554	0.904	0.90395	ok	helper/paper_src/e110/n/root/m_10.tsv	fm fm, high end
+554	0.348	0.348125	ok	helper/paper_src/e110/n/root/m_2.tsv	fm fm, median
+554	0.245	0.2451	ok	helper/paper_src/e110/n/root/m_2.tsv	fm fm, low end
+554	0.482	0.48205	ok	helper/paper_src/e110/n/root/m_2.tsv	fm fm, high end
+554	0.129	0.129325	ok	helper/paper_src/e110/n/root/m_20.00.tsv	fm fm, median
+554	$-0.005$	-0.004525	ok	helper/paper_src/e110/n/root/m_20.00.tsv	fm fm, low end
+554	0.241	0.241	ok	helper/paper_src/e110/n/root/m_20.00.tsv	fm fm, high end
+554	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+556	40	40	ok	repo/results/shapes.tsv	files counted
+556	20.01	20.0073	ok	helper/paper_src/e110/n/root/r_20.tsv	median size
+556	10.00	10.0023	ok	helper/paper_src/e110/n/root/r_10.tsv	median size
+556	4.46	4.4551	ok	helper/paper_src/e110/n/root/r_2.tsv	median size
+556	20.09	20.0927	ok	helper/paper_src/e110/n/root/r_20.00.tsv	median size
+564	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+565	one	1	ok	wording	a panel a measure
+565	nine	9	ok	results/txr_test/m.tsv	measures counted
+566	two	2	ok	results/txr_test/m.tsv	columns a2 and a3
+568	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+568	10,000	10000	ok	repo/pipeline/gate3b.py:10	stated there
+569	nine	9	ok	results/txr_test/m.tsv	measures counted
+574	half	0.5	ok	JOURNAL.md:4064	stated there
+575	0.95	0.94555	ok	helper/paper_src/e110/n/root/*.log	median step of store 2 over the noise
+575	nine	9	ok	results/txr_test/m.tsv	measures counted
+575	4.46	4.4551	ok	helper/paper_src/e110/n/root/r_2.tsv	median size
+576	4.5	4.49188	ok	helper/paper_src/e110/n/root/r_20.tsv and r_2.tsv	median of the ratio
+576	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+576	4.0	3.98956	ok	helper/paper_src/e110/n/root/r_20.tsv and r_2.tsv	low end
+576	5.0	4.97147	ok	helper/paper_src/e110/n/root/r_20.tsv and r_2.tsv	high end
+576	2.3	2.254	ok	helper/paper_src/e110/n/root/r_20.tsv and r_2.tsv	smallest
+576	5.7	5.66992	ok	helper/paper_src/e110/n/root/r_20.tsv and r_2.tsv	largest
+578	0.024	0.0243	ok	helper/paper_src/e110/n/root/m_20.tsv	store 2 less the store at 20, paired, median
+578	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+578	0.016	0.0156	ok	helper/paper_src/e110/n/root/m_20.tsv	store 2 less the store at 20, paired, low end
+578	0.068	0.0675	tie	helper/paper_src/e110/n/root/m_20.tsv	store 2 less the store at 20, paired, high end
+578	0.105	0.1052	ok	helper/paper_src/e110/n/root/m_20.tsv	store 2 less the store at 20, paired, median
+578	0.049	0.0492	ok	helper/paper_src/e110/n/root/m_20.tsv	store 2 less the store at 20, paired, low end
+578	0.162	0.1624	ok	helper/paper_src/e110/n/root/m_20.tsv	store 2 less the store at 20, paired, high end
+578	seven	7	ok	helper/paper_src/e110/n/root/m_20.tsv	measures whose interval holds 0
+578	zero	0	ok	wording	no difference
+579	half	0.5	ok	results/txn82_step01.log:1	fitted gain of the recording over the half's
+579	6.2	6.1802	ok	results/lossy_refs.csv	median of anscombe_blosc
+579	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+579	3.2	3.23615	ok	results/lossy_refs.csv	median of 20 over its size
+579	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+579	2.8	2.75433	ok	results/lossy_refs.csv	low end
+579	4.4	4.42349	ok	results/lossy_refs.csv	high end
+579	36	36	ok	results/lossy_refs.csv	files with a size
+580	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+580	nine	9	ok	results/txr_test/m.tsv	measures counted
+580	3.77	3.773	ok	helper/paper_src/e110/n/root/r_3.tsv	median size
+582	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+582	five	5	ok	helper/paper_src/e110/n/root/m_20.00.tsv	measures that fail
+582	nine	9	ok	results/txr_test/m.tsv	measures counted
+585	24	24	ok	helper/paper_src/e110/n/root/m_20.tsv	files at or above the limit
+585	31	31	ok	helper/paper_src/e110/n/root/m_20.tsv	files used
+585	eight	8	ok	helper/paper_src/e108/look/root/r_N20.tsv	measures counted
+585	84	83.871	ok	helper/paper_src/e110/n/root/m_20.tsv	smallest share of files
+585	100	100	ok	helper/paper_src/e110/n/root/m_20.tsv	largest share of files
+586	Four	4	ok	helper/paper_src/e110/n/root/*.log	of them with at most three cells of CaImAn
+586	seven	7	ok	helper/paper_src/e110/n/root/m_20.tsv	files under the limit
+586	two	2	ok	helper/paper_src/e110/n/root/*.log	fewest
+586	three	3	ok	helper/paper_src/e110/n/root/*.log	most
+587	14	14	ok	helper/paper_src/e110/n/root/*.log	logs without a cell
+587	40	40	ok	repo/results/shapes.tsv	files counted
+587	9	9	ok	helper/paper_src/e110/n/root/*.log	logs without a cell
+587	3	3	ok	helper/paper_src/e110/n/root/*.log	median of accepted cells
+588	nine	9	ok	repo/figures/labs.tsv	files of the lab
+588	1,238	1238	ok	helper/paper_src/e110/n/root/*.log	fewest accepted regions
+588	2,554	2554	ok	helper/paper_src/e110/n/root/*.log	most accepted regions
+588	0.04	0.0388	ok	helper/paper_src/e110/n/root/m_20.tsv	smallest of A2 and B2
+588	0.06	0.063	ok	helper/paper_src/e110/n/root/m_20.tsv	largest of A2 and B2
+588	two	2	ok	wording	the sentence counts them
+589	nine	9	ok	repo/figures/labs.tsv	files of the lab
+589	ten	10	ok	results/txr_test/m.tsv	measures and the size
+589	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+591	31	31	ok	JOURNAL.md:2655	stated there
+591	7	7	ok	repo/figures/labs.tsv	test files from a camera
+592	two	2	ok	repo/figures/labs.tsv	test files with the laser blocked
+593	ten	10	ok	results/txr_test/m.tsv	measures and the size
+593	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+593	0.5	0.5	ok	JOURNAL.md:4497	stated there
+593	two	2	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	measures that fail
+593	40	40	ok	repo/results/shapes.tsv	files counted
+593	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20, the 31 of the rule	s2p matched, median
+593	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+593	$-0.026$	-0.026325	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20, the 31 of the rule	s2p matched, low end
+593	0.042	0.0416667	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20, the 31 of the rule	s2p matched, high end
+593	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20, the 31 of the rule	cm matched, median
+593	$-0.167$	-0.166667	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20, the 31 of the rule	cm matched, low end
+593	0.188	0.1875	tie	helper/paper_src/e110/n/root/*.log at 0.5, store 20, the 31 of the rule	cm matched, high end
+594	two	2	ok	helper/paper_src/e110/n/root/m_20.tsv	measures that fail
+594	0.000	0	ok	helper/paper_src/e110/n/root/m_20.tsv	camera files, median
+594	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+594	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/m_20.tsv	camera files, low end
+594	0.167	0.166667	ok	helper/paper_src/e110/n/root/m_20.tsv	camera files, high end
+594	0.125	0.125	ok	helper/paper_src/e110/n/root/m_20.tsv	camera files, median
+594	$-0.333$	-0.333333	ok	helper/paper_src/e110/n/root/m_20.tsv	camera files, low end
+594	0.336	0.335664	ok	helper/paper_src/e110/n/root/m_20.tsv	camera files, high end
+595	two	2	ok	helper/paper_src/e110/n/root/*.log	camera files with a cell
+595	seven	7	ok	repo/figures/labs.tsv	test files from a camera
+597	0.6	0.59	ok	helper/paper_src/e110/n/root/*.log	largest change but one, percent
+597	39	39	ok	helper/paper_src/e110/n/root/*.log	all but one
+597	40	40	ok	repo/results/shapes.tsv	files counted
+597	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+597	7	6.7	ok	helper/paper_src/e110/n/root/*.log	largest change, percent
+597	one	1	ok	wording	the largest change
+597	two	2	ok	repo/figures/labs.tsv	test files with the laser blocked
+598	1.01	1.00735	ok	helper/paper_src/e110/n/root/*.log	median of tvar
+598	0.94	0.941	ok	helper/paper_src/e110/n/root/*.log	smallest
+598	1.09	1.0895	ok	helper/paper_src/e110/n/root/*.log	largest
+598	26	26	ok	helper/paper_src/e110/n/root/*.log	logs with a value
+599	0.98	0.9841	ok	helper/paper_src/e110/n/root/*.log	median
+599	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+599	0.85	0.8467	ok	helper/paper_src/e110/n/root/*.log	low end
+599	1.02	1.01785	ok	helper/paper_src/e110/n/root/*.log	high end
+599	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+599	1.12	1.1177	ok	helper/paper_src/e110/n/root/*.log	largest
+603	0.7	0.7	ok	JOURNAL.md:2983	head of the table
+603	13	12.9	ok	JOURNAL.md:2983	smallest loss of the three
+603	15	15.4	ok	JOURNAL.md:2983	largest loss of the three
+604	1.5	1.5	ok	JOURNAL.md:2983	head of the table
+604	9	9	ok	JOURNAL.md:2983	loss there
+606	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+606	99.8	99.8	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 1 to inf, median, percent
+606	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+606	99.5	99.5	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 1 to inf, low end, percent
+606	100.0	100	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 1 to inf, high end, percent
+606	10	10	ok	helper/paper_src/e115/final_height.txt	recordings with five cells
+607	quarter	0.25	ok	helper/paper_src/e115/final_height.txt	the group 0.25 to 1
+607	96.7	96.7	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0.25 to 1, median, percent
+607	95.0	95	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0.25 to 1, low end, percent
+607	98.6	98.6	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0.25 to 1, high end, percent
+607	5	5	ok	helper/paper_src/e115/final_height.txt	recordings with five cells
+607	96.3	96.3	ok	helper/paper_src/e115/final_height.txt	store at 20 times, strength 0 to 0.25, median, percent
+607	3	3	ok	helper/paper_src/e115/final_height.txt	recordings with five cells
+607	five	5	ok	helper/height_peaks.py	c >= 5, as in final_height.py
+608	one	1	ok	wording	the sentence counts them
+608	91.2	91.25	tie	helper/paper_src/e115/height.tsv:53	height in this recording, percent
+609	2	2	ok	helper/paper_src/e115/height.py:2	stated there
+610	three	3	ok	wording	the sentence counts them
+610	98.3	98.3	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 1 to inf, median, percent
+610	96.7	96.7	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 1 to inf, low end, percent
+610	99.8	99.8	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 1 to inf, high end, percent
+610	91.9	91.9	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 0.25 to 1, median, percent
+610	89.4	89.4	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 0.25 to 1, low end, percent
+610	97.0	97	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 0.25 to 1, high end, percent
+610	90.3	90.3	ok	helper/paper_src/e115/height_peaks.txt	store at 20 times, strength 0 to 0.25, median, percent
+611	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+611	99.0	99	ok	helper/paper_src/e115/final_height.txt	store at 40 times, strength 1 to inf, median, percent
+611	88.8	88.8	ok	helper/paper_src/e115/final_height.txt	store at 40 times, strength 0.25 to 1, median, percent
+611	84.4	84.4	ok	helper/paper_src/e115/final_height.txt	store at 40 times, strength 0 to 0.25, median, percent
+611	96.0	96	ok	helper/paper_src/e115/height_peaks.txt	store at 40 times, strength 1 to inf, median, percent
+611	77.6	77.6	ok	helper/paper_src/e115/height_peaks.txt	store at 40 times, strength 0.25 to 1, median, percent
+611	75.8	75.8	ok	helper/paper_src/e115/height_peaks.txt	store at 40 times, strength 0 to 0.25, median, percent
+614	eight	8	ok	helper/paper_src/e105/ws0_verdict.txt	recordings counted
+614	12,328	12328	ok	helper/paper_src/e105/ws0_verdict.txt	shortest
+614	16,384	16384	ok	helper/paper_src/e105/ws0_verdict.txt	longest
+614	256	256	ok	JOURNAL.md:3186	stated there
+614	256	256	ok	JOURNAL.md:3186	stated there
+615	308	308.4	ok	helper/paper_src/e105/ws0_verdict.txt:27	read
+615	323	323.1	ok	helper/paper_src/e105/ws0_verdict.txt:3	read
+615	1000	1000	ok	helper/paper_src/e105/ws0_verdict.txt	first column
+616	2.0	2.00917	ok	helper/paper_src/e105/ws0_verdict.txt	smallest growth of the components
+616	6.8	6.84372	ok	helper/paper_src/e105/ws0_verdict.txt	largest growth
+618	0.13	0.1326	ok	helper/paper_src/e105/ws0_verdict.txt	long N1, matched, sign turned
+618	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+618	0.08	0.0837	ok	helper/paper_src/e105/ws0_verdict.txt	long N1, matched, sign turned
+618	0.20	0.2	ok	helper/paper_src/e105/ws0_verdict.txt	long N1, matched, sign turned
+618	0.20	0.2016	ok	helper/paper_src/e105/ws0_verdict.txt	long N1, matched, sign turned
+618	0.01	0.0086	ok	helper/paper_src/e105/ws0_verdict.txt	long N1, matched, sign turned
+618	0.42	0.4181	ok	helper/paper_src/e105/ws0_verdict.txt	long N1, matched, sign turned
+622	19	19	ok	JOURNAL.md:3170	read
+623	one	1	ok	wording	helper2/speed.md, one core
+623	13.6	13.6	ok	helper2/LOG.md:178	read
+623	56.3	56.3	ok	helper2/LOG.md:178	read
+623	three	3	ok	helper2/LOG.md:178	stated there
+623	512	512	ok	computed	the target's frame
+623	512	512	ok	computed	the target's frame
+623	30	30	ok	/srv/lab-goal/GOAL.md:54	stated there
+623	7.9	7.86432	ok	computed	512 x 512 x 30, millions
+623	116	116	ok	helper2/LOG.md:178	read
+626	two	2	ok	wording	a pair
+627	3	2.94532	ok	results/s2p35_near_lossless_colab.log	raw over coded bytes at a step of 7
+628	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+632	One	1	ok	wording	the sentence counts them
+632	247	247	ok	paper/NOVELTY.md:64	from the cited paper
+632	320	320	ok	paper/NOVELTY.md:64	from the cited paper
+634	nine	9	ok	results/txr_test/m.tsv	measures counted
+634	4.5	4.4551	ok	helper/paper_src/e110/n/root/r_2.tsv	median size
+634	five	5	ok	helper/paper_src/e110/n/root/m_20.00.tsv	measures that fail
+634	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+635	0.5	0.5	ok	JOURNAL.md:4497	stated there
+635	two	2	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	measures that fail
+635	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+636	75.4	75.395	ok	results/txr_test/r_full.tsv	median
+638	two	2	ok	paper/NOVELTY.md:59	the two programs of the cited paper
+642	54	53.8889	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.8, percent
+642	78	77.5701	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.8, percent
+642	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+642	86	85.5556	ok	helper/paper_src/e112/v/root/*.log	cm, smallest share found again at 0.5, percent
+642	94	94.3925	ok	helper/paper_src/e112/v/root/*.log	cm, largest share found again at 0.5, percent
+642	0.5	0.5	ok	JOURNAL.md:4497	stated there
+642	two	2	ok	helper/paper_src/e112/v/root/*.log	tuning files above it
+642	100	100	ok	computed	the bound itself
+644	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+644	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+645	two	2	ok	wording	Suite2p and CaImAn
+645	one	1	ok	wording	either program
+649	three	3	ok	JOURNAL.md:4221	one and two
+649	once	1	ok	wording	one run of the first store
+649	twice	2	ok	JOURNAL.md:4221	the look and the corrected look
+649	two	2	ok	JOURNAL.md:4221	the look and the corrected look
+652	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+652	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+652	80	80	ok	helper/paper_src/e112/v/root/r_80.tsv	the size asked for, median 80.10
+652	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+654	two	2	ok	wording	the sentence counts them
+655	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+655	0.5	0.5	ok	JOURNAL.md:4497	stated there
+656	40	40	ok	repo/results/shapes.tsv	files counted
+658	ten	10	ok	computed	the bound itself
+658	14	14	ok	helper/paper_src/e110/n/root/*.log	files with ten cells
+658	nine	9	ok	repo/figures/labs.tsv	files of the lab
+658	3	3	ok	helper/paper_src/e110/n/root/*.log	files with ten cells
+659	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+659	five	5	ok	helper/paper_src/e110/n/root/m_20.tsv	measures of Suite2p and the masks
+659	0.184	0.184211	ok	helper/paper_src/e110/n/root/m_20.tsv, ten cells	cm matched, median
+659	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+659	$-0.133$	-0.132867	ok	helper/paper_src/e110/n/root/m_20.tsv, ten cells	cm matched, low end
+659	0.503	0.50303	ok	helper/paper_src/e110/n/root/m_20.tsv, ten cells	cm matched, high end
+659	three	3	ok	helper/paper_src/e110/n/root/*.log	files with ten cells
+660	ten	10	ok	computed	the bound itself
+660	13	13	ok	helper/paper_src/e112/v/root/*.log	files with ten cells
+660	15	15	ok	helper/paper_src/e112/v/root/*.log	files with ten cells
+660	nine	9	ok	results/txr_test/m.tsv	measures counted
+660	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+661	three	3	ok	JOURNAL.md	d000289_1, d000289_10 and d000249_EV104
+661	one	1	ok	JOURNAL.md:4492	stated there
+661	three	3	ok	JOURNAL.md:4492	stated there
+662	three	3	ok	JOURNAL.md	d000289_1, d000289_10 and d000249_EV104
+662	nine	9	ok	results/txr_test/m.tsv	measures counted
+667	1,000	1000	ok	helper2/novelty_fc.md:6	from the cited project
+687	5.5	5.5	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+687	5.6	5.6	ok	/home/lab/.claude*/projects/*.jsonl	model of the replies, read on this server
+688	4	4	ok	/home/lab/.gemini/antigravity-cli/log/*.log	model of the runs, read on this server

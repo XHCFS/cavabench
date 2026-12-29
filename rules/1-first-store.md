@@ -15,12 +15,12 @@ Rule written 26 December 2026, 12:38, before any test recording was read. The fi
 
 ## What came out (26 December 2026, 19:24)
 
-**It fails, on the cells that CaImAn finds again.** The other nine conditions held. The table is `results/first/m.tsv`, read by `analysis/gate3b.py`.
+**It fails, on the cells that CaImAn finds again.** The other nine conditions held. The table is `results/historical/first/m.tsv`, read by `analysis/gate3b.py`.
 
 Three faults were found after the verdict, and none of them turns it.
 
 - A3 shares half of the noise of A1, so it is not a second recording. Later runs use two complete pairs.
 - On the nine recordings of dataset 000727 the regions of Suite2p are a median of two pixels wide, so they are not neurons. The conditions on traces and events rest mostly on them.
-- On 19 of the 40 recordings the simulated second recordings had their noise cut off at 0 (`results/first/clipped_halves.txt`). Their values are no fair test.
+- On 19 of the 40 recordings the simulated second recordings had their noise cut off at 0 (`results/historical/first/clipped_halves.txt`). Their values are no fair test.
 
-The size was first given as a median of 85.1 times. With every number its decoder needs it is 75.4 times (`results/first/r_full.tsv`).
+The size was first given as a median of 85.1 times. With every number its decoder needs it is 75.4 times (`results/historical/first/r_full.tsv`).

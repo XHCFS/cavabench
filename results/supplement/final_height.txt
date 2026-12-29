@@ -1,0 +1,16 @@
+20 times, all, as planned
+  strength 0 to 0.25: 6 recordings, 1095 cells, height 1.056 [0.938, 1.569] next frame 0.939 [-1.836, 7.732] lowest 0.912
+  strength 0.25 to 1: 8 recordings, 1009 cells, height 0.953 [0.554, 0.983] next frame 0.976 [0.950, 6.038] lowest 0.530
+  strength 1 to inf: 11 recordings, 1209.5 cells, height 0.997 [0.994, 1.000] next frame 0.998 [0.995, 1.000] lowest 0.105
+20 times, without the three
+  strength 0 to 0.25: 3 recordings, 240.5 cells, height 0.963 [0.912, 0.982] next frame 0.949 [0.928, 0.969] lowest 0.912
+  strength 0.25 to 1: 5 recordings, 588.5 cells, height 0.967 [0.950, 0.986] next frame 0.963 [0.950, 0.992] lowest 0.950
+  strength 1 to inf: 10 recordings, 1200.5 cells, height 0.998 [0.995, 1.000] next frame 0.998 [0.996, 1.000] lowest 0.993
+40 times, all, as planned
+  strength 0 to 0.25: 6 recordings, 1095 cells, height 0.959 [0.809, 1.486] next frame 0.840 [-0.703, 4.026] lowest 0.774
+  strength 0.25 to 1: 8 recordings, 1009 cells, height 0.844 [0.356, 0.927] next frame 0.927 [0.853, 5.418] lowest 0.350
+  strength 1 to inf: 11 recordings, 1209.5 cells, height 0.987 [0.972, 0.998] next frame 0.989 [0.978, 0.999] lowest -0.456
+40 times, without the three
+  strength 0 to 0.25: 3 recordings, 240.5 cells, height 0.844 [0.774, 0.951] next frame 0.892 [0.788, 0.901] lowest 0.774
+  strength 0.25 to 1: 5 recordings, 588.5 cells, height 0.888 [0.831, 0.952] next frame 0.901 [0.853, 0.976] lowest 0.831
+  strength 1 to inf: 10 recordings, 1200.5 cells, height 0.990 [0.977, 0.998] next frame 0.992 [0.979, 0.999] lowest 0.953

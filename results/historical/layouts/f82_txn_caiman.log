@@ -1,0 +1,12 @@
+/content/w/allen_A4.npy 512x512 frames=1000 components=667 accepted=188 mask_mean/frame_mean=1.143 time=472s peak=3746MB
+/content/w/allen_A5.npy 512x512 frames=1000 components=670 accepted=177 mask_mean/frame_mean=1.142 time=467s peak=3746MB
+/content/w/allen_M3.npy 512x512 frames=1000 components=665 accepted=168 mask_mean/frame_mean=1.143 time=468s peak=3746MB
+/content/w/shen_A4.npy 512x128 frames=1803 components=156 accepted=103 mask_mean/frame_mean=1.311 time=184s peak=2110MB
+/content/w/shen_A5.npy 512x128 frames=1803 components=152 accepted=105 mask_mean/frame_mean=1.300 time=191s peak=2099MB
+/content/w/shen_M3.npy 512x128 frames=1803 components=148 accepted=98 mask_mean/frame_mean=1.328 time=181s peak=2098MB
+shen A1 vs A4: cells A=103 B=103 matched=0.7864 new=0.2136 corr median=0.9342 p2=0.7984 min=0.7704 event_f1 median=0.7857 p2=0.6074
+shen A1 vs A5: cells A=103 B=105 matched=0.7767 new=0.2427 corr median=0.9361 p2=0.8226 min=0.8187 event_f1 median=0.7793 p2=0.6213
+shen A1 vs M3: cells A=103 B=98 matched=0.7864 new=0.1650 corr median=0.9859 p2=0.9334 min=0.8695 event_f1 median=0.8571 p2=0.6732
+allen A1 vs A4: cells A=174 B=188 matched=0.7126 new=0.3678 corr median=0.9143 p2=0.7375 min=0.6829 event_f1 median=0.8511 p2=0.5739
+allen A1 vs A5: cells A=174 B=177 matched=0.6724 new=0.3448 corr median=0.9145 p2=0.7294 min=0.6546 event_f1 median=0.8571 p2=0.6212
+allen A1 vs M3: cells A=174 B=168 matched=0.4770 new=0.4885 corr median=0.9665 p2=0.8159 min=0.7917 event_f1 median=0.8444 p2=0.5710

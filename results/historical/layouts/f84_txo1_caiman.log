@@ -1,0 +1,7 @@
+# c84 CaImAn on O1 (neuro-f-c84), compared against cA1 with s2p_compare.py and roi_extent.py
+/content/w/allen_O1.npy 512x512 frames=1000 components=696 accepted=167 mask_mean/frame_mean=1.127 time=489s peak=3746MB
+/content/w/shen_O1.npy 512x128 frames=1803 components=150 accepted=102 mask_mean/frame_mean=1.319 time=186s peak=2111MB
+shen  cells A=103 B=102 matched=0.7864 new=0.2039 corr median=0.9865 p2=0.9340 min=0.8721 event_f1 median=0.8675 p2=0.6694
+shen  best_iou median 0.885 p25 0.820 frac>=0.8 0.786 frac>=0.5 0.961 size A 117 B 136
+allen cells A=174 B=167 matched=0.5172 new=0.4425 corr median=0.9670 p2=0.8187 min=0.7890 event_f1 median=0.8382 p2=0.5654
+allen best_iou median 0.805 p25 0.723 frac>=0.8 0.523 frac>=0.5 0.948 size A 39 B 88

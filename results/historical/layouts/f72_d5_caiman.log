@@ -1,0 +1,19 @@
+b5df9cd54ee19ac9890e54aa515cdce99505076622fa2c3a29708ae7a580eb5d  allen512/D5.npy
+e5789d8d5102c14ae5085bb297cbb8c224ef48c5724427f0561236c9db2f0d92  shen2/A1.npy
+49c96f2185be00123985567301def8dede009be4112feb46651f49e31821a540  shen2/A2.npy
+94cb7715eee5cd2340f5300c0237346e35bdbedf80a4e99413a8d24a30df87c4  shen2/A3.npy
+d41839418c6e9368c28faeccfecdbe5407af29965b2ea635bdc03c1712b18a45  shen2/D5.npy
+allen512 D5 /content/w/allen512/D5.npy 512x512 frames=1000 components=651 accepted=175 mask_mean/frame_mean=1.130 time=578s peak=3747MB
+shen2 A1 /content/w/shen2/A1.npy 512x128 frames=1803 components=153 accepted=103 mask_mean/frame_mean=1.308 time=256s peak=2098MB
+shen2 A2 /content/w/shen2/A2.npy 512x128 frames=1803 components=153 accepted=101 mask_mean/frame_mean=1.300 time=268s peak=2098MB
+shen2 A3 /content/w/shen2/A3.npy 512x128 frames=1803 components=154 accepted=105 mask_mean/frame_mean=1.305 time=260s peak=2099MB
+shen2 D5 /content/w/shen2/D5.npy 512x128 frames=1803 components=150 accepted=96 mask_mean/frame_mean=1.286 time=248s peak=2098MB
+shen2  A1 vs A2: cells A=103 B=101 matched=0.7282 new=0.2524 corr median=0.8684 p2=0.6261 min=0.5489 event_f1 median=0.7330 p2=0.4811
+shen2 all A1 vs A2: cells A=153 B=153 matched=0.6275 new=0.3725 corr median=0.8325 p2=0.3031 min=-0.0890 event_f1 median=0.6923 p2=0.3056
+shen2  A1 vs A3: cells A=103 B=105 matched=0.8058 new=0.2136 corr median=0.9342 p2=0.7983 min=0.7716 event_f1 median=0.7957 p2=0.5802
+shen2 all A1 vs A3: cells A=153 B=154 matched=0.6797 new=0.3268 corr median=0.9106 p2=0.6312 min=0.6024 event_f1 median=0.7575 p2=0.4858
+shen2  A1 vs D5: cells A=103 B=96 matched=0.3981 new=0.5340 corr median=0.9832 p2=0.9552 min=0.9410 event_f1 median=0.8594 p2=0.7470
+shen2 all A1 vs D5: cells A=153 B=150 matched=0.2876 new=0.6928 corr median=0.9823 p2=0.8722 min=0.6340 event_f1 median=0.8548 p2=0.5873
+allen512  A1 vs D5: cells A=174 B=175 matched=0.4023 new=0.6034 corr median=0.9900 p2=0.9293 min=0.9160 event_f1 median=0.9210 p2=0.7056
+allen512 all A1 vs D5: cells A=662 B=651 matched=0.1178 new=0.8656 corr median=0.9892 p2=0.7017 min=0.6255 event_f1 median=0.9167 p2=0.6301
+DONE

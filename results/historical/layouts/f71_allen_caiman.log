@@ -1,0 +1,53 @@
+1bbb328235a6b55079ee22587c29076a5a13097610643567c92322d71dbc0133  A1.npy
+3332423be37c449abd3f99851aecc7164199bfb78165459574caf25e0e683ddc  A2.npy
+a387c4d7f3b6fdee8c65918af59a40f3601f4738c139ef85d7329bd959531c37  A3.npy
+d5e64f6c11038bf89d35d9871ebe2733655cd5b99ec955494e344171ecca1b7f  D.npy
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:848.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/usr/local/lib/python3.13/dist-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+A2 crop y0=0 x0=0 512x512 frames=1000 rois=180 iscell=107 time=9s peak=2749MB
+D crop y0=0 x0=0 512x512 frames=1000 rois=138 iscell=90 time=9s peak=2735MB
+A1 crop y0=0 x0=0 512x512 frames=1000 rois=171 iscell=96 time=10s peak=2736MB
+A3 crop y0=0 x0=0 512x512 frames=1000 rois=175 iscell=102 time=11s peak=2736MB
+A1 Component 14 is only active jointly with neighboring components. Space correlation calculation might be unreliable.
+A1 /content/w/allen512/A1.npy 512x512 frames=1000 components=662 accepted=174 mask_mean/frame_mean=1.145 time=704s peak=3747MB
+A2 Component 37 is only active jointly with neighboring components. Space correlation calculation might be unreliable.
+A2 /content/w/allen512/A2.npy 512x512 frames=1000 components=669 accepted=184 mask_mean/frame_mean=1.139 time=477s peak=3746MB
+A3 Component 46 is only active jointly with neighboring components. Space correlation calculation might be unreliable.
+A3 /content/w/allen512/A3.npy 512x512 frames=1000 components=672 accepted=175 mask_mean/frame_mean=1.147 time=497s peak=3746MB
+D Component 13 is only active jointly with neighboring components. Space correlation calculation might be unreliable.
+D /content/w/allen512/D.npy 512x512 frames=1000 components=667 accepted=130 mask_mean/frame_mean=1.124 time=476s peak=3746MB
+s iscell A1 vs A2: cells A=96 B=107 matched=0.0521 new=1.0625 corr median=0.8182 p2=0.7619 min=0.7607 event_f1 median=0.7200 p2=0.5157
+s all A1 vs A2: cells A=171 B=180 matched=0.1170 new=0.9357 corr median=0.9483 p2=0.7664 min=0.7607 event_f1 median=0.8344 p2=0.5743
+s iscell A1 vs A3: cells A=96 B=102 matched=0.1667 new=0.8958 corr median=0.9267 p2=0.8587 min=0.8524 event_f1 median=0.7931 p2=0.5698
+s all A1 vs A3: cells A=171 B=175 matched=0.2515 new=0.7719 corr median=0.9603 p2=0.8372 min=0.8207 event_f1 median=0.8235 p2=0.5539
+s iscell A1 vs D: cells A=96 B=90 matched=0.1667 new=0.7708 corr median=0.9183 p2=0.5663 min=0.5300 event_f1 median=0.5647 p2=0.2042
+s all A1 vs D: cells A=171 B=138 matched=0.1696 new=0.6374 corr median=0.9417 p2=0.5979 min=0.5300 event_f1 median=0.7143 p2=0.2479
+c iscell A1 vs A2: cells A=174 B=184 matched=0.5690 new=0.4885 corr median=0.8419 p2=0.4649 min=0.2509 event_f1 median=0.8000 p2=0.5333
+c all A1 vs A2: cells A=662 B=669 matched=0.1798 new=0.8308 corr median=0.8228 p2=0.4267 min=0.2509 event_f1 median=0.8000 p2=0.4444
+c iscell A1 vs A3: cells A=174 B=175 matched=0.6782 new=0.3276 corr median=0.9147 p2=0.7403 min=0.6795 event_f1 median=0.8571 p2=0.5732
+c all A1 vs A3: cells A=662 B=672 matched=0.2447 new=0.7704 corr median=0.8909 p2=0.6709 min=0.6089 event_f1 median=0.8268 p2=0.4549
+c iscell A1 vs D: cells A=174 B=130 matched=0.3793 new=0.3678 corr median=0.8913 p2=0.5584 min=0.4737 event_f1 median=0.7448 p2=0.5219
+c all A1 vs D: cells A=662 B=667 matched=0.1088 new=0.8988 corr median=0.8632 p2=0.4668 min=0.4422 event_f1 median=0.7418 p2=0.3166
+DONE

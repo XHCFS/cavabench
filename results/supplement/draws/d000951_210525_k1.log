@@ -1,0 +1,101 @@
+/kaggle/input/datasets/<account>/lab96-v101-3/d000951_210525_k1.npy seed=13 W=0 gain=1221.161->2258.870 corr_x=0.005->0.004 corr_y=0.045->0.043 pix_sd_ratio_median=1.4119 common=0.0032 peak=439MB
+/kaggle/input/datasets/<account>/lab96-v101-3/d000951_210525_k1.npy seed=-13 W=0 gain=1221.161->2252.356 corr_x=0.005->0.004 corr_y=0.045->0.043 pix_sd_ratio_median=1.4116 common=0.0032 peak=440MB
+step twin_noise.py d000951_210525_k1.npy A1.npy peak MB 439 s 31
+step twin_noise.py d000951_210525_k1.npy A2.npy peak MB 440 s 31
+/kaggle/input/datasets/<account>/lab96-v101-3/d000951_210525_k1.npy seed=-14 W=0 gain=1221.161->2248.410 corr_x=0.005->0.004 corr_y=0.045->0.043 pix_sd_ratio_median=1.4117 common=0.0032 peak=439MB
+/kaggle/input/datasets/<account>/lab96-v101-3/d000951_210525_k1.npy seed=14 W=0 gain=1221.161->2255.674 corr_x=0.005->0.004 corr_y=0.045->0.043 pix_sd_ratio_median=1.4114 common=0.0032 peak=440MB
+step twin_noise.py d000951_210525_k1.npy B2.npy peak MB 439 s 26
+step twin_noise.py d000951_210525_k1.npy B1.npy peak MB 440 s 26
+halves A1 A2 1: +0.002 [-0.041 +0.046] | 4: +0.022 [-0.042 +0.084] | 8: +0.086 [+0.012 +0.160] | 16: +0.244 [+0.135 +0.326]
+step halves.py A1.npy A2.npy peak MB 360 s 4
+halves B1 B2 1: +0.002 [-0.041 +0.046] | 4: +0.022 [-0.043 +0.084] | 8: +0.085 [+0.016 +0.158] | 16: +0.246 [+0.126 +0.324]
+step halves.py B1.npy B2.npy peak MB 361 s 4
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 256x256 frames=1000 rois=0 iscell=0 time=1s peak=1022MB
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 256x256 frames=1000 rois=0 iscell=0 time=1s peak=1022MB
+step s2p_run.py A1.npy sA1 peak MB 1022 s 13
+step s2p_run.py A2.npy sA2 peak MB 1022 s 13
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 256x256 frames=1000 rois=0 iscell=0 time=1s peak=1024MB
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 256x256 frames=1000 rois=0 iscell=0 time=1s peak=1023MB
+step s2p_run.py B1.npy sB1 peak MB 1024 s 11
+step s2p_run.py B2.npy sB2 peak MB 1023 s 12
+A1.npy ratio=1.508 bits=10.607 size=86892375 nb=1 enc=6.3s 10.4Mpx/s peak=13MB
+step A1.npy A1.nbc peak MB 13 s 6
+A1.nbc dec=6.3s 10.3Mpx/s peak=13MB
+step -d A1.nbc A1.back peak MB 13 s 6
+A1.npy ratio=20.009 bits=0.800 size=6550560 lossy enc=13.4s 4.9Mpx/s peak=39MB
+N20.nbl dec=2.0s 32.0Mpx/s peak=30MB
+the counted size 20.00928164920251
+step one.py A1.npy N20.npy peak MB 39 s 16
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 256x256 frames=1000 rois=0 iscell=0 time=1s peak=1027MB
+step s2p_run.py N20.npy sN20 peak MB 1027 s 13
+ratio N20 20.00928164920251
+ratio exact 1.508440757891587
+f966e1ed71d011d048161575c3acdec84c8e8adf714d9127a7e8c4b60af1c740  A1.npy
+f59ee9b272088c95d2a4fc27f8fe1ec02c208f1dac21d41383ba4eab081bbdfe  N20.npy
+noise N20 gain=2258.870->2183.890 pix_sd_ratio_median=1.0004
+s2p N20 
+cm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20 
+s2p A2 
+cm A2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm A2 
+s2p B2 
+cm B2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm B2 
+PIPE_DONE

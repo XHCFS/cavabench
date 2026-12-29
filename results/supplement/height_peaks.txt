@@ -1,0 +1,20 @@
+N20  0.25 to 1  height          5 recordings  0.967 [0.950, 0.986] lowest 0.950
+N20  0.25 to 1  highest frames  5 recordings  0.919 [0.894, 0.970] lowest 0.894
+N20  0.25 to 1  median cell     5 recordings  0.955 [0.941, 0.984] lowest 0.941
+N20  1 to 3     median cell     7 recordings  0.985 [0.974, 0.989] lowest 0.967
+N20  above 1    height         10 recordings  0.998 [0.995, 1.000] lowest 0.993
+N20  above 1    highest frames 10 recordings  0.983 [0.967, 0.998] lowest 0.926
+N20  above 1    median cell    10 recordings  0.997 [0.991, 1.000] lowest 0.984
+N20  below 0.25 height          3 recordings  0.963 [0.912, 0.982] lowest 0.912
+N20  below 0.25 highest frames  3 recordings  0.903 [0.865, 0.979] lowest 0.865
+N20  below 0.25 median cell     3 recordings  0.960 [0.904, 0.980] lowest 0.904
+N40  0.25 to 1  height          5 recordings  0.888 [0.831, 0.952] lowest 0.831
+N40  0.25 to 1  highest frames  5 recordings  0.776 [0.744, 0.922] lowest 0.744
+N40  0.25 to 1  median cell     5 recordings  0.875 [0.800, 0.948] lowest 0.800
+N40  1 to 3     median cell     7 recordings  0.943 [0.921, 0.955] lowest 0.875
+N40  above 1    height         10 recordings  0.990 [0.977, 0.998] lowest 0.953
+N40  above 1    highest frames 10 recordings  0.960 [0.937, 0.991] lowest 0.838
+N40  above 1    median cell    10 recordings  0.987 [0.969, 0.994] lowest 0.935
+N40  below 0.25 height          3 recordings  0.844 [0.774, 0.951] lowest 0.774
+N40  below 0.25 highest frames  3 recordings  0.758 [0.682, 0.914] lowest 0.682
+N40  below 0.25 median cell     3 recordings  0.824 [0.761, 0.923] lowest 0.761

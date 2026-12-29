@@ -1,0 +1,864 @@
+line	printed	value	verdict	source	how
+28	0.98	0.98	ok	JOURNAL.md:1677	read
+28	0.99	0.99	ok	JOURNAL.md:1677	read
+28	0.83	0.83	ok	JOURNAL.md:1677	read
+28	0.92	0.92	ok	JOURNAL.md:1677	read
+28	70	70	ok	JOURNAL.md:1677	read
+28	100	100	ok	JOURNAL.md:1677	read
+30	2	2	ok	JOURNAL.md:1990	block side of the layout
+30	2	2	ok	JOURNAL.md:1990	block side of the layout
+30	17.6	17.63	ok	results/txn82_step01.log:10	read
+30	36.1	36.1	ok	results/txn82_step01.log:30	read
+31	48	47.7011	ok	results/f82_txn_caiman.log:12	matched, percent
+31	57	56.8966	ok	results/f71_allen_caiman.log:47	matched, percent
+32	three	3	ok	JOURNAL.md:2149	read
+32	29.9	29.86	ok	helper/paper_src/c86/size.log:7	read
+32	57	56.8966	ok	results/f71_allen_caiman.log:47	matched, percent
+33	one	1	ok	helper/paper_src/c86/ana.log:7	cells asked less cells found
+33	2	2	ok	JOURNAL.md:2165	block side of the layout
+33	2	2	ok	JOURNAL.md:2165	block side of the layout
+33	18.7	18.69	ok	helper/paper_src/c86/r2.log:3	read
+33	two	2	ok	helper/paper_src/c86/r2.log:12	new cells less those allowed
+36	8.78	8.78	ok	JOURNAL.md:2150	read
+36	3.41	3.40625	ok	helper/paper_src/c86/size.log:7	sum of the two streams
+37	15	15	ok	JOURNAL.md:2149	read
+37	20	20	ok	JOURNAL.md:2149	read
+38	15.11	15.11	ok	helper/paper_src/c86/size.log:3	read
+38	22.5	22.485	ok	helper/paper_src/c86/size.log:3	median of the two
+38	two	2	ok	helper/paper_src/c86/size.log:3	files counted
+39	10	10	ok	helper/paper_src/c86/ana.log:7	matched share times 33 cells
+39	33	33	ok	helper/paper_src/c86/ana.log:7	read
+39	11	11	ok	JOURNAL.md:1999	the worse second recording, 0.3333 of 33
+40	2	2	ok	JOURNAL.md:2165	block side of the layout
+40	2	2	ok	JOURNAL.md:2165	block side of the layout
+40	20	20	ok	helper/paper_src/c86/r2.log:12	new share times 33 cells
+40	18	18	ok	JOURNAL.md:2000	the worse second recording, 0.5455 of 33
+41	One	1	ok	helper/paper_src/c86/ana.log:7	see above
+41	two	2	ok	helper/paper_src/c86/r2.log:12	see above
+44	0.477	0.477011	ok	results/f82_txn_caiman.log:12	read, of 174 cells
+44	2	2	ok	results/txn82_step01.log:9	side
+44	2	2	ok	results/txn82_step01.log:9	side
+45	0.511	0.511494	ok	results/f83_txn_m4_caiman.log:5	read, of 174 cells
+45	4	4	ok	results/txn83_m4.log:1	side
+45	4	4	ok	results/txn83_m4.log:1	side
+45	0.517	0.517241	ok	results/f84_txo1_caiman.log:6	read, of 174 cells
+45	2	2	ok	results/txo84_o1.log:1	side
+45	2	2	ok	results/txo84_o1.log:1	side
+45	0.506	0.505747	ok	results/f85_txp2_caiman.log:4	read, of 174 cells
+46	1	1	ok	helper/paper_src/c86/size.log:5	a part of a second
+46	3	3	ok	helper/paper_src/c86/size.log:5	frames a second over frames to a bin
+46	0.569	0.568966	ok	results/f71_allen_caiman.log:47	matched, the worse second recording
+46	0.615	0.614943	ok	results/f83_z1_caiman.log:2	read, of 174 cells
+47	2	2 and 2	ok	results/txp84_p1.log:1	frames to a bin over frames a second, both recordings
+47	0.397	0.396552	ok	results/f84_txp1_caiman.log:6	read, of 174 cells
+47	0.552	0.552083	ok	results/txp84_p1.log:24	read, of 96 cells
+47	0.05	0.0520833	ok	results/f71_allen_caiman.log:41	read, of 96 cells
+49	0.748	0.747573	ok	results/f84_txp1_caiman.log:4	read, of 103 cells
+49	0.786	0.786408	ok	results/f82_txn_caiman.log:9	read, of 103 cells
+49	15.9	15.88	ok	results/txo84_o1.log:2	read
+49	17.6	17.63	ok	results/txn82_step01.log:10	read
+49	15	15	ok	JOURNAL.md:2149	read
+50	two	2	ok	wording	Allen and Shen
+50	one	1	ok	helper/paper_src/c86/ana.log:7	see above
+50	two	2	ok	helper/paper_src/c86/r2.log:12	see above
+53	two	2	ok	wording	Allen and Shen
+56	6	6	ok	data/SOURCES.md:17	stated there
+56	30	30	ok	data/SOURCES.md:8	stated there
+57	16	16	ok	repo/results/shapes.tsv	samples of 16 bits, data/bench/README.md
+58	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+59	two	2	ok	wording	a pair
+59	one	1	ok	JOURNAL.md:2378	A3
+59	half	0.5	ok	JOURNAL.md:2378	stated there
+68	2	2	ok	results/txn82_step01.log:9	side
+68	2	2	ok	results/txn82_step01.log:9	side
+68	3	3	ok	results/txn82_step01.log:9	b
+68	10	10	ok	results/txn82_step01.log:29	b
+68	17.63	17.63	ok	results/txn82_step01.log:10	read
+68	36.10	36.1	ok	results/txn82_step01.log:30	read
+68	0.4545	0.454545	ok	results/txn82_step01.log:18	read, of 33 cells
+68	0.3646	0.364583	ok	results/txn82_step01.log:38	read, of 96 cells
+68	0.7864	0.786408	ok	results/f82_txn_caiman.log:9	read, of 103 cells
+68	0.4770	0.477011	ok	results/f82_txn_caiman.log:12	read, of 174 cells
+69	2	2	ok	results/txn82_step01.log:9	side
+69	2	2	ok	results/txn82_step01.log:9	side
+69	4	4	ok	results/txn83_m4.log:1	side
+69	4	4	ok	results/txn83_m4.log:1	side
+69	3	3	ok	results/txn82_step01.log:9	b
+69	10	10	ok	results/txn82_step01.log:29	b
+69	17.03	17.03	ok	results/txn83_m4.log:2	read
+69	34.54	34.54	ok	results/txn83_m4.log:14	read
+69	0.4545	0.454545	ok	results/txn83_m4.log:10	read, of 33 cells
+69	0.3750	0.375	ok	results/txn83_m4.log:22	read, of 96 cells
+69	0.7864	0.786408	ok	results/f83_txn_m4_caiman.log:3	read, of 103 cells
+69	0.5115	0.511494	ok	results/f83_txn_m4_caiman.log:5	read, of 174 cells
+70	2	2	ok	results/txn82_step01.log:9	side
+70	2	2	ok	results/txn82_step01.log:9	side
+70	2	2	ok	results/txo84_o1.log:1	side
+70	2	2	ok	results/txo84_o1.log:1	side
+70	3	3	ok	results/txn82_step01.log:9	b
+70	10	10	ok	results/txn82_step01.log:29	b
+70	15.88	15.88	ok	results/txo84_o1.log:2	read
+70	31.20	31.2	ok	results/txo84_o1.log:14	read
+70	0.4545	0.454545	ok	results/txo84_o1.log:10	read, of 33 cells
+70	0.3854	0.385417	ok	results/txo84_o1.log:22	read, of 96 cells
+70	0.7864	0.786408	ok	results/f84_txo1_caiman.log:4	read, of 103 cells
+70	0.5172	0.517241	ok	results/f84_txo1_caiman.log:6	read, of 174 cells
+71	2	2	ok	results/txp85_p2.log:20	side
+71	2	2	ok	results/txp85_p2.log:20	side
+71	2	2	ok	results/txp85_p2.log:21	side
+71	2	2	ok	results/txp85_p2.log:21	side
+71	3	3	ok	results/txp85_p2.log:20	b
+71	10	10	ok	results/txp85_p2.log:24	b
+71	15.88	15.88	ok	results/txp85_p2.log:22	read
+71	31.18	31.18	ok	results/txp85_p2.log:26	read
+71	0.4545	0.454545	ok	results/txp85_p2.log:7	read, of 33 cells
+71	0.3958	0.395833	ok	results/txp85_p2.log:16	read, of 96 cells
+71	0.7864	0.786408	ok	results/f85_txp2_caiman.log:3	read, of 103 cells
+71	0.5057	0.505747	ok	results/f85_txp2_caiman.log:4	read, of 174 cells
+72	1	1	ok	helper/paper_src/c86/size.log:1	side
+72	1	1	ok	helper/paper_src/c86/size.log:1	side
+72	1	1	ok	helper/paper_src/c86/size.log:2	side
+72	1	1	ok	helper/paper_src/c86/size.log:2	side
+72	10	10	ok	helper/paper_src/c86/size.log:5	b
+72	22.86	22.86	ok	JOURNAL.md:2068	read
+72	0.6149	0.614943	ok	results/f83_z1_caiman.log:2	read, of 174 cells
+73	1	1	ok	results/txp84_p1.log:1	side
+73	1	1	ok	results/txp84_p1.log:1	side
+73	1	1	ok	results/txp84_p1.log:2	side
+73	1	1	ok	results/txp84_p1.log:2	side
+73	12	12	ok	results/txp84_p1.log:1	b
+73	60	60	ok	results/txp84_p1.log:14	b
+73	16.37	16.37	ok	results/txp84_p1.log:3	read
+73	32.73	32.73	ok	results/txp84_p1.log:16	read
+73	0.4848	0.484848	ok	results/txp84_p1.log:11	read, of 33 cells
+73	0.5521	0.552083	ok	results/txp84_p1.log:24	read, of 96 cells
+73	0.7476	0.747573	ok	results/f84_txp1_caiman.log:4	read, of 103 cells
+73	0.3966	0.396552	ok	results/f84_txp1_caiman.log:6	read, of 174 cells
+75	0.3333	0.3333	ok	JOURNAL.md:1999	read
+75	0.0521	0.0520833	ok	results/f71_allen_caiman.log:41	read, of 96 cells
+75	0.7282	0.728155	ok	results/f72_d5_caiman.log:11	read, of 103 cells
+75	0.5690	0.568966	ok	results/f71_allen_caiman.log:47	matched, the worse second recording
+80	15	15	ok	helper/paper_src/e113/read_sb.txt, store 1	recordings
+81	356	356	ok	helper/paper_src/e113/read_sb.txt, store 1	median size
+81	$-0.167$	-0.167	ok	helper/paper_src/e113/read_sb.txt, store 1	CaImAn, cells found again
+81	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+81	$-0.250$	-0.25	ok	helper/paper_src/e113/read_sb.txt, store 1	CaImAn, cells found again
+81	$-0.104$	-0.104	ok	helper/paper_src/e113/read_sb.txt, store 1	CaImAn, cells found again
+82	8	8	ok	JOURNAL.md:4399	stated there
+82	3	3	ok	JOURNAL.md:4400	stated there
+82	$-0.024$	-0.024	ok	helper/paper_src/e113/read_sb.txt, store 2	CaImAn, cells found again
+82	$-0.050$	-0.05	ok	helper/paper_src/e113/read_sb.txt, store 2	CaImAn, cells found again
+82	$-0.013$	-0.013	ok	helper/paper_src/e113/read_sb.txt, store 2	CaImAn, cells found again
+82	88	88	ok	helper/paper_src/e113/read_sb.txt, store 2	median size
+83	$-0.062$	-0.062	ok	helper/paper_src/e113/read_sb.txt, store 3	CaImAn, cells found again
+83	109	109	ok	helper/paper_src/e113/read_sb.txt, store 3	median size
+83	2	2	ok	JOURNAL.md:4400	stated there
+83	2	2	ok	JOURNAL.md:4400	stated there
+83	$-0.083$	-0.083	ok	helper/paper_src/e113/read_sb.txt, store 4	CaImAn, cells found again
+83	179	179	ok	helper/paper_src/e113/read_sb.txt, store 4	median size
+84	$-0.084$	-0.084	ok	helper/paper_src/e113/read_sb.txt, store 80	CaImAn, cells found again
+84	$-0.222$	-0.222	ok	helper/paper_src/e113/read_sb.txt, store 80	CaImAn, cells found again
+84	$-0.048$	-0.048	ok	helper/paper_src/e113/read_sb.txt, store 80	CaImAn, cells found again
+84	80	80	ok	helper/paper_src/e113/read_sb.txt, store 80	median size
+85	eight	8	ok	helper/paper_src/e113/read_sb.txt	medians that hold: 8 of 9
+85	three	3	ok	helper/paper_src/e113/read_sb.txt	stores 2, 3 and 4
+86	nine	9	ok	results/txr_test/m.tsv	measures counted
+88	one	1	ok	wording	one recording a network
+90	1.42	1.422	ok	results/bxq85_q1_train.log:11	read
+90	181	181.067	ok	JOURNAL.md:2121	raw over the bytes of weights and scales
+91	64	63.8835	ok	JOURNAL.md:2151	the same with the low-rank part
+92	1.05	1.05	ok	JOURNAL.md:2119	read
+92	10	10	ok	results/bxq85_q1_train.log:13	read
+93	0.3172	0.3172	ok	JOURNAL.md:2135	read
+93	0.95	0.95	ok	JOURNAL.md:2135	read
+93	1.05	1.05	ok	JOURNAL.md:2135	read
+94	0.2000	0.2	ok	JOURNAL.md:2135	read
+94	0.5385	0.5385	ok	JOURNAL.md:2135	read
+95	ten	10	ok	JOURNAL.md:2128	weight 1 + 9 inside the cells
+95	14	14	ok	results/bxq85_q2_train.log:17	read
+95	0.4090	0.409	ok	JOURNAL.md:2135	read
+95	0.3256	0.3256	ok	JOURNAL.md:2135	read
+101	quarter	0.25	ok	JOURNAL.md:909	stated there
+101	32	31.973	ok	results/s2p43_quarter_photon_colab.log:9	read
+102	96	96.426	ok	results/s2p51_whole_photon_colab.log:12	read
+103	10	10	ok	results/census82_fixed_rule.log	files with a dark noise of at most 0.05 photons and at least 80% zeros
+103	40	40	ok	repo/results/shapes.tsv	files counted
+103	4	4	ok	results/census82_fixed_rule.log	files with a dark noise of at most 0.05 photons and at least 80% zeros
+103	8	8	ok	repo/results/shapes.tsv	files counted
+104	three	3	ok	results/bxp82_tg19_W2.log	files counted
+104	3	3.13919	ok	results/bxp82_tg19_W2.log	largest change of the fitted gain, percent
+104	23	23.15	ok	results/bxp82_tg19_W2.log	smallest
+104	30	30.33	ok	results/bxp82_tg19_W2.log	largest
+104	6	6.3999	ok	results/lossy_refs.csv	smallest on the three
+104	11	11.1012	ok	results/lossy_refs.csv	largest on the three
+105	4	4.2	ok	JOURNAL.md:1123	smallest of the three
+105	9	8.6	ok	JOURNAL.md:1123	largest of the three
+107	twice	2	ok	results/txn82_step01.log:1	fitted gain of the half over the recording's
+107	39.0	39.016	ok	results/txn82_step01.log:1	noise fit
+107	78.8	78.824	ok	results/txn82_step01.log:1	noise fit
+107	34.2	34.167	ok	results/txn82_step01.log:21	noise fit
+107	68.6	68.57	ok	results/txn82_step01.log:21	noise fit
+108	three	3	ok	results/bxp82_tg19_W2.log	files counted
+108	33	33	ok	repo/results/shapes.tsv	frame
+108	46	46	ok	repo/results/shapes.tsv	frame
+108	25	25	ok	repo/results/shapes.tsv	frame
+108	46	46	ok	repo/results/shapes.tsv	frame
+108	0.14	0.1388	ok	results/bxp82_tg19_W2.log	smallest mean count
+108	0.29	0.2881	ok	results/bxp82_tg19_W2.log	largest mean count
+108	two	2	ok	results/bxp83_tg19_fair.log	files with no accepted cell in A2 and A3
+109	23.2	23.15	tie	results/bxp82_tg19_W2.log	smallest
+109	30.3	30.33	ok	results/bxp82_tg19_W2.log	largest
+109	3.2	3.13919	ok	results/bxp82_tg19_W2.log	largest change of the fitted gain, percent
+109	0.7	0.69	ok	results/bxp82_tg19_W2.log	largest change, percent
+110	three	3	ok	results/bxp82_tg19_W2.log	files counted
+111	two	2	ok	results/bxp83_tg19_fair.log	files with no accepted cell in A2 and A3
+111	zero	0	ok	results/bxp83_tg19_fair.log	new share of A2 and A3 there
+112	two	2	ok	wording	a pair
+114	0.70	0.6953	ok	helper/ptwin84.md	smallest of the three
+114	0.81	0.8067	ok	helper/ptwin84.md	largest of the three
+114	0.06	0.0628	ok	helper/ptwin84.md	smallest of the three
+114	0.10	0.0955	ok	helper/ptwin84.md	largest of the three
+114	0.29	0.2857	ok	helper/ptwin84.md	smallest of the three
+114	1.00	1	ok	helper/ptwin84.md	largest of the three
+114	0.56	0.5556	ok	helper/ptwin84.md	smallest of the three
+114	1.50	1.5	ok	helper/ptwin84.md	largest of the three
+115	0.07	0.0693	ok	helper/ptwin84.md	smallest mean count of a half
+115	0.14	0.1441	ok	helper/ptwin84.md	largest mean count of a half
+118	two	2	ok	wording	x265 on the transform and steps of half the noise
+119	17	17	ok	helper/paper_src/e110/yard/part*.txt	files above 1.10 at 8 pixels
+119	40	40	ok	repo/results/shapes.tsv	files counted
+121	Two	2	ok	JOURNAL.md:3949	stated there
+122	31	31	ok	JOURNAL.md:2655	stated there
+122	one	1	ok	helper/paper_src/e108/look/root/m_N20.tsv	measures that fail
+122	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+122	0.083	0.0827878	ok	helper/paper_src/e108/look/root/m_N20.tsv	two-photon files, median
+122	$-0.056$	-0.0555556	ok	helper/paper_src/e108/look/root/m_N20.tsv	low end
+123	0.167	0.166667	ok	helper/paper_src/e110/n/root/m_20.tsv	two-photon files, median
+123	0.000	0	ok	helper/paper_src/e110/n/root/m_20.tsv	low end
+125	two	2	ok	wording	x265 on the transform and steps of half the noise
+125	5	5	ok	paper/journal/manuscript.tex	place of tab:look among the tables
+126	four	4	ok	helper/paper_src/e110/b/root/m_2.tsv	stores counted
+127	one	1	ok	helper/paper_src/e110/b/root/m_2.tsv	measures that fail
+127	nine	9	ok	results/txr_test/m.tsv	measures counted
+127	0.000	0	ok	helper/paper_src/e110/b/root/m_2.tsv	median
+127	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+127	$-0.072$	-0.0716039	ok	helper/paper_src/e110/b/root/m_2.tsv	low end
+127	0.063	0.0625	tie	helper/paper_src/e110/b/root/m_2.tsv	high end
+128	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+128	nine	9	ok	results/txr_test/m.tsv	measures counted
+128	six	6	ok	helper/paper_src/e110/b/root/m_20.tsv	measures that fail
+131	third	0.333333	ok	helper/anscombe_dark.md	0.306 times the gain, about a third
+132	two	2	ok	wording	the sentence counts them
+132	one	1	ok	wording	the sentence counts them
+134	two	2	ok	wording	the sentence counts them
+134	1224	1224	ok	helper/anscombe_dark.md:18	read
+134	140	140	ok	helper/anscombe_dark.md:18	read
+134	702	702	ok	helper/anscombe_dark.md:18	read
+134	88	88	ok	helper/anscombe_dark.md:18	read
+136	two	2	ok	wording	the sentence counts them
+136	77	77	ok	helper/paper_src/e110/n/root/d000727_fly097_20200627113329.log	regions after the codec
+136	3,234	3234	ok	helper/paper_src/e110/b/root/d000727_fly097_20200627113329.log	regions after the codec
+136	one	1	ok	wording	the sentence counts them
+136	1,457	1457	ok	helper/paper_src/e110/n/root/d000727_fly097_20200627113329.log	regions before
+136	1,429	1429	ok	helper/paper_src/e110/b/root/d000727_fly097_20200627113329.log	regions before
+138	3	3	ok	helper/anscombe_dark.md:50	read
+138	5	5	ok	helper/anscombe_dark.md:50	read
+138	two	2	ok	wording	the sentence counts them
+138	42	42	ok	helper/anscombe_dark.md:58	read
+138	45	45	ok	helper/anscombe_dark.md:58	read
+138	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+138	three	3	ok	repo/results/shapes.tsv	files of the data set
+138	23	23	ok	helper/anscombe_dark.md:61	read
+138	28	28	ok	helper/anscombe_dark.md:61	read
+138	29	29	ok	helper/anscombe_dark.md:61	read
+138	34	34	ok	helper/anscombe_dark.md:61	read
+138	40	40	ok	helper/anscombe_dark.md:61	read
+138	49	49	ok	helper/anscombe_dark.md:61	read
+141	40	40	ok	repo/results/shapes.tsv	files counted
+142	5	5	ok	paper/journal/manuscript.tex	place of tab:look among the tables
+148	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+148	40	40	ok	helper/paper_src/e108/look/root/r_N40.tsv	the size asked for, median 40.03
+150	29	29	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+150	0.082	0.0822422	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm matched, median
+150	0.000	0	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm matched, low end
+150	0.367	0.366667	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm matched, high end
+150	0.000	0	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm matched, median
+150	$-0.152$	-0.151786	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm matched, low end
+150	0.033	0.0333333	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm matched, high end
+150	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+151	29	29	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+151	0.146	0.145833	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm new, median
+151	0.000	0	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm new, low end
+151	0.489	0.488889	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm new, high end
+151	0.000	0	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm new, median
+151	0.000	0	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm new, low end
+151	0.200	0.2	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm new, high end
+151	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+152	26	26	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+152	0.196	0.1962	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm corr, median
+152	0.135	0.134875	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm corr, low end
+152	0.280	0.280375	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm corr, high end
+152	0.168	0.16755	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm corr, median
+152	0.076	0.075525	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm corr, low end
+152	0.244	0.244475	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm corr, high end
+152	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+153	26	26	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+153	0.164	0.163825	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm f1, median
+153	0.125	0.12545	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm f1, low end
+153	0.225	0.224875	ok	helper/paper_src/e108/look/root/m_N20.tsv	cm f1, high end
+153	0.144	0.14365	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm f1, median
+153	0.027	0.02665	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm f1, low end
+153	0.204	0.203575	ok	helper/paper_src/e108/look/root/m_N40.tsv	cm f1, high end
+153	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+154	25	25	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+154	0.003	0.00265148	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p matched, median
+154	0.000	0	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p matched, low end
+154	0.032	0.032035	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p matched, high end
+154	0.000	0	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p matched, median
+154	$-0.145$	-0.145097	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p matched, low end
+154	0.000	0	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p matched, high end
+154	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+155	25	25	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+155	0.247	0.247351	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p new, median
+155	0.141	0.141388	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p new, low end
+155	0.407	0.40735	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p new, high end
+155	0.272	0.272445	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p new, median
+155	0.206	0.206078	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p new, low end
+155	0.476	0.476483	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p new, high end
+155	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+156	19	19	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+156	0.453	0.45275	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p corr, median
+156	0.377	0.3767	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p corr, low end
+156	0.721	0.72055	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p corr, high end
+156	0.321	0.3212	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p corr, median
+156	0.169	0.16885	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p corr, low end
+156	0.569	0.56885	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p corr, high end
+156	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+157	19	19	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+157	0.056	0.05555	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p f1, median
+157	0.016	0.0159	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p f1, low end
+157	0.218	0.2177	ok	helper/paper_src/e108/look/root/m_N20.tsv	s2p f1, high end
+157	$-0.123$	-0.123	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p f1, median
+157	$-0.162$	-0.16155	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p f1, low end
+157	0.054	0.054	ok	helper/paper_src/e108/look/root/m_N40.tsv	s2p f1, high end
+157	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+158	25	25	ok	helper/paper_src/e108/look/root/m_N20.tsv	files used
+158	0.361	0.3606	ok	helper/paper_src/e108/look/root/m_N20.tsv	fm fm, median
+158	0.306	0.30645	ok	helper/paper_src/e108/look/root/m_N20.tsv	fm fm, low end
+158	0.813	0.8131	ok	helper/paper_src/e108/look/root/m_N20.tsv	fm fm, high end
+158	0.295	0.2955	tie	helper/paper_src/e108/look/root/m_N40.tsv	fm fm, median
+158	0.202	0.20175	ok	helper/paper_src/e108/look/root/m_N40.tsv	fm fm, low end
+158	0.654	0.6545	tie	helper/paper_src/e108/look/root/m_N40.tsv	fm fm, high end
+158	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+160	40	40	ok	repo/results/shapes.tsv	files counted
+160	20.01	20.0081	ok	helper/paper_src/e108/look/root/r_N20.tsv	median
+160	40.03	40.03	ok	helper/paper_src/e108/look/root/r_N40.tsv	median
+166	Two	2	ok	wording	the two columns
+166	40	40	ok	repo/results/shapes.tsv	files counted
+167	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+168	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+169	5	5	ok	paper/journal/manuscript.tex	place of tab:look among the tables
+175	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+177	31	31	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+177	0.000	0	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm matched, median
+177	0.000	0	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm matched, low end
+177	0.132	0.131579	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm matched, high end
+177	0.250	0.25	ok	helper/paper_src/e110/n/root/m_3.tsv	cm matched, median
+177	0.083	0.0833333	ok	helper/paper_src/e110/n/root/m_3.tsv	cm matched, low end
+177	0.417	0.416667	ok	helper/paper_src/e110/n/root/m_3.tsv	cm matched, high end
+177	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+178	31	31	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+178	0.000	0	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm new, median
+178	$-0.250$	-0.25	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm new, low end
+178	0.028	0.027972	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm new, high end
+178	0.300	0.3	ok	helper/paper_src/e110/n/root/m_3.tsv	cm new, median
+178	0.090	0.0902778	ok	helper/paper_src/e110/n/root/m_3.tsv	cm new, low end
+178	0.625	0.625	ok	helper/paper_src/e110/n/root/m_3.tsv	cm new, high end
+178	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+179	25	25	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+179	0.140	0.13975	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm corr, median
+179	0.076	0.0759	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm corr, low end
+179	0.296	0.2962	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm corr, high end
+179	0.208	0.2081	ok	helper/paper_src/e110/n/root/m_3.tsv	cm corr, median
+179	0.146	0.14605	ok	helper/paper_src/e110/n/root/m_3.tsv	cm corr, low end
+179	0.354	0.3543	ok	helper/paper_src/e110/n/root/m_3.tsv	cm corr, high end
+179	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+180	25	25	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+180	0.120	0.12	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm f1, median
+180	0.029	0.02865	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm f1, low end
+180	0.191	0.1912	ok	helper/paper_src/e110/n/root/m_20.0.tsv	cm f1, high end
+180	0.314	0.3144	ok	helper/paper_src/e110/n/root/m_3.tsv	cm f1, median
+180	0.266	0.26595	ok	helper/paper_src/e110/n/root/m_3.tsv	cm f1, low end
+180	0.453	0.4525	tie	helper/paper_src/e110/n/root/m_3.tsv	cm f1, high end
+180	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+181	26	26	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+181	0.000	0	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p matched, median
+181	$-0.437$	-0.437328	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p matched, low end
+181	0.000	0	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p matched, high end
+181	0.378	0.378418	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p matched, median
+181	0.335	0.335402	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p matched, low end
+181	0.770	0.769886	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p matched, high end
+181	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+182	26	26	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+182	$-0.274$	-0.273699	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p new, median
+182	$-1.576$	-1.57639	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p new, low end
+182	0.444	0.443536	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p new, high end
+182	0.519	0.519283	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p new, median
+182	0.401	0.400924	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p new, low end
+182	0.844	0.84375	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p new, high end
+182	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+183	21	21	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+183	$-0.044$	-0.0445	tie	helper/paper_src/e110/n/root/m_20.0.tsv	s2p corr, median
+183	$-0.053$	-0.0535	tie	helper/paper_src/e110/n/root/m_20.0.tsv	s2p corr, low end
+183	0.271	0.2711	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p corr, high end
+183	0.639	0.63855	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p corr, median
+183	0.497	0.4969	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p corr, low end
+183	0.936	0.9361	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p corr, high end
+183	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+184	21	21	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+184	$-0.310$	-0.3102	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p f1, median
+184	$-0.889$	-0.8889	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p f1, low end
+184	0.000	0	ok	helper/paper_src/e110/n/root/m_20.0.tsv	s2p f1, high end
+184	0.143	0.1429	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p f1, median
+184	0.056	0.05555	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p f1, low end
+184	0.393	0.39275	ok	helper/paper_src/e110/n/root/m_3.tsv	s2p f1, high end
+184	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+185	26	26	ok	helper/paper_src/e110/n/root/m_20.0.tsv	files used
+185	0.122	0.122325	ok	helper/paper_src/e110/n/root/m_20.0.tsv	fm fm, median
+185	$-0.003$	-0.002875	ok	helper/paper_src/e110/n/root/m_20.0.tsv	fm fm, low end
+185	0.238	0.237675	ok	helper/paper_src/e110/n/root/m_20.0.tsv	fm fm, high end
+185	0.383	0.383125	ok	helper/paper_src/e110/n/root/m_3.tsv	fm fm, median
+185	0.281	0.2809	ok	helper/paper_src/e110/n/root/m_3.tsv	fm fm, low end
+185	0.919	0.91905	ok	helper/paper_src/e110/n/root/m_3.tsv	fm fm, high end
+185	$-0.005$	-0.005	ok	repo/pipeline/gate3b.py	FLOOR
+187	40	40	ok	repo/results/shapes.tsv	files counted
+187	20.08	20.0847	ok	helper/paper_src/e110/n/root/r_20.0.tsv	median size
+187	3.77	3.773	ok	helper/paper_src/e110/n/root/r_3.tsv	median size
+193	two	2	ok	wording	the sentence counts them
+193	two	2	ok	wording	the sentence counts them
+194	nine	9	ok	repo/figures/labs.tsv	files of the lab
+194	two	2	ok	JOURNAL.md:2382	read
+203	5	5	ok	helper/paper_src/e110/n/root/d000168_7f_471991_c01.log	s2p, cells of A1
+203	2	2	ok	helper/paper_src/e110/n/root/d000168_7f_471991_c01.log	cm, cells of A1
+204	11	11	ok	helper/paper_src/e110/n/root/d000168_7f_478346_c01.log	s2p, cells of A1
+204	6	6	ok	helper/paper_src/e110/n/root/d000168_7f_478346_c01.log	cm, cells of A1
+205	36	36	ok	helper/paper_src/e110/n/root/d000168_8f_471993_c01.log	s2p, cells of A1
+205	11	11	ok	helper/paper_src/e110/n/root/d000168_8f_471993_c01.log	cm, cells of A1
+206	2	2	ok	helper/paper_src/e110/n/root/d000168_8f_471994_c01.log	s2p, cells of A1
+206	2	2	ok	helper/paper_src/e110/n/root/d000168_8f_471994_c01.log	cm, cells of A1
+207	11	11	ok	helper/paper_src/e110/n/root/d000168_8m_472179_c01.log	s2p, cells of A1
+207	4	4	ok	helper/paper_src/e110/n/root/d000168_8m_472179_c01.log	cm, cells of A1
+208	18	18	ok	helper/paper_src/e110/n/root/d000168_8m_479115_c02.log	s2p, cells of A1
+208	9	9	ok	helper/paper_src/e110/n/root/d000168_8m_479115_c02.log	cm, cells of A1
+209	0	0	ok	helper/paper_src/e110/n/root/d000168_8s_472181_c01.log	s2p, cells of A1
+209	2	2	ok	helper/paper_src/e110/n/root/d000168_8s_472181_c01.log	cm, cells of A1
+210	2	2	ok	helper/paper_src/e110/n/root/d000168_8s_472182_c01.log	s2p, cells of A1
+210	3	3	ok	helper/paper_src/e110/n/root/d000168_8s_472182_c01.log	cm, cells of A1
+211	6	6	ok	helper/paper_src/e110/n/root/d000168_xgf_471996_c01.log	s2p, cells of A1
+211	1	1	ok	helper/paper_src/e110/n/root/d000168_xgf_471996_c01.log	cm, cells of A1
+212	8	8	ok	helper/paper_src/e110/n/root/d000168_xgf_478343_c01.log	s2p, cells of A1
+212	6	6	ok	helper/paper_src/e110/n/root/d000168_xgf_478343_c01.log	cm, cells of A1
+213	11	11	ok	helper/paper_src/e110/n/root/d000454_rbp4.log	s2p, cells of A1
+213	76	76	ok	helper/paper_src/e110/n/root/d000454_rbp4.log	cm, cells of A1
+214	9	9	ok	helper/paper_src/e110/n/root/d000454_vpm556.log	s2p, cells of A1
+214	9	9	ok	helper/paper_src/e110/n/root/d000454_vpm556.log	cm, cells of A1
+215	1238	1238	ok	helper/paper_src/e110/n/root/d000727_fly087_20200228161226.log	s2p, cells of A1
+215	5	5	ok	helper/paper_src/e110/n/root/d000727_fly087_20200228161226.log	cm, cells of A1
+216	2554	2554	ok	helper/paper_src/e110/n/root/d000727_fly089_20200618081653.log	s2p, cells of A1
+216	1	1	ok	helper/paper_src/e110/n/root/d000727_fly089_20200618081653.log	cm, cells of A1
+217	2128	2128	ok	helper/paper_src/e110/n/root/d000727_fly094_20200620122048.log	s2p, cells of A1
+217	2	2	ok	helper/paper_src/e110/n/root/d000727_fly094_20200620122048.log	cm, cells of A1
+218	1457	1457	ok	helper/paper_src/e110/n/root/d000727_fly097_20200627113329.log	s2p, cells of A1
+218	2	2	ok	helper/paper_src/e110/n/root/d000727_fly097_20200627113329.log	cm, cells of A1
+219	1925	1925	ok	helper/paper_src/e110/n/root/d000727_fly098_20200627130208.log	s2p, cells of A1
+219	2	2	ok	helper/paper_src/e110/n/root/d000727_fly098_20200627130208.log	cm, cells of A1
+220	1657	1657	ok	helper/paper_src/e110/n/root/d000727_fly099_20200627142647.log	s2p, cells of A1
+220	1	1	ok	helper/paper_src/e110/n/root/d000727_fly099_20200627142647.log	cm, cells of A1
+221	2154	2154	ok	helper/paper_src/e110/n/root/d000727_fly100_20200702083849.log	s2p, cells of A1
+221	2	2	ok	helper/paper_src/e110/n/root/d000727_fly100_20200702083849.log	cm, cells of A1
+222	1499	1499	ok	helper/paper_src/e110/n/root/d000727_fly101_20200702100612.log	s2p, cells of A1
+222	0	0	ok	helper/paper_src/e110/n/root/d000727_fly101_20200702100612.log	cm, cells of A1
+223	1866	1866	ok	helper/paper_src/e110/n/root/d000727_fly105_20200704142706.log	s2p, cells of A1
+223	1	1	ok	helper/paper_src/e110/n/root/d000727_fly105_20200704142706.log	cm, cells of A1
+224	0	0	ok	helper/paper_src/e110/n/root/d001559_20250531T144231_obj-1rr4pt0.log	s2p, cells of A1
+224	8	8	ok	helper/paper_src/e110/n/root/d001559_20250531T144231_obj-1rr4pt0.log	cm, cells of A1
+225	0	0	ok	helper/paper_src/e110/n/root/d001559_20250531T144639_obj-17dq2cy.log	s2p, cells of A1
+225	0	0	ok	helper/paper_src/e110/n/root/d001559_20250531T144639_obj-17dq2cy.log	cm, cells of A1
+226	0	0	ok	helper/paper_src/e110/n/root/sub-sub-01_ses-20250831T190851.log	s2p, cells of A1
+226	0	0	ok	helper/paper_src/e110/n/root/sub-sub-01_ses-20250831T190851.log	cm, cells of A1
+227	0	0	ok	helper/paper_src/e110/n/root/sub-sub-02_ses-20250831T190854.log	s2p, cells of A1
+227	1	1	ok	helper/paper_src/e110/n/root/sub-sub-02_ses-20250831T190854.log	cm, cells of A1
+228	0	0	ok	helper/paper_src/e110/n/root/sub-sub-03_ses-20250831T190855.log	s2p, cells of A1
+228	0	0	ok	helper/paper_src/e110/n/root/sub-sub-03_ses-20250831T190855.log	cm, cells of A1
+229	1	1	ok	helper/paper_src/e110/n/root/sub-sub-04_ses-20250831T190857.log	s2p, cells of A1
+229	0	0	ok	helper/paper_src/e110/n/root/sub-sub-04_ses-20250831T190857.log	cm, cells of A1
+230	0	0	ok	helper/paper_src/e110/n/root/sub-sub-05_ses-20250831T190858.log	s2p, cells of A1
+230	0	0	ok	helper/paper_src/e110/n/root/sub-sub-05_ses-20250831T190858.log	cm, cells of A1
+231	1	1	ok	helper/paper_src/e110/n/root/sub-sub-06_ses-20250831T190859.log	s2p, cells of A1
+231	3	3	ok	helper/paper_src/e110/n/root/sub-sub-06_ses-20250831T190859.log	cm, cells of A1
+232	1	1	ok	helper/paper_src/e110/n/root/sub-sub-07_ses-20250831T190901.log	s2p, cells of A1
+232	9	9	ok	helper/paper_src/e110/n/root/sub-sub-07_ses-20250831T190901.log	cm, cells of A1
+233	1	1	ok	helper/paper_src/e110/n/root/sub-sub-08_ses-20250831T190903.log	s2p, cells of A1
+233	0	0	ok	helper/paper_src/e110/n/root/sub-sub-08_ses-20250831T190903.log	cm, cells of A1
+234	0	0	ok	helper/paper_src/e110/n/root/sub-sub-09_ses-20250831T190904.log	s2p, cells of A1
+234	0	0	ok	helper/paper_src/e110/n/root/sub-sub-09_ses-20250831T190904.log	cm, cells of A1
+235	0	0	ok	helper/paper_src/e110/n/root/sub-sub-10_ses-20250831T190905.log	s2p, cells of A1
+235	0	0	ok	helper/paper_src/e110/n/root/sub-sub-10_ses-20250831T190905.log	cm, cells of A1
+236	1	1	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell1.log	s2p, cells of A1
+236	2	2	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell1.log	cm, cells of A1
+237	0	0	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell2.log	s2p, cells of A1
+237	1	1	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell2.log	cm, cells of A1
+238	0	0	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell3.log	s2p, cells of A1
+238	4	4	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell3.log	cm, cells of A1
+239	0	0	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell4.log	s2p, cells of A1
+239	13	13	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell4.log	cm, cells of A1
+240	0	0	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell5.log	s2p, cells of A1
+240	1	1	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell5.log	cm, cells of A1
+241	0	0	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell6.log	s2p, cells of A1
+241	8	8	ok	helper/paper_src/e110/n/root/z8176722_q6a_cell6.log	cm, cells of A1
+242	1	1	ok	helper/paper_src/e110/n/root/z8176722_somarchon.log	s2p, cells of A1
+242	6	6	ok	helper/paper_src/e110/n/root/z8176722_somarchon.log	cm, cells of A1
+244	17	17	ok	helper/paper_src/e112/v/root/d000223_2282_k3.log	s2p, cells of A1
+244	51	51	ok	helper/paper_src/e112/v/root/d000223_2282_k3.log	cm, cells of A1
+245	86	86	ok	helper/paper_src/e112/v/root/d000249_EV06_k1.log	s2p, cells of A1
+245	92	92	ok	helper/paper_src/e112/v/root/d000249_EV06_k1.log	cm, cells of A1
+246	117	117	ok	helper/paper_src/e112/v/root/d000249_EV104_k2.log	s2p, cells of A1
+246	15	15	ok	helper/paper_src/e112/v/root/d000249_EV104_k2.log	cm, cells of A1
+247	321	321	ok	helper/paper_src/e112/v/root/d000289_10_k1.log	s2p, cells of A1
+247	21	21	ok	helper/paper_src/e112/v/root/d000289_10_k1.log	cm, cells of A1
+248	850	850	ok	helper/paper_src/e112/v/root/d000289_1_k1.log	s2p, cells of A1
+248	9	9	ok	helper/paper_src/e112/v/root/d000289_1_k1.log	cm, cells of A1
+249	344	344	ok	helper/paper_src/e112/v/root/d000347_131_k1.log	s2p, cells of A1
+249	208	208	ok	helper/paper_src/e112/v/root/d000347_131_k1.log	cm, cells of A1
+250	8	8	ok	helper/paper_src/e112/v/root/d000347_134_k3.log	s2p, cells of A1
+250	24	24	ok	helper/paper_src/e112/v/root/d000347_134_k3.log	cm, cells of A1
+251	1092	1092	ok	helper/paper_src/e112/v/root/d000402_17797_k3.log	s2p, cells of A1
+251	214	214	ok	helper/paper_src/e112/v/root/d000402_17797_k3.log	cm, cells of A1
+252	27	27	ok	helper/paper_src/e112/v/root/d000691_4mm_k1.log	s2p, cells of A1
+252	17	17	ok	helper/paper_src/e112/v/root/d000691_4mm_k1.log	cm, cells of A1
+253	0	0	ok	helper/paper_src/e112/v/root/d000951_210525_k1.log	s2p, cells of A1
+253	0	0	ok	helper/paper_src/e112/v/root/d000951_210525_k1.log	cm, cells of A1
+254	0	0	ok	helper/paper_src/e112/v/root/d000951_210614_k12.log	s2p, cells of A1
+254	0	0	ok	helper/paper_src/e112/v/root/d000951_210614_k12.log	cm, cells of A1
+255	0	0	ok	helper/paper_src/e112/v/root/d001170_124_k1.log	s2p, cells of A1
+255	0	0	ok	helper/paper_src/e112/v/root/d001170_124_k1.log	cm, cells of A1
+256	0	0	ok	helper/paper_src/e112/v/root/d001170_125_k4.log	s2p, cells of A1
+256	28	28	ok	helper/paper_src/e112/v/root/d001170_125_k4.log	cm, cells of A1
+257	97	97	ok	helper/paper_src/e112/v/root/d001462_mouse02_k1.log	s2p, cells of A1
+257	54	54	ok	helper/paper_src/e112/v/root/d001462_mouse02_k1.log	cm, cells of A1
+258	27	27	ok	helper/paper_src/e112/v/root/d001462_mouse03_k5.log	s2p, cells of A1
+258	24	24	ok	helper/paper_src/e112/v/root/d001462_mouse03_k5.log	cm, cells of A1
+259	87	87	ok	helper/paper_src/e112/v/root/d001861_ACC10_k1.log	s2p, cells of A1
+259	34	34	ok	helper/paper_src/e112/v/root/d001861_ACC10_k1.log	cm, cells of A1
+260	209	209	ok	helper/paper_src/e112/v/root/d001861_ACC11_k5.log	s2p, cells of A1
+260	40	40	ok	helper/paper_src/e112/v/root/d001861_ACC11_k5.log	cm, cells of A1
+261	57	57	ok	helper/paper_src/e112/v/root/d002021_1019_k1.log	s2p, cells of A1
+261	142	142	ok	helper/paper_src/e112/v/root/d002021_1019_k1.log	cm, cells of A1
+262	1	1	ok	helper/paper_src/e112/v/root/d002021_1028_k2.log	s2p, cells of A1
+262	34	34	ok	helper/paper_src/e112/v/root/d002021_1028_k2.log	cm, cells of A1
+268	two	2	ok	wording	a pair
+268	two	2	ok	wording	the sentence counts them
+269	1	1	ok	paper/journal/manuscript.tex	place of tab:second among the tables
+269	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+270	0.5	0.5	ok	JOURNAL.md:4497	stated there
+271	two	2	ok	wording	the sentence counts them
+282	95	95	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p, cells of the first half
+282	104	104	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p, cells of the first half
+282	0.06	0.0631579	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p matched at 0.8
+282	0.02	0.0192308	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p matched at 0.8
+282	1.04	1.04211	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p new at 0.8
+282	1.02	1.01923	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p new at 0.8
+282	180	180	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm, cells of the first half
+282	183	183	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm, cells of the first half
+282	0.54	0.538889	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm matched at 0.8
+282	0.55	0.551913	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm matched at 0.8
+282	0.48	0.483333	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm new at 0.8
+282	0.46	0.459016	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm new at 0.8
+283	0.5	0.5	ok	JOURNAL.md:4497	stated there
+283	0.76	0.757895	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p matched at 0.5
+283	0.68	0.682692	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p matched at 0.5
+283	0.35	0.347368	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p new at 0.5
+283	0.36	0.355769	ok	helper/paper_src/e112/v/root/d000728_509522931.log	s2p new at 0.5
+283	0.86	0.855556	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm matched at 0.5
+283	0.88	0.879781	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm matched at 0.5
+283	0.17	0.166667	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm new at 0.5
+283	0.13	0.131148	ok	helper/paper_src/e112/v/root/d000728_509522931.log	cm new at 0.5
+284	33	33	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p, cells of the first half
+284	35	35	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p, cells of the first half
+284	0.42	0.424242	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p matched at 0.8
+284	0.46	0.457143	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p matched at 0.8
+284	0.58	0.575758	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p new at 0.8
+284	0.49	0.485714	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p new at 0.8
+284	107	107	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm, cells of the first half
+284	113	113	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm, cells of the first half
+284	0.78	0.775701	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm matched at 0.8
+284	0.72	0.716814	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm matched at 0.8
+284	0.27	0.271028	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm new at 0.8
+284	0.32	0.318584	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm new at 0.8
+285	0.5	0.5	ok	JOURNAL.md:4497	stated there
+285	0.64	0.636364	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p matched at 0.5
+285	0.63	0.628571	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p matched at 0.5
+285	0.36	0.363636	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p new at 0.5
+285	0.31	0.314286	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	s2p new at 0.5
+285	0.94	0.943925	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm matched at 0.5
+285	0.92	0.920354	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm matched at 0.5
+285	0.10	0.102804	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm new at 0.5
+285	0.12	0.115044	ok	helper/paper_src/e112/v/root/d001430_m001_obj-43j6c1.log	cm new at 0.5
+286	0	0	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p, cells of the first half
+286	2	2	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p, cells of the first half
+286	0.00	0	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p matched at 0.8
+286	0.50	0.5	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p new at 0.8
+286	17	17	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm, cells of the first half
+286	18	18	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm, cells of the first half
+286	0.65	0.647059	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm matched at 0.8
+286	0.56	0.555556	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm matched at 0.8
+286	0.24	0.235294	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm new at 0.8
+286	0.22	0.222222	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm new at 0.8
+287	0.5	0.5	ok	JOURNAL.md:4497	stated there
+287	0.00	0	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p matched at 0.5
+287	0.50	0.5	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	s2p new at 0.5
+287	0.76	0.764706	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm matched at 0.5
+287	0.61	0.611111	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm matched at 0.5
+287	0.12	0.117647	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm new at 0.5
+287	0.17	0.166667	ok	helper/paper_src/e112/v/root/d001430_m001_ophys.log	cm new at 0.5
+288	16	16	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p, cells of the first half
+288	21	21	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p, cells of the first half
+288	0.00	0	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p matched at 0.8
+288	0.10	0.0952381	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p matched at 0.8
+288	1.06	1.0625	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p new at 0.8
+288	0.38	0.380952	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p new at 0.8
+288	8	8	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm, cells of the first half
+288	10	10	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm, cells of the first half
+288	0.00	0	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm matched at 0.8
+288	0.10	0.1	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm matched at 0.8
+288	1.12	1.125	tie	helper/paper_src/e112/v/root/d000347_132_003200.log	cm new at 0.8
+288	0.90	0.9	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm new at 0.8
+289	0.5	0.5	ok	JOURNAL.md:4497	stated there
+289	0.19	0.1875	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p matched at 0.5
+289	0.14	0.142857	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p matched at 0.5
+289	0.88	0.875	tie	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p new at 0.5
+289	0.33	0.333333	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	s2p new at 0.5
+289	0.12	0.125	tie	helper/paper_src/e112/v/root/d000347_132_003200.log	cm matched at 0.5
+289	0.40	0.4	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm matched at 0.5
+289	1.00	1	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm new at 0.5
+289	0.60	0.6	ok	helper/paper_src/e112/v/root/d000347_132_003200.log	cm new at 0.5
+290	71	71	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p, cells of the first half
+290	50	50	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p, cells of the first half
+290	0.24	0.239437	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p matched at 0.8
+290	0.18	0.18	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p matched at 0.8
+290	0.76	0.760563	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p new at 0.8
+290	1.16	1.16	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p new at 0.8
+290	1	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm, cells of the first half
+290	2	2	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm, cells of the first half
+290	1.00	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm matched at 0.8
+290	0.50	0.5	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm matched at 0.8
+290	1.00	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm new at 0.8
+290	0.00	0	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm new at 0.8
+291	0.5	0.5	ok	JOURNAL.md:4497	stated there
+291	0.42	0.422535	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p matched at 0.5
+291	0.46	0.46	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p matched at 0.5
+291	0.58	0.577465	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p new at 0.5
+291	0.88	0.88	ok	helper/paper_src/e112/v/root/d000566_fly01.log	s2p new at 0.5
+291	1.00	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm matched at 0.5
+291	0.50	0.5	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm matched at 0.5
+291	1.00	1	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm new at 0.5
+291	0.00	0	ok	helper/paper_src/e112/v/root/d000566_fly01.log	cm new at 0.5
+297	one	1	ok	wording	the sentence counts them
+297	3.1	3.125	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.8, mean of both pairs, percent
+297	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+297	52	52.4476	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.5, mean of both pairs, percent
+297	0.5	0.5	ok	JOURNAL.md:4497	stated there
+297	26	26	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 1 cells
+297	29	28.9474	ok	helper/paper_src/e110/n/root/*.log	cm, median share found again at 0.8, mean of both pairs, percent
+297	62.5	62.5	ok	helper/paper_src/e110/n/root/*.log	cm, median share found again at 0.5, mean of both pairs, percent
+297	31	31	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 1 cells
+297	two	2	ok	wording	the sentence counts them
+298	ten	10	ok	computed	the bound itself
+298	44	43.7797	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.8, mean of both pairs, percent
+298	60	59.6922	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.5, mean of both pairs, percent
+298	14	14	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 10 cells
+298	29	28.9474	ok	helper/paper_src/e110/n/root/*.log	cm, median share found again at 0.8, mean of both pairs, percent
+298	68	68.4848	ok	helper/paper_src/e110/n/root/*.log	cm, median share found again at 0.5, mean of both pairs, percent
+298	3	3	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 10 cells
+299	nine	9	ok	repo/figures/labs.tsv	files of the lab
+299	17	16.6667	ok	helper/paper_src/e110/n/root/*.log	s2p, median share found again at 0.5, mean of both pairs, percent
+299	0.5	0.5	ok	JOURNAL.md:4497	stated there
+299	17	17	ok	helper/paper_src/e110/n/root/*.log	recordings with at least 1 cells
+302	0.5	0.5	ok	JOURNAL.md:4497	stated there
+303	95	95	ok	repo/pipeline/gate3b.py:8	stated there
+304	$-0.02$	-0.02	ok	repo/pipeline/gate3b.py	FLOOR
+304	four	4	ok	wording	the sentence counts them
+305	five	5	ok	computed	nine less four
+314	40	40	ok	repo/results/shapes.tsv	files counted
+315	20	20	ok	helper/paper_src/e108/look/root/r_N20.tsv	the size asked for, median 20.01
+315	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p matched, median
+315	$-0.024$	-0.0238758	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p matched, low end
+315	0.021	0.021062	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p matched, high end
+315	0.253	0.252955	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p new, median
+315	0.101	0.101141	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p new, low end
+315	0.444	0.44425	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	s2p new, high end
+315	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm matched, median
+315	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm matched, low end
+315	0.112	0.111842	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm matched, high end
+315	0.167	0.166667	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm new, median
+315	0.020	0.0197368	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm new, low end
+315	0.250	0.25	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20	cm new, high end
+316	10	10	ok	helper/paper_src/e110/n/root/r_10.tsv	the size asked for, median 10.00
+316	0.096	0.095786	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	s2p matched, median
+316	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	s2p matched, low end
+316	0.201	0.201229	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	s2p matched, high end
+316	0.245	0.245125	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	s2p new, median
+316	0.210	0.209866	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	s2p new, low end
+316	0.443	0.442708	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	s2p new, high end
+316	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm matched, median
+316	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm matched, low end
+316	0.052	0.0524476	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm matched, high end
+316	0.125	0.125	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm new, median
+316	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm new, low end
+316	0.250	0.25	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 10	cm new, high end
+317	0.096	0.0960501	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	s2p matched, median
+317	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	s2p matched, low end
+317	0.408	0.407986	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	s2p matched, high end
+317	0.287	0.286638	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	s2p new, median
+317	0.089	0.0888889	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	s2p new, low end
+317	0.540	0.540404	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	s2p new, high end
+317	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	cm matched, median
+317	$-0.100$	-0.1	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	cm matched, low end
+317	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	cm matched, high end
+317	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	cm new, median
+317	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	cm new, low end
+317	0.136	0.136364	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 2	cm new, high end
+318	half	0.5	ok	helper/paper_src/e111/pl/one.py:6	stated there
+318	0.294	0.293555	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	s2p matched, median
+318	0.244	0.243714	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	s2p matched, low end
+318	0.495	0.494622	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	s2p matched, high end
+318	0.394	0.393745	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	s2p new, median
+318	0.299	0.298517	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	s2p new, low end
+318	0.581	0.580808	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	s2p new, high end
+318	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	cm matched, median
+318	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	cm matched, low end
+318	0.138	0.138158	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	cm matched, high end
+318	0.125	0.125	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	cm new, median
+318	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	cm new, low end
+318	0.250	0.25	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 3	cm new, high end
+319	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	s2p matched, median
+319	$-0.577$	-0.577298	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	s2p matched, low end
+319	0.106	0.106206	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	s2p matched, high end
+319	$-0.601$	-0.601204	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	s2p new, median
+319	$-2.500$	-2.5	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	s2p new, low end
+319	0.333	0.332832	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	s2p new, high end
+319	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	cm matched, median
+319	$-0.167$	-0.166667	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	cm matched, low end
+319	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	cm matched, high end
+319	$-0.250$	-0.25	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	cm new, median
+319	$-0.715$	-0.715278	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	cm new, low end
+319	$-0.094$	-0.0944056	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.00	cm new, high end
+320	$-0.028$	-0.0284091	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	s2p matched, median
+320	$-0.577$	-0.577298	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	s2p matched, low end
+320	0.033	0.0329861	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	s2p matched, high end
+320	$-0.101$	-0.101204	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	s2p new, median
+320	$-1.583$	-1.58333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	s2p new, low end
+320	0.343	0.343127	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	s2p new, high end
+320	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	cm matched, median
+320	$-0.083$	-0.0833333	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	cm matched, low end
+320	0.151	0.151316	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	cm matched, high end
+320	0.000	0	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	cm new, median
+320	$-0.125$	-0.125	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	cm new, low end
+320	0.059	0.0594406	ok	helper/paper_src/e110/n/root/*.log at 0.5, store 20.0	cm new, high end
+322	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+323	20	20	ok	helper/paper_src/e112/v/root/r_20.tsv	the size asked for, median 20.01
+323	0.052	0.0521903	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	s2p matched, median
+323	0.010	0.00951174	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	s2p matched, low end
+323	0.085	0.0845588	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	s2p matched, high end
+323	0.176	0.175587	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	s2p new, median
+323	0.083	0.0831166	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	s2p new, low end
+323	0.397	0.397047	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	s2p new, high end
+323	0.024	0.0242299	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	cm matched, median
+323	$-0.006$	-0.00574878	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	cm matched, low end
+323	0.118	0.117647	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	cm matched, high end
+323	0.082	0.081934	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	cm new, median
+323	0.038	0.038421	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	cm new, low end
+323	0.124	0.123735	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 20	cm new, high end
+324	40	40	ok	helper/paper_src/e112/v/root/r_40.tsv	the size asked for, median 40.03
+324	$-0.077$	-0.0769963	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	s2p matched, median
+324	$-0.160$	-0.159722	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	s2p matched, low end
+324	0.000	0	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	s2p matched, high end
+324	0.197	0.196649	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	s2p new, median
+324	0.030	0.030485	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	s2p new, low end
+324	0.404	0.404412	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	s2p new, high end
+324	$-0.039$	-0.0388821	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	cm matched, median
+324	$-0.064$	-0.0637941	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	cm matched, low end
+324	$-0.002$	-0.00241227	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	cm matched, high end
+324	0.088	0.0881485	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	cm new, median
+324	0.000	0	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	cm new, low end
+324	0.176	0.176471	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 40	cm new, high end
+325	80	80	ok	helper/paper_src/e112/v/root/r_80.tsv	the size asked for, median 80.10
+325	$-0.151$	-0.150735	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	s2p matched, median
+325	$-0.229$	-0.22901	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	s2p matched, low end
+325	$-0.046$	-0.0459948	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	s2p matched, high end
+325	0.255	0.255257	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	s2p new, median
+325	0.000	0	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	s2p new, low end
+325	0.476	0.475536	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	s2p new, high end
+325	$-0.110$	-0.109733	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	cm matched, median
+325	$-0.168$	-0.167721	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	cm matched, low end
+325	$-0.033$	-0.0333333	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	cm matched, high end
+325	0.164	0.163983	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	cm new, median
+325	0.014	0.0136133	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	cm new, low end
+325	0.236	0.235507	ok	helper/paper_src/e112/v/root/*.log at 0.5, store 80	cm new, high end
+332	2,000	2000	ok	helper/null.txt	draws
+332	one	1	ok	wording	the sentence counts them
+332	two	2	ok	wording	the sentence counts them
+334	one	1	ok	wording	the sentence counts them
+334	two	2	ok	wording	the sentence counts them
+335	two	2	ok	wording	the sentence counts them
+340	40	40	ok	repo/results/shapes.tsv	files counted
+340	19	19	ok	helper/paper_src/e107/v19.txt	files counted
+341	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+341	0.5	0.5	ok	JOURNAL.md:4497	stated there
+341	0.8	0.8	ok	repo/pipeline/s2p_compare.py:3	stated there
+341	0.5	0.5	ok	JOURNAL.md:4497	stated there
+343	1.00	1	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+343	0.79	0.789	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+343	1.00	1	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+343	0.77	0.768	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+344	0.21	0.206	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+344	0.20	0.203	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+344	0.19	0.191	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+344	0.19	0.192	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+345	0.91	0.911	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+345	0.91	0.911	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+345	0.66	0.656	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+345	0.66	0.656	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+346	1.00	1	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+346	1.00	1	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+346	0.85	0.854	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+346	0.85	0.854	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+347	0.75	0.75	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+347	0.60	0.596	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+347	0.76	0.758	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+347	0.61	0.607	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+348	0.49	0.486	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+348	0.41	0.413	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+348	0.15	0.148	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+348	0.15	0.148	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+349	0.32	0.321	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+349	0.32	0.321	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+349	0.89	0.894	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+349	0.89	0.894	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+350	0.89	0.887	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+350	0.89	0.887	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+350	1.00	1	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+350	1.00	1	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+351	0.52	0.518	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+351	0.52	0.518	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+351	0.99	0.988	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+351	0.99	0.988	ok	helper/null.txt	share of the draws, one pair undefined counts as 0
+353	nine	9	ok	results/txr_test/m.tsv	measures counted
+353	39	39	ok	helper/null.txt	draws in which all nine held
+353	2,000	2000	ok	helper/null.txt	draws
+353	21	21	ok	helper/null.txt	draws in which all nine held
+353	2,000	2000	ok	helper/null.txt	draws
+353	15	15	ok	helper/null.txt	draws in which all nine held
+353	2,000	2000	ok	helper/null.txt	draws
+353	2	2	ok	helper/null.txt	draws in which all nine held
+353	2,000	2000	ok	helper/null.txt	draws

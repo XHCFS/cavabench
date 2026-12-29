@@ -1,20 +1,28 @@
-# Result tables
+# Journal results
 
-| Table | What it holds | Written by | Recordings |
-|---|---|---|---|
-| `baselines.csv` | size, seconds, peak memory and round trip of the eight lossless codecs | `benchmark/baselines.py`, 25 December 2026 | tuning and test, 48 |
-| `lossless_test.csv` | size and round trip of the lossless codec | the frozen program, 28 December 2026 | test, 40 |
-| `noise_fit.tsv` | gain, dark level and noise floors | `benchmark/noise.py`, 28 December 2026 | all 67 |
-| `shapes.tsv` | frames, height and width | `figures/shapes.py`, 28 December 2026 | tuning and test, 48 |
-| `look` | the one run of the second store at 20 and 40 times | `analysis/look.py`, 28 December 2026, 04:20 | test, 40 |
-| `choice` | the second store at 20, 40 and 80 times | `analysis/metrics_tsv.py`, 28 December 2026 | validation, 19 |
-| `first` | the first store, which keeps only the cells | `analysis/metrics_tsv.py` as it was on 26 December 2026 | test, 40 |
-| `tuning/second.tsv` | how well two simulated recordings of the same activity agree | the runs of 27 December 2026 | tuning, 8 |
+See [MAP.md](MAP.md) for each table, figure and command. The primary
+experiment stores A1, a simulated reference, and compares the decode
+with A1. The repeat comparisons are A2 against A1 and B2 against B1.
 
-- `m_N20.tsv` has the nine measures at 20 times: `store` is the decoded movie against the original, `a` and `b` are two second recordings against theirs, and nan stands where nothing is defined.
-- `r_N20.tsv` has the size. `exact` there means that a recording was stored without loss because it could not reach the size, `inside` that no measure is worse than the worse second recording by more than its limit.
-- `sha256.tsv` has the hashes of the original, the stored file and the decoded movie of every recording. `analysis/compare.py` reads them.
-- In `first/m.tsv` the column `a3` shares half of its noise with the original and `a2` none. `first/clipped_halves.txt` lists the recordings whose simulated noise was cut off at 0. The values of those 19 are no fair test.
-- `first/r_full.tsv` counts every number that the decoder of the first store needs.
-- The scripts of the first store itself and the layouts of the paper's Table S1 are not in this repository.
-- A codec that you add gets a folder in `codecs`.
+| Directory | Reading |
+|---|---|
+| `look_corrected/` | 40 test recordings, seeds 21 and 22. Table 5. The 20× run passes all ten conditions. The 10× run meets the nine analysis conditions and its own size target. |
+| `choice_corrected/` | 19 validation recordings, seeds 11 and 12. Table 4. Suite2p recovery misses at 40×. At 80× both recoveries and Suite2p event F1 miss. |
+| `tuning/second_corrected.tsv` | Eight tuning recordings. The five individual examples in Table 1 also appear at both overlaps in S5. |
+| `codecs/` | Corrected comparisons with fitted Anscombe, half-noise steps and both x265 mappings. The two entropy coders for Anscombe return the same movie. |
+| `overlap/` | S6, the four cell measures at IoU 0.5. At 20× both recovery limits miss on test. On validation, omitting the flagged recording d001861_ACC10_k1 changes CaImAn recovery to a miss at 0.5. At 0.8 the validation verdicts are unchanged. |
+| `supplement/` | Repeat simulations, independent validation draws, two-detector logs, signal retention, development screens and processor timings. |
+| `historical/` | First store, layouts, first-noise tuning, validation, comparators and 20×/40× test (S2). No corrected 40× test was run. |
+
+## Columns and precision
+
+- `m_N*.tsv` has one row per recording and endpoint. Columns `store`, `a`, `b` are the three comparisons above. `matched` and `new` divide matched and unmatched detections by the reference cell count. The latter can exceed one. Cell identity uses IoU 0.8 and trace and event pairing uses 0.5. `fm` uses the first four-frame correlation in the log.
+- A reference without accepted cells gives undefined scores for that program. A repeat without usable pairs has undefined trace and event scores. A missing decoded score with reference cells counts as zero under `analysis/metrics_tsv.py`. The gate averages whichever repeats are defined and omits the difference when the store or both repeats are missing. It reverses the sign for new cells.
+- `r_N*.tsv` reports raw bytes divided by encoded bytes on the halves. `exact` denotes the lossless fallback. The `inside` diagnostic compares with the worse repeat. The gate uses the mean. `s_N*.tsv` holds size measurements on the acquired movies. `sha256.tsv` identifies movies and stored files.
+- Test codes 2, 3, 20.0 and 20.00 denote fitted Anscombe, half-noise steps, x265 on the transform and x265 on values. The unrenamed lab comparator tables are in `look_corrected/`. For a nonpositive fitted gain on SomArchon the Anscombe row uses the half-noise result. Both x265 variants miss five analysis limits.
+- `verdict.txt` contains the rate-specific readings. Test `read.txt` includes the lab's subgroup diagnostics. For the two-photon grouping use the correction at the end of rule 7. The log directories include original reference classifications. The validation logs also cover tuning. The journal check restored integer matches from cell counts before dividing. Stored fractions are rounded, so a displayed last digit can vary. Keep row order for the 10,000 resamples with seed zero.
+- In `historical/first/m.tsv`, a3 shares noise with the original. The 19 names in `clipped_halves.txt` had clipped repeats. These historical figures include them. `r_full.tsv` accounts for decoder inputs. The first store is archived here as measurements only.
+
+`baselines.csv` contains the original lossless trials and wall times,
+`lossless_test.csv` the frozen codec results, `shapes.tsv` the tuning
+and test dimensions, and `noise_fit.tsv` the fits for all 67 recordings.

@@ -1,0 +1,64 @@
+crashes: none
+noise shared over 8 pixels, lower of both pairs: median +0.020 below -0.10: none
+
+store 1, size median 356 times, 77 to 2492
+  s2p matched  14 files -0.025 [-0.070, -0.002] MEDIAN UNDER   gain over the components alone +0.000 [+0.000, +0.000]
+  s2p new      14 files +0.398 [+0.141, +0.514]                gain over the components alone +0.000 [+0.000, +0.000]
+  s2p corr     14 files +0.116 [+0.038, +0.131]                gain over the components alone +0.000 [+0.000, +0.000]
+  s2p f1       14 files +0.048 [-0.024, +0.105] interval under gain over the components alone +0.000 [+0.000, +0.000]
+  cm  matched  15 files -0.167 [-0.250, -0.104] MEDIAN UNDER   gain over the components alone +0.000 [+0.000, +0.000]
+  cm  new      15 files +0.253 [+0.120, +0.311]                gain over the components alone +0.000 [+0.000, +0.000]
+  cm  corr     15 files +0.127 [+0.083, +0.170]                gain over the components alone +0.000 [+0.000, +0.000]
+  cm  f1       15 files +0.044 [-0.002, +0.074]                gain over the components alone +0.000 [+0.000, +0.000]
+  fm  fm       14 files -0.005 [-0.020, +0.011] MEDIAN UNDER   gain over the components alone +0.000 [+0.000, +0.000]
+  medians that hold: 6 of 9
+
+store 2, size median 88 times, 47 to 111
+  s2p matched  14 files +0.195 [+0.066, +0.217]                gain over the components alone +0.180 [+0.095, +0.297]
+  s2p new      14 files +0.402 [+0.198, +0.493]                gain over the components alone +0.008 [-0.103, +0.048]
+  s2p corr     14 files +0.094 [+0.044, +0.130]                gain over the components alone -0.001 [-0.053, +0.006]
+  s2p f1       14 files +0.027 [-0.017, +0.059]                gain over the components alone -0.010 [-0.040, +0.000]
+  cm  matched  15 files -0.024 [-0.050, -0.013] MEDIAN UNDER   gain over the components alone +0.180 [+0.083, +0.231]
+  cm  new      15 files +0.206 [+0.133, +0.249]                gain over the components alone -0.022 [-0.048, +0.071]
+  cm  corr     15 files +0.107 [+0.099, +0.124]                gain over the components alone -0.020 [-0.059, +0.005]
+  cm  f1       15 files +0.018 [-0.017, +0.067]                gain over the components alone -0.009 [-0.026, +0.009]
+  fm  fm       14 files +0.037 [+0.020, +0.069]                gain over the components alone +0.037 [+0.015, +0.065]
+  medians that hold: 8 of 9
+
+store 3, size median 109 times, 53 to 148
+  s2p matched  14 files +0.087 [+0.014, +0.124]                gain over the components alone +0.125 [+0.059, +0.171]
+  s2p new      14 files +0.421 [+0.327, +0.571]                gain over the components alone +0.034 [-0.031, +0.097]
+  s2p corr     14 files +0.082 [+0.042, +0.122]                gain over the components alone -0.000 [-0.067, +0.004]
+  s2p f1       14 files +0.026 [-0.008, +0.102]                gain over the components alone +0.000 [-0.028, +0.017]
+  cm  matched  15 files -0.062 [-0.104, -0.046] MEDIAN UNDER   gain over the components alone +0.115 [+0.000, +0.154]
+  cm  new      15 files +0.160 [+0.063, +0.249]                gain over the components alone -0.065 [-0.143, +0.076]
+  cm  corr     15 files +0.106 [+0.100, +0.137]                gain over the components alone -0.003 [-0.019, +0.005]
+  cm  f1       15 files +0.025 [-0.044, +0.051] interval under gain over the components alone -0.002 [-0.049, +0.015]
+  fm  fm       14 files +0.022 [+0.015, +0.041]                gain over the components alone +0.030 [+0.013, +0.052]
+  medians that hold: 8 of 9
+
+store 4, size median 179 times, 64 to 315
+  s2p matched  14 files +0.030 [+0.000, +0.090]                gain over the components alone +0.061 [+0.009, +0.164]
+  s2p new      14 files +0.263 [+0.143, +0.316]                gain over the components alone -0.168 [-0.331, -0.075]
+  s2p corr     14 files +0.106 [+0.047, +0.119]                gain over the components alone -0.004 [-0.040, +0.006]
+  s2p f1       14 files +0.016 [-0.001, +0.061]                gain over the components alone -0.006 [-0.045, +0.063]
+  cm  matched  15 files -0.083 [-0.131, -0.035] MEDIAN UNDER   gain over the components alone +0.141 [+0.000, +0.200]
+  cm  new      15 files +0.243 [+0.191, +0.290]                gain over the components alone +0.042 [-0.067, +0.103]
+  cm  corr     15 files +0.108 [+0.092, +0.137]                gain over the components alone -0.001 [-0.025, +0.005]
+  cm  f1       15 files +0.036 [+0.008, +0.065]                gain over the components alone -0.001 [-0.049, +0.029]
+  fm  fm       14 files +0.034 [+0.018, +0.053]                gain over the components alone +0.031 [+0.013, +0.049]
+  medians that hold: 8 of 9
+
+store 80, size median 80 times, 80 to 80
+  s2p matched  14 files +0.000 [-0.051, +0.010] interval under gain over the components alone +0.007 [+0.000, +0.031]
+  s2p new      14 files +0.368 [+0.230, +0.533]                gain over the components alone +0.000 [-0.041, +0.060]
+  s2p corr     14 files +0.131 [+0.087, +0.184]                gain over the components alone +0.007 [-0.016, +0.029]
+  s2p f1       14 files +0.072 [+0.053, +0.125]                gain over the components alone +0.036 [+0.015, +0.079]
+  cm  matched  15 files -0.084 [-0.222, -0.048] MEDIAN UNDER   gain over the components alone +0.028 [-0.022, +0.148]
+  cm  new      15 files +0.198 [+0.052, +0.291]                gain over the components alone -0.026 [-0.067, +0.000]
+  cm  corr     15 files +0.130 [+0.074, +0.168]                gain over the components alone -0.007 [-0.019, +0.005]
+  cm  f1       15 files +0.050 [+0.001, +0.068]                gain over the components alone +0.001 [-0.022, +0.033]
+  fm  fm       14 files +0.015 [-0.007, +0.043] interval under gain over the components alone +0.011 [+0.002, +0.062]
+  medians that hold: 8 of 9
+
+BY THE RULE: none goes on, SB ends
