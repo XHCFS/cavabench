@@ -1,0 +1,3 @@
+input	n	median_ratio	median_bytes	median_enc_wall_s	median_dec_wall_s	blosc_best	jxl_best	secondtake_beats_best
+bytes	40	1.007879178	88970599.000000000	0.060000000	0.020000000	0	37	25
+typed	40	1.400883152	63005569.500000000	0.049233556	0.031200528	0	37	25

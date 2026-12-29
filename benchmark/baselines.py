@@ -3,6 +3,8 @@ one CSV row per file and codec
 rows already in the CSV are skipped so a stopped run resumes
 the input is the sample payload without the npy header
 every row checks the round trip by SHA-256
+zarr2_blosc uses typed samples. zarr2_blosc_bytes reproduces the historical byte input.
+Use a fresh output CSV when changing the implementation.
 usage: baselines.py OUT.csv CODEC[,CODEC...] FILE..."""
 import csv, hashlib, os, resource, subprocess, sys, tempfile, time
 import numpy as np
@@ -17,6 +19,7 @@ CLI = {
 }
 NUMCODECS = {
     "zarr2_blosc": numcodecs.Blosc("lz4", 5, numcodecs.Blosc.SHUFFLE),
+    "zarr2_blosc_bytes": numcodecs.Blosc("lz4", 5, numcodecs.Blosc.SHUFFLE),
     "zarr3_zstd0": numcodecs.Zstd(0),
 }
 
@@ -98,8 +101,12 @@ def measure(path, codec):
         post = lambda b: inv(np.frombuffer(b, "<u2").reshape(shape)).astype(out).tobytes()
     if codec in NUMCODECS:
         c, size, enc, dec, sha = NUMCODECS[codec], 0, 0.0, 0.0, hashlib.sha256()
-        for b in pieces():
+        # Blosc infers the shuffle element size from the buffer format.
+        chunks = (np.ascontiguousarray(a) for a in plain()) if codec == "zarr2_blosc" else pieces()
+        for b in chunks:
             t = time.time(); z = c.encode(b); enc += time.time() - t
+            if codec == "zarr2_blosc" and z[3] != b.itemsize:
+                raise ValueError(f"{path}: wrong element size in Blosc header")
             t = time.time(); d = c.decode(z); dec += time.time() - t
             sha.update(d)
             size += len(z)
@@ -133,4 +140,5 @@ def main():
                 f.flush()
                 print(path, codec, f"{raw / size:.3f}", f"{enc:.1f}s", f"{dec:.1f}s", f"{peak}MB", ok, flush=True)
 
-main()
+if __name__ == "__main__":
+    main()

@@ -1,11 +1,12 @@
 """how many times smaller than raw every codec makes every recording of the test half
 exact codecs come from BASELINES.csv, where a file that did not come back bit for bit is left out
+BLOSC.tsv replaces the byte-input Blosc series with the typed rerun. Use - for the archived plot.
 each lossy store has two files: R.tsv with a size for each recording, M.tsv with its measures under the fair rule
 the verdict under its name is look.py's: the rule on all recordings and on those stored with loss alone
 a store without files keeps an empty column
 CODECS is results/codecs, with it the codecs of today with loss stand between the exact ones and the stores
 the Anscombe codec has the sizes of the recordings themselves there, x265 those of the halves that the rule tests, like the stores
-usage: ratios.py OUT BASELINES.csv FIRST_R.tsv FIRST_M.tsv [SECOND_R.tsv SECOND_M.tsv [CODECS]]
+usage: ratios.py OUT BASELINES.csv BLOSC.tsv FIRST_R.tsv FIRST_M.tsv [SECOND_R.tsv SECOND_M.tsv [CODECS]]
 writes OUT.pdf and OUT.png"""
 import csv
 import pathlib
@@ -20,7 +21,7 @@ LOSSY = {"Anscombe zstd": ("anscombe-zstd", "Anscombe\n(zstd)", "s_N1.tsv"), "An
          "x265 with loss": ("x265", "x265\n20x", "r_N20.tsv")}
 
 
-def draw(baselines, *stores):
+def draw(baselines, blosc, *stores):
     stores, codecs = stores[:4], [pathlib.Path(p) for p in stores[4:]]
     assert len(stores) in (2, 4) and len(codecs) < 2, __doc__
     sizes = {name: {} for name in EXACT}
@@ -31,6 +32,15 @@ def draw(baselines, *stores):
             test.add(name)
             if r["roundtrip_ok"] == "True":
                 sizes[r["codec"]][name] = float(r["ratio"])
+    if blosc != "-":
+        typed = {}
+        with open(blosc) as src:
+            for row in csv.DictReader(src, delimiter="\t"):
+                name = pathlib.Path(row["file"]).stem
+                assert name not in typed and row["exact"] == "1", name
+                typed[name] = float(row["typed_ratio"])
+        assert typed.keys() == test, f"{blosc} differs from test half: {sorted(typed.keys() ^ test)}"
+        sizes["zarr2_blosc"] = typed
     sizes = dict(sorted(sizes.items(), key=lambda s: np.median(list(s[1].values()))))
     names, notes = dict(EXACT), {}
     for d in codecs:

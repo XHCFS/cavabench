@@ -26,3 +26,13 @@ with A1. The repeat comparisons are A2 against A1 and B2 against B1.
 `baselines.csv` contains the original lossless trials and wall times,
 `lossless_test.csv` the frozen codec results, `shapes.tsv` the tuning
 and test dimensions, and `noise_fit.tsv` the fits for all 67 recordings.
+
+## Blosc correction
+
+The review rerun in `blosc.tsv` and `blosc_medians.tsv` uses typed
+16-bit arrays. It preserves the LZ4 settings, whole-frame chunks and
+payload accounting. The original `baselines.csv` supplied bytes and is
+retained for Figure 2. `make baselines` now writes a separate
+`baselines-typed.csv` to avoid resuming a byte-input run. Use the
+`zarr2_blosc_bytes` selector for the earlier code path. Timings from
+different runs are descriptive only.

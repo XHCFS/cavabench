@@ -6,5 +6,7 @@ Table S9, the recording inventory. The earlier benchmark draft and
 its figures are in `historical/`.
 
 `make figures` draws the six journal figures and checks the tabulated rows.
-`make paper` builds both PDFs with Tectonic, which may need to download
+`make figure-ratios` and `make figures` use the typed Blosc rerun (1.40×).
+`make paper` restores the byte-input plot (1.01×) to match the supplied
+Figure 2 caption and builds both PDFs with Tectonic, which may need to download
 fonts and packages on its first run.

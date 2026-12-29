@@ -37,7 +37,8 @@ The 40 test recordings, 33 from photomultipliers and 7 from cameras. A size is h
 | zstd -19 | 1.57 (1.45 to 1.72) |  |  | exact |
 | Zarr 3 default (zstd) | 1.54 (1.43 to 1.67) |  |  | exact |
 | gzip -9 | 1.48 (1.38 to 1.62) |  |  | exact |
-| Zarr 2 default (Blosc, LZ4) | 1.01 (1.00 to 1.01) |  |  | exact |
+| Blosc, LZ4 (16-bit shuffle) | 1.40 (1.32 to 1.49) |  |  | exact |
+| Blosc, LZ4 (historical byte input) | 1.01 (1.00 to 1.01) |  |  | exact |
 | first store, cells only (not a file format), first noise | not measured | 75.40 (51.33 to 107.61) | 8 of 9 | fails |
 | secondtake at 40 times, first noise | not measured | 40.03 (40.02 to 40.04) | 6 of 9 | fails |
 | x265 at 20 times | not measured | 20.09 (20.07 to 20.12) | 4 of 9 | fails |
@@ -45,6 +46,7 @@ The 40 test recordings, 33 from photomultipliers and 7 from cameras. A size is h
 | x265, lossless | 1.66 (1.51 to 2.17), 30 of 40 |  |  | not exact |
 <!-- end of leaderboard -->
 
+- Blosc with typed 16-bit input returned all 40 movies exactly. The archived Figure 2 used byte input, which gave a smaller compression ratio. See [the paired measurements](results/blosc.tsv). The ten lossless x265 pipeline failures all occurred in 001565. The stage responsible is unresolved.
 - **There are two sizes because the fair rule cannot read a recording itself.** It adds noise to it and subtracts the same noise, and stores one of the two halves ([The fair rule](#the-fair-rule)). A half has twice the noise variance of the recording, so an exact codec or one with fixed steps makes larger files of it. The measures belong to the halves.
 - *Exact* means that every recording came back bit for bit. *Passes* means that all ten conditions of the fair rule hold, which are the nine measures and a median of at least 20 times. *Meets the nine* means that the nine measures hold at a smaller ratio. Both are with cells matched at a mask overlap of 0.8, and [not at 0.5](#with-cells-matched-at-an-overlap-of-05).
 - The Anscombe codec has the gain and dark level that we fitted on the halves. On the acquired recordings it uses the package estimates, available for 36 of the 40. On the simulated SomArchon reference the fitted gain was nonpositive, so the half-noise codec supplied that observation.

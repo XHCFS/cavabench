@@ -18,7 +18,8 @@ from common import boot, gate, table, verdict
 R = ROOT / "results"
 START, END = "<!-- leaderboard -->", "<!-- end of leaderboard -->"
 # a codec that is not here goes by the name of its folder
-NAMES = {"zarr2_blosc": "Zarr 2 default (Blosc, LZ4)", "zarr3_zstd0": "Zarr 3 default (zstd)", "gzip9": "gzip -9", "zstd19": "zstd -19",
+# the zarr2_blosc rows of results/baselines.csv were written before baselines.py took typed samples
+NAMES = {"zarr2_blosc": "Blosc, LZ4 (historical byte input)", "zarr2_blosc_bytes": "Blosc, LZ4 (historical byte input)", "zarr3_zstd0": "Zarr 3 default (zstd)", "gzip9": "gzip -9", "zstd19": "zstd -19",
          "zstd22long": "zstd -22, long window", "ffv1": "FFV1", "x265": "x265, lossless", "jxl": "JPEG XL, effort 7"}
 LOSSY = {"anscombe-blosc": "Anscombe codec, Blosc (dj-photon-codecs)", "anscombe-zstd": "Anscombe codec, zstd (atlab)",
          "half-noise-steps": "steps of half the noise, zstd", "x265": "x265", "x265-anscombe": "x265 on the Anscombe transform"}
@@ -31,6 +32,11 @@ def lossless():
     for r in csv.DictReader(open(R / "baselines.csv")):
         if "/test/" in r["file"]:
             out.setdefault(NAMES[r["codec"]], {})[pathlib.Path(r["file"]).stem] = int(r["raw_bytes"]), int(r["comp_bytes"]), r["roundtrip_ok"] == "True"
+    with (R / "blosc.tsv").open() as typed:
+        out["Blosc, LZ4 (16-bit shuffle)"] = {
+            pathlib.Path(r["file"]).stem: (int(r["raw_bytes"]), int(r["typed_bytes"]), r["exact"] == "1")
+            for r in csv.DictReader(typed, delimiter="\t")
+        }
     for name, path in ("secondtake, lossless", R / "lossless_test.csv"), *((p.parent.name, p) for p in sorted(R.glob("codecs/*/lossless.csv"))):
         out[name] = {r["file"]: (int(r["raw_bytes"]), int(r["comp_bytes"]), r["exact"] == "True") for r in csv.DictReader(open(path))}
     return out

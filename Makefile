@@ -42,7 +42,10 @@ figure-fair_%: SCRIPT = fair
 figure-ratios_all: SCRIPT = ratios
 figure-benchmark: READS = $R/shapes.tsv
 figure-benchmark: TEST_READS = $R/baselines.csv $R/shapes.tsv
-figure-ratios figure-ratios_all: READS = $R/baselines.csv $R/historical/first/r_full.tsv $R/historical/first/m.tsv $R/look_corrected/r_N20.tsv $R/look_corrected/m_N20.tsv
+# The journal caption describes the archived byte-input plot.
+BLOSC = $R/blosc.tsv
+paper: BLOSC = -
+figure-ratios figure-ratios_all: READS = $R/baselines.csv $(BLOSC) $R/historical/first/r_full.tsv $R/historical/first/m.tsv $R/look_corrected/r_N20.tsv $R/look_corrected/m_N20.tsv
 # Additional plot with lossy comparators
 figure-ratios_all: READS += $R/codecs
 figure-disagree: READS = $R/historical/first/m.tsv $R/historical/first/clipped_halves.txt
@@ -128,7 +131,7 @@ look: frozen analysis/nbl fetch
 baselines: HALF = all
 baselines: fetch
 	mkdir -p $(RUNS)
-	$(PY) benchmark/baselines.py $(RUNS)/baselines.csv zarr2_blosc,zarr3_zstd0,ffv1,gzip9,zstd19,zstd22long,x265,jxl `find $(DATA)/dev $(DATA)/test -name '*.npy' | sort`
+	$(PY) benchmark/baselines.py $(RUNS)/baselines-typed.csv zarr2_blosc,zarr3_zstd0,ffv1,gzip9,zstd19,zstd22long,x265,jxl `find $(DATA)/dev $(DATA)/test -name '*.npy' | sort`
 	$(PY) benchmark/lossy_refs.py $(RUNS)/lossy_refs.csv anscombe_blosc,atlab_diff_zstd `find $(DATA)/dev $(DATA)/test -name '*.npy' | sort`
 
 # gain and dark level of every recording

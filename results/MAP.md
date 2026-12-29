@@ -32,7 +32,7 @@ corresponding numeric test before drawing the plot.
 | Figure | PDF | Inputs | Command |
 |---|---|---|---|
 | 1 | `benchmark.pdf` | `shapes.tsv`, checked against `baselines.csv` | `make figure-benchmark` |
-| 2 | `ratios.pdf` | `baselines.csv` on acquired movies, Table 2 and corrected 20× Table 5 sizes and scores on simulated references | `make figure-ratios` |
+| 2 | `ratios.pdf` | `blosc.tsv` (typed Blosc) and `baselines.csv` (other exact codecs) on acquired movies, Table 2 and corrected 20× Table 5 sizes and scores on simulated references | `make figure-ratios` |
 | 3 | `disagree.pdf` | `historical/first/m.tsv`, `historical/first/clipped_halves.txt` | `make figure-disagree` |
 | 4 | `fair_first.pdf` | `historical/first/m.tsv` | `make figure-fair_first` |
 | 5 | `size.pdf` | Table 4 metrics and ratios, corrected noise | `make figure-size` |
@@ -87,3 +87,12 @@ logs and new draws come from the run directories used by the lab readers
 (e110/n, e112/v, e114/r and e117/draws). The audit paths describe the
 lab archive and are not dependencies of the table commands. The
 `SHA256SUMS` here records the deposited files at packaging time.
+
+`make figure-ratios` plots the 40 exact 16-bit Blosc reruns from
+`blosc.tsv` (median 1.40×, see `blosc_medians.tsv`). The archived
+Figure 2 and its journal caption use byte input (1.01×). Reproduce
+that version with `make figure-ratios BLOSC=-` or `make paper`.
+With the 40 files in `data/test`, the equivalent benchmark command is
+`python3 benchmark/baselines.py runs/blosc-typed.csv zarr2_blosc $(find data/test -name '*.npy' | sort)`
+after creating `runs/`. The paired report was made by
+`python3 ../analyses/blosc.py data/test` in the revision workspace.

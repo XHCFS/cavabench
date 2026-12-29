@@ -27,7 +27,7 @@ with tempfile.TemporaryDirectory() as d:
             continue
         sys.exit(f"{name} went unseen")
 
-baselines, *stores = sys.argv[1:]
+baselines, blosc, *stores = sys.argv[1:]
 stores, codecs = stores[:4], stores[4:]
 fig = draw(*sys.argv[1:])
 ax = fig.axes[0]
@@ -44,6 +44,12 @@ for r in csv.DictReader(open(baselines)):
     if "/test/" in r["file"] and r["roundtrip_ok"] == "True":
         want[r["codec"]].append(float(r["ratio"]))
 test = max(map(len, want.values()))
+if blosc != "-":
+    with open(blosc) as src:
+        rerun = list(csv.DictReader(src, delimiter="\t"))
+    assert len(rerun) == test and all(row["exact"] == "1" for row in rerun)
+    want["zarr2_blosc"] = [float(row["typed_ratio"]) for row in rerun]
+    assert round(middle["zarr2_blosc"], 2) == 1.40
 for store, r, m in zip(STORES, stores[::2], stores[1::2]):
     want[store] = [float(row[1]) for row in table(r)]
     if store in middle:
