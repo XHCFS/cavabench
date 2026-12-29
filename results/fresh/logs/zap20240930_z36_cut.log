@@ -1,0 +1,63 @@
+/kaggle/input/notebooks/<account>/lab96-e114cut/zap20240930_z36_cut.npy seed=-31 W=0 gain=2.378->4.671 corr_x=0.171->0.093 corr_y=0.175->0.089 pix_sd_ratio_median=1.4092 common=0.0011 peak=11693MB
+step twin_noise.py zap20240930_z36_cut.npy A2.npy peak MB 11693 s 270
+/kaggle/input/notebooks/<account>/lab96-e114cut/zap20240930_z36_cut.npy seed=31 W=0 gain=2.378->4.676 corr_x=0.171->0.093 corr_y=0.175->0.089 pix_sd_ratio_median=1.4094 common=0.0011 peak=11696MB
+step twin_noise.py zap20240930_z36_cut.npy A1.npy peak MB 11696 s 274
+/kaggle/input/notebooks/<account>/lab96-e114cut/zap20240930_z36_cut.npy seed=32 W=0 gain=2.378->4.675 corr_x=0.171->0.093 corr_y=0.175->0.090 pix_sd_ratio_median=1.4093 common=0.0011 peak=11694MB
+step twin_noise.py zap20240930_z36_cut.npy B1.npy peak MB 11694 s 279
+/kaggle/input/notebooks/<account>/lab96-e114cut/zap20240930_z36_cut.npy seed=-32 W=0 gain=2.378->4.678 corr_x=0.171->0.093 corr_y=0.175->0.089 pix_sd_ratio_median=1.4093 common=0.0011 peak=11693MB
+step twin_noise.py zap20240930_z36_cut.npy B2.npy peak MB 11693 s 279
+halves A1 A2 1: +0.004 [-0.093 +0.106] | 4: +0.022 [-0.131 +0.254] | 8: +0.035 [-0.133 +0.496] | 16: +0.081 [-0.100 +0.722]
+step halves.py A1.npy A2.npy peak MB 5061 s 33
+halves B1 B2 1: +0.004 [-0.093 +0.107] | 4: +0.022 [-0.131 +0.254] | 8: +0.036 [-0.132 +0.497] | 16: +0.084 [-0.099 +0.723]
+step halves.py B1.npy B2.npy peak MB 5061 s 31
+kept analyses of /tmp/keep/zap20240930_z36_cut
+A1.npy ratio=3.142 bits=5.092 size=341039312 nb=0 enc=36.0s 14.9Mpx/s peak=94MB
+step A1.npy A1.nbc peak MB 94 s 36
+A1.nbc dec=10.0s 53.6Mpx/s peak=81MB
+step -d A1.nbc A1.back peak MB 81 s 10
+A1.npy ratio=20.002 bits=0.800 size=53572702 lossy enc=46.8s 11.5Mpx/s peak=205MB
+N20.nbl dec=9.5s 56.2Mpx/s peak=122MB
+the counted size 20.00233506982717
+step one.py A1.npy N20.npy peak MB 205 s 57
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 1328x2048 frames=197 rois=304 iscell=221 time=69s peak=8244MB
+step s2p_run.py N20.npy sN20 peak MB 8244 s 86
+ratio N20 20.00233506982717
+ratio exact 3.142098574254689
+d7321c20b3ada9f3fa6e86f3f2334ee037eee8982f2b06d19879bb8cb8ffd050  A1.npy
+09ff06dc5058d8adc71055276abfbcfc9bb464d1bd7ef1d2fb72f13e616a5ac1  N20.npy
+
+crash cm N20
+
+crash cm A1
+
+crash cm A2
+
+crash cm B1
+  ff, Pxx = scipy.signal.welch(fluor)
+/tmp/env/cm/lib/python3.13/site-packages/caiman/source_extraction/cnmf/deconvolution.py:1040: UserWarning: nperseg=256 is greater than signal length max(len(x), len(y)) = 197, using nperseg = 197
+  ff, Pxx = scipy.signal.welch(fluor)
+
+crash cm B2
+noise N20 gain=4.676->4.739 pix_sd_ratio_median=1.0010
+s2p N20 cells A=260 B=221 matched=0.5154 new=0.3346 pairs=200 corr median=0.9941 p2=0.8793 min=0.7658 event_f1 median=0.9294 p2=0.6918
+cm N20 
+fm N20 cells=260 corr median=0.9982 p2=0.9835 bin4 median=0.9997 p2=0.9974 ceil median=0.8731 p2=0.5606 bin4 median=0.9640 p2=0.8153 ceil2 median=0.8951 p2=0.5751 bin4 median=0.9699 p2=0.8343 tkept median=0.9642 p98=0.9922 tvar=1.0029
+truth N20 cells=260 corr median=0.9879 p2=0.9319 bin4 median=0.9965 p2=0.9778 ceil median=0.8811 p2=0.5467 bin4 median=0.9666 p2=0.8236 ceil2 median=0.8984 p2=0.5664 bin4 median=0.9714 p2=0.8305 tkept median=0.7837 p98=0.9400 tvar=1.0168 k1=0.8979 k4=0.9638 k16=1.0158 truth median=1.1167 p98=1.3635
+s2p A2 cells A=260 B=267 matched=0.2692 new=0.7577 pairs=219 corr median=0.9782 p2=0.8592 min=0.5980 event_f1 median=0.8824 p2=0.6827
+cm A2 
+fm A2 cells=260 corr median=0.9883 p2=0.9347 bin4 median=0.9966 p2=0.9795 ceil median=0.8731 p2=0.5606 bin4 median=0.9640 p2=0.8153 ceil2 median=0.8951 p2=0.5751 bin4 median=0.9699 p2=0.8343 tkept median=0.8022 p98=0.9444 tvar=0.9849
+s2p B2 cells A=265 B=256 matched=0.2377 new=0.7283 pairs=218 corr median=0.9776 p2=0.8697 min=0.7284 event_f1 median=0.8889 p2=0.5742
+cm B2 
+fm B2 cells=265 corr median=0.9877 p2=0.9420 bin4 median=0.9965 p2=0.9804 ceil median=0.8737 p2=0.5595 bin4 median=0.9640 p2=0.8202 ceil2 median=0.8952 p2=0.5846 bin4 median=0.9689 p2=0.8372 tkept median=0.8031 p98=0.9420 tvar=0.9844
+PIPE_DONE

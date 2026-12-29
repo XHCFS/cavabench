@@ -113,3 +113,10 @@ The pipeline is the frozen one with only `pipe.sh` changed (`analysis/supplement
 `read.txt` is the one reading by `read_x.py`.
 `recount.txt` gives the same medians from the `s2p N20` and `cm N20` lines of the logs, because `read_x.py` runs the Suite2p matcher on the CaImAn folders.
 Its rows marked "same names as X" repeat the full rows and are not a paired comparison.
+
+## The prospective reading on 39 fresh recordings (arXiv v2, Results)
+
+`results/fresh/rule.md` is the rule and the fixed list, as written before any kernel started.
+`fresh.tsv`, `left_out.tsv` and the kernel lists `f0.txt` to `f4.txt` match the hashes in `lists.sha256`.
+`read.txt` is the one reading of the verdict by `analysis/supplement/fresh/read_fresh.py`, and `read05.txt` the reading at a mask overlap of 0.5 by `fair05.py`.
+`results/fresh/logs/` holds the log of each of the 39 recordings.

@@ -1,0 +1,111 @@
+/kaggle/input/notebooks/<account>/lab96-b2test5/d002100_C017_voltage.npy seed=31 W=0 gain=4.326->8.260 corr_x=0.357->0.221 corr_y=0.388->0.246 pix_sd_ratio_median=1.4037 common=0.0199 peak=593MB
+step twin_noise.py d002100_C017_voltage.npy A1.npy peak MB 593 s 95
+/kaggle/input/notebooks/<account>/lab96-b2test5/d002100_C017_voltage.npy seed=-31 W=0 gain=4.326->8.248 corr_x=0.357->0.220 corr_y=0.388->0.246 pix_sd_ratio_median=1.4036 common=0.0199 peak=593MB
+step twin_noise.py d002100_C017_voltage.npy A2.npy peak MB 593 s 97
+/kaggle/input/notebooks/<account>/lab96-b2test5/d002100_C017_voltage.npy seed=-32 W=0 gain=4.326->8.267 corr_x=0.357->0.220 corr_y=0.388->0.246 pix_sd_ratio_median=1.4036 common=0.0199 peak=593MB
+step twin_noise.py d002100_C017_voltage.npy B2.npy peak MB 593 s 85
+/kaggle/input/notebooks/<account>/lab96-b2test5/d002100_C017_voltage.npy seed=32 W=0 gain=4.326->8.265 corr_x=0.357->0.221 corr_y=0.388->0.246 pix_sd_ratio_median=1.4039 common=0.0199 peak=592MB
+step twin_noise.py d002100_C017_voltage.npy B1.npy peak MB 592 s 86
+halves A1 A2 1: +0.022 [-0.030 +0.168] | 4: +0.200 [-0.240 +0.621] | 8: +0.385 [-0.285 +0.787] | 16: +0.457 [-0.184 +0.917]
+step halves.py A1.npy A2.npy peak MB 634 s 11
+halves B1 B2 1: +0.022 [-0.031 +0.168] | 4: +0.199 [-0.239 +0.619] | 8: +0.387 [-0.282 +0.788] | 16: +0.451 [-0.172 +0.919]
+step halves.py B1.npy B2.npy peak MB 634 s 10
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 600x200 frames=1000 rois=0 iscell=0 time=15s peak=2121MB
+crop y0=0 x0=0 600x200 frames=1000 rois=0 iscell=0 time=17s peak=2118MB
+step s2p_run.py A1.npy sA1 peak MB 2121 s 36
+step s2p_run.py A2.npy sA2 peak MB 2118 s 39
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:67: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  nmasks = torch.sparse_coo_tensor(inds, torch.ones(len(row_indices), device=device),
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:69: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  nmasks = nmasks.to_sparse_csc()
+/tmp/env/py/lib/python3.13/site-packages/suite2p/extraction/extract.py:89: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  data = torch.from_numpy(f_in[tstart : tend]).to(device)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 600x200 frames=1000 rois=2 iscell=0 time=22s peak=2121MB
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/tmp/env/py/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:99: FutureWarning: The solver 'liblinear' was deprecated in version 1.10 and will be removed in 1.12. For 'l1_ratio > 0', the new solvers 'newton-cd' and 'newton-cd-gram' are good replacements.
+  warnings.warn(
+crop y0=0 x0=0 600x200 frames=1000 rois=1 iscell=0 time=22s peak=2121MB
+step s2p_run.py B1.npy sB1 peak MB 2121 s 49
+step s2p_run.py B2.npy sB2 peak MB 2121 s 49
+A1.npy ratio=2.719 bits=5.885 size=88273982 nb=1 enc=8.1s 14.8Mpx/s peak=13MB
+step A1.npy A1.nbc peak MB 13 s 12
+A1.nbc dec=7.5s 16.1Mpx/s peak=13MB
+step -d A1.nbc A1.back peak MB 13 s 10
+A1.npy ratio=20.007 bits=0.800 size=11995726 lossy enc=25.9s 4.6Mpx/s peak=41MB
+N20.nbl dec=4.5s 26.7Mpx/s peak=30MB
+the counted size 20.007125871331173
+step one.py A1.npy N20.npy peak MB 41 s 44
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 600x200 frames=1000 rois=0 iscell=0 time=13s peak=2125MB
+step s2p_run.py N20.npy sN20 peak MB 2125 s 30
+ratio N20 20.007125871331173
+ratio exact 2.7188079042361544
+646566582bb7561885d0fd65b5b65fffd2be64c6990b05319341f96925c4b570  A1.npy
+aed8b4cdc1cf757a584bff982c0f748f9e9d61a4dec9b67077c95621ca1f26e3  N20.npy
+noise N20 gain=8.260->8.886 pix_sd_ratio_median=0.9986
+s2p N20 
+cm N20 cells A=1 B=3 matched=1.0000 new=2.0000 pairs=1 corr median=0.9678 p2=0.9678 min=0.9678 event_f1 median=0.7391 p2=0.7391
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20 
+s2p A2 
+cm A2 cells A=1 B=2 matched=1.0000 new=1.0000 pairs=1 corr median=0.7526 p2=0.7526 min=0.7526 event_f1 median=0.4696 p2=0.4696
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm A2 
+s2p B2 
+cm B2 cells A=1 B=2 matched=1.0000 new=1.0000 pairs=1 corr median=0.7775 p2=0.7775 min=0.7775 event_f1 median=0.6016 p2=0.6016
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm B2 
+PIPE_DONE

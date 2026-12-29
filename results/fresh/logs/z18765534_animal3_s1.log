@@ -1,0 +1,91 @@
+/kaggle/input/notebooks/<account>/lab96-b2test1/z18765534_animal3_s1.npy seed=-31 W=0 gain=3.709->5.384 corr_x=0.425->0.271 corr_y=0.420->0.267 pix_sd_ratio_median=1.3417 common=0.1319 peak=251MB
+/kaggle/input/notebooks/<account>/lab96-b2test1/z18765534_animal3_s1.npy seed=31 W=0 gain=3.709->5.382 corr_x=0.425->0.270 corr_y=0.420->0.267 pix_sd_ratio_median=1.3414 common=0.1319 peak=251MB
+step twin_noise.py z18765534_animal3_s1.npy A2.npy peak MB 251 s 16
+step twin_noise.py z18765534_animal3_s1.npy A1.npy peak MB 251 s 17
+/kaggle/input/notebooks/<account>/lab96-b2test1/z18765534_animal3_s1.npy seed=-32 W=0 gain=3.709->5.386 corr_x=0.425->0.270 corr_y=0.420->0.267 pix_sd_ratio_median=1.3412 common=0.1319 peak=251MB
+step twin_noise.py z18765534_animal3_s1.npy B2.npy peak MB 251 s 14
+/kaggle/input/notebooks/<account>/lab96-b2test1/z18765534_animal3_s1.npy seed=32 W=0 gain=3.709->5.374 corr_x=0.425->0.271 corr_y=0.420->0.267 pix_sd_ratio_median=1.3419 common=0.1319 peak=252MB
+step twin_noise.py z18765534_animal3_s1.npy B1.npy peak MB 252 s 14
+halves A1 A2 1: +0.076 [-0.009 +0.272] | 4: +0.530 [+0.022 +0.847] | 8: +0.807 [+0.144 +0.953] | 16: +0.942 [+0.497 +0.988]
+step halves.py A1.npy A2.npy peak MB 190 s 2
+halves B1 B2 1: +0.076 [-0.008 +0.271] | 4: +0.522 [+0.024 +0.844] | 8: +0.809 [+0.162 +0.953] | 16: +0.939 [+0.499 +0.987]
+step halves.py B1.npy B2.npy peak MB 190 s 2
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 135x240 frames=1000 rois=0 iscell=0 time=2s peak=806MB
+crop y0=0 x0=0 135x240 frames=1000 rois=0 iscell=0 time=2s peak=806MB
+step s2p_run.py A2.npy sA2 peak MB 806 s 22
+step s2p_run.py A1.npy sA1 peak MB 806 s 22
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 135x240 frames=1000 rois=0 iscell=0 time=2s peak=811MB
+crop y0=0 x0=0 135x240 frames=1000 rois=0 iscell=0 time=2s peak=812MB
+step s2p_run.py B1.npy sB1 peak MB 811 s 14
+step s2p_run.py B2.npy sB2 peak MB 812 s 14
+A1.npy ratio=1.586 bits=10.085 size=40844923 nb=1 enc=3.6s 8.9Mpx/s peak=13MB
+step A1.npy A1.nbc peak MB 13 s 4
+A1.nbc dec=3.7s 8.8Mpx/s peak=13MB
+step -d A1.nbc A1.back peak MB 13 s 4
+A1.npy ratio=20.004 bits=0.800 size=3239355 lossy enc=8.7s 3.7Mpx/s peak=41MB
+N20.nbl dec=1.3s 24.9Mpx/s peak=30MB
+the counted size 20.00398227424904
+step one.py A1.npy N20.npy peak MB 41 s 11
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 135x240 frames=1000 rois=0 iscell=0 time=2s peak=811MB
+step s2p_run.py N20.npy sN20 peak MB 811 s 14
+ratio N20 20.00398227424904
+ratio exact 1.5864884847499896
+1dcce1fed243f39c2e4073a85b38b142da62f6793bfd4d6f155039b05a606277  A1.npy
+59f5b355136e64bf3340652eecc4f60dac98364ed276e6d28bc9bef2083c53f2  N20.npy
+noise N20 gain=5.382->5.704 pix_sd_ratio_median=1.0049
+s2p N20 
+cm N20 cells A=6 B=5 matched=0.3333 new=0.5000 pairs=2 corr median=0.9921 p2=0.9894 min=0.9893 event_f1 median=0.9054 p2=0.8825
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20 
+s2p A2 
+cm A2 cells A=6 B=6 matched=0.3333 new=0.6667 pairs=3 corr median=0.9680 p2=0.9243 min=0.9225 event_f1 median=0.8829 p2=0.7406
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm A2 
+s2p B2 
+cm B2 cells A=5 B=8 matched=1.0000 new=0.6000 pairs=5 corr median=0.9758 p2=0.9219 min=0.9174 event_f1 median=0.8499 p2=0.7268
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm B2 
+PIPE_DONE

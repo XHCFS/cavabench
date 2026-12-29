@@ -1,0 +1,97 @@
+/kaggle/input/notebooks/<account>/lab96-e114cut/d001190_animal3_cut.npy seed=-31 W=0 gain=1.311->2.603 corr_x=0.003->0.002 corr_y=0.020->0.019 pix_sd_ratio_median=1.4117 common=0.0010 peak=4482MB
+step twin_noise.py d001190_animal3_cut.npy A2.npy peak MB 4482 s 291
+/kaggle/input/notebooks/<account>/lab96-e114cut/d001190_animal3_cut.npy seed=31 W=0 gain=1.311->2.604 corr_x=0.003->0.002 corr_y=0.020->0.019 pix_sd_ratio_median=1.4118 common=0.0010 peak=4482MB
+step twin_noise.py d001190_animal3_cut.npy A1.npy peak MB 4482 s 292
+/kaggle/input/notebooks/<account>/lab96-e114cut/d001190_animal3_cut.npy seed=32 W=0 gain=1.311->2.605 corr_x=0.003->0.002 corr_y=0.020->0.019 pix_sd_ratio_median=1.4118 common=0.0010 peak=4483MB
+step twin_noise.py d001190_animal3_cut.npy B1.npy peak MB 4483 s 254
+/kaggle/input/notebooks/<account>/lab96-e114cut/d001190_animal3_cut.npy seed=-32 W=0 gain=1.311->2.602 corr_x=0.003->0.002 corr_y=0.020->0.019 pix_sd_ratio_median=1.4117 common=0.0010 peak=4483MB
+step twin_noise.py d001190_animal3_cut.npy B2.npy peak MB 4483 s 255
+halves A1 A2 1: +0.002 [-0.057 +0.064] | 4: +0.013 [-0.073 +0.099] | 8: +0.041 [-0.056 +0.150] | 16: +0.107 [-0.017 +0.341]
+step halves.py A1.npy A2.npy peak MB 3214 s 65
+halves B1 B2 1: +0.002 [-0.057 +0.064] | 4: +0.012 [-0.073 +0.099] | 8: +0.040 [-0.056 +0.150] | 16: +0.107 [-0.021 +0.343]
+step halves.py B1.npy B2.npy peak MB 3214 s 65
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 1280x800 frames=524 rois=0 iscell=0 time=20s peak=5716MB
+crop y0=0 x0=0 1280x800 frames=524 rois=0 iscell=0 time=21s peak=5707MB
+step s2p_run.py A1.npy sA1 peak MB 5716 s 39
+step s2p_run.py A2.npy sA2 peak MB 5707 s 40
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 1280x800 frames=524 rois=0 iscell=0 time=17s peak=5760MB
+crop y0=0 x0=0 1280x800 frames=524 rois=0 iscell=0 time=16s peak=5760MB
+step s2p_run.py B2.npy sB2 peak MB 5760 s 35
+step s2p_run.py B1.npy sB1 peak MB 5760 s 35
+A1.npy ratio=2.006 bits=7.977 size=535018492 nb=1 enc=44.0s 12.2Mpx/s peak=38MB
+step A1.npy A1.nbc peak MB 38 s 54
+A1.nbc dec=37.0s 14.5Mpx/s peak=32MB
+step -d A1.nbc A1.back peak MB 32 s 61
+A1.npy ratio=20.003 bits=0.800 size=53650059 lossy enc=74.2s 7.2Mpx/s peak=103MB
+N20.nbl dec=17.0s 31.6Mpx/s peak=46MB
+the counted size 20.002811180505876
+step one.py A1.npy N20.npy peak MB 103 s 128
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 1280x800 frames=524 rois=0 iscell=0 time=15s peak=5760MB
+step s2p_run.py N20.npy sN20 peak MB 5760 s 39
+ratio N20 20.002811180505876
+ratio exact 2.0058222585697094
+7a5aa65960dc0e5365eff4436b51461743785f4df4e977751a40ccc4095032c0  A1.npy
+e8d1a4e29299bb9783edd8a90e57afbf7c0bde4e5152c401297ea7feeb7fa6ae  N20.npy
+In setting CNMFParams, non-pathed parameters were used; this is deprecated. In some future version of Caiman, allow_legacy will default to False (and eventually will be removed)
+
+crash cm A1
+In setting CNMFParams, non-pathed parameters were used; this is deprecated. In some future version of Caiman, allow_legacy will default to False (and eventually will be removed)
+
+crash cm N20
+noise N20 gain=2.604->2.606 pix_sd_ratio_median=1.0005
+s2p N20 
+cm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N20 
+s2p A2 
+cm A2 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm A2 
+s2p B2 
+cm B2 cells A=7 B=0 matched=0 new=0.0000
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm B2 
+PIPE_DONE

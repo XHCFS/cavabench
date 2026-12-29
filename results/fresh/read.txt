@@ -1,0 +1,62 @@
+d001190_animal1_cut: cm crashed on A1
+d001190_animal1_cut: cm crashed on N20
+d001190_animal3_cut: cm crashed on A1
+d001190_animal3_cut: cm crashed on N20
+d001190_animal5_cut: cm crashed on A1
+zap20240930_z36_cut: cm crashed on A1
+zap20240930_z36_cut: cm crashed on A2
+zap20240930_z36_cut: cm crashed on B1
+zap20240930_z36_cut: cm crashed on B2
+zap20240930_z36_cut: cm crashed on N20
+39 recordings, crashes: [('d001190_animal1_cut', 'crash cm A1'), ('d001190_animal1_cut', 'crash cm N20'), ('d001190_animal3_cut', 'crash cm A1'), ('d001190_animal3_cut', 'crash cm N20'), ('d001190_animal5_cut', 'crash cm A1'), ('zap20240930_z36_cut', 'crash cm N20'), ('zap20240930_z36_cut', 'crash cm A1'), ('zap20240930_z36_cut', 'crash cm A2'), ('zap20240930_z36_cut', 'crash cm B1'), ('zap20240930_z36_cut', 'crash cm B2')]
+noise two halves share over 8 pixels, lower of both pairs: median +0.061, below -0.10: none
+sizes 20.00 to 20.04, median 20.01, under 20: none
+
+THE VERDICT, all 39
+  s2p matched  31 files median d +0.1982 [+0.1572, +0.3000] floor -0.02 pass
+  s2p new      31 files median d +0.4000 [+0.3565, +0.4874] floor -0.02 pass
+  s2p corr     30 files median d +0.0799 [+0.0508, +0.1889] floor -0.005 pass
+  s2p f1       30 files median d +0.0598 [+0.0435, +0.0935] floor -0.02 pass
+  cm  matched  34 files median d +0.0634 [+0.0140, +0.1187] floor -0.02 pass
+  cm  new      34 files median d +0.1359 [+0.1039, +0.2314] floor -0.02 pass
+  cm  corr     30 files median d +0.1261 [+0.0618, +0.1694] floor -0.005 pass
+  cm  f1       30 files median d +0.0964 [+0.0786, +0.1442] floor -0.02 pass
+  fm  fm       31 files median d +0.0348 [+0.0104, +0.0736] floor -0.005 pass
+  9 of nine hold
+  all ten conditions PASS
+
+beside it, two-photon calcium alone, 9
+  s2p matched   9 files median d +0.2807 [-0.3833, +0.5403] floor -0.02 FAIL
+  s2p new       9 files median d +0.4874 [+0.3833, +0.6088] floor -0.02 pass
+  s2p corr      9 files median d +0.1395 [+0.0858, +0.6413] floor -0.005 pass
+  s2p f1        9 files median d +0.1248 [-0.0312, +0.2536] floor -0.02 FAIL
+  cm  matched   9 files median d +0.0500 [+0.0000, +0.1786] floor -0.02 pass
+  cm  new       9 files median d +0.2001 [+0.1044, +0.3095] floor -0.02 pass
+  cm  corr      7 files median d +0.1497 [+0.1139, +0.1803] floor -0.005 pass
+  cm  f1        7 files median d +0.0951 [+0.0790, +0.1375] floor -0.02 pass
+  fm  fm        9 files median d +0.0684 [+0.0348, +0.3246] floor -0.005 pass
+  7 of nine hold
+
+beside it, camera alone, 25
+  s2p matched  17 files median d +0.2062 [+0.1648, +0.4314] floor -0.02 pass
+  s2p new      17 files median d +0.3950 [+0.2894, +0.4244] floor -0.02 pass
+  s2p corr     16 files median d +0.0425 [+0.0162, +0.1235] floor -0.005 pass
+  s2p f1       16 files median d +0.0553 [+0.0383, +0.0677] floor -0.02 pass
+  cm  matched  21 files median d +0.0520 [+0.0140, +0.1123] floor -0.02 pass
+  cm  new      21 files median d +0.1039 [+0.0714, +0.1384] floor -0.02 pass
+  cm  corr     19 files median d +0.0540 [+0.0244, +0.1829] floor -0.005 pass
+  cm  f1       19 files median d +0.0799 [+0.0715, +0.1509] floor -0.02 pass
+  fm  fm       17 files median d +0.0056 [+0.0009, +0.0169] floor -0.005 pass
+  9 of nine hold
+
+beside it, where the program accepts at least ten cells
+  s2p matched  19 files +0.198 [+0.165, +0.298] 
+  s2p new      19 files +0.404 [+0.356, +0.487] 
+  s2p corr     19 files +0.140 [+0.066, +0.418] 
+  s2p f1       19 files +0.063 [+0.044, +0.125] 
+  cm  matched  23 files +0.109 [+0.052, +0.161] 
+  cm  new      23 files +0.162 [+0.110, +0.264] 
+  cm  corr     23 files +0.122 [+0.054, +0.150] 
+  cm  f1       23 files +0.095 [+0.078, +0.138] 
+  fm  fm       19 files +0.041 [+0.015, +0.283] 
+  measures that hold: 9 of 9
