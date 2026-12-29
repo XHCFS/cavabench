@@ -1,0 +1,157 @@
+/kaggle/input/datasets/<account>/lab96-t4/d001559_20250531T144231_obj-1rr4pt0.npy seed=-21 W=0 gain=0.594->1.331 corr_x=0.004->0.003 corr_y=0.004->0.004 pix_sd_ratio_median=1.4124 common=0.0070 peak=1222MB
+step twin_noise.py d001559_20250531T144231_obj-1rr4pt0.npy A2.npy peak MB 1222 s 67
+/kaggle/input/datasets/<account>/lab96-t4/d001559_20250531T144231_obj-1rr4pt0.npy seed=21 W=0 gain=0.594->1.804 corr_x=0.004->0.003 corr_y=0.004->0.004 pix_sd_ratio_median=1.4122 common=0.0070 peak=1220MB
+step twin_noise.py d001559_20250531T144231_obj-1rr4pt0.npy A1.npy peak MB 1220 s 68
+/kaggle/input/datasets/<account>/lab96-t4/d001559_20250531T144231_obj-1rr4pt0.npy seed=-22 W=0 gain=0.594->1.771 corr_x=0.004->0.003 corr_y=0.004->0.004 pix_sd_ratio_median=1.4124 common=0.0070 peak=1222MB
+step twin_noise.py d001559_20250531T144231_obj-1rr4pt0.npy B2.npy peak MB 1222 s 78
+/kaggle/input/datasets/<account>/lab96-t4/d001559_20250531T144231_obj-1rr4pt0.npy seed=22 W=0 gain=0.594->1.670 corr_x=0.004->0.003 corr_y=0.004->0.004 pix_sd_ratio_median=1.4126 common=0.0070 peak=1220MB
+step twin_noise.py d001559_20250531T144231_obj-1rr4pt0.npy B1.npy peak MB 1220 s 80
+halves A1 A2 1: +0.005 [-0.057 +0.070] | 4: -0.493 [-0.593 -0.339] | 8: +0.243 [+0.155 +0.331] | 16: +0.753 [+0.713 +0.788]
+step halves.py A1.npy A2.npy peak MB 801 s 9
+halves B1 B2 1: +0.005 [-0.057 +0.069] | 4: -0.491 [-0.594 -0.339] | 8: +0.247 [+0.158 +0.334] | 16: +0.755 [+0.713 +0.791]
+step halves.py B1.npy B2.npy peak MB 801 s 8
+kept analyses of /tmp/keep/d001559_20250531T144231_obj-1rr4pt0
+PMD with the defaults of its two-photon pipeline
+the counted size 68.8018
+bytes of its own file 34328632 size 7.3309
+components 1216
+seconds 44 on Tesla T4
+step one.py A1.npy N30.npy peak MB 61 s 11
+A1.npy ratio=2.301 bits=6.953 size=109356831 nb=1 enc=11.3s 11.1Mpx/s peak=14MB
+step A1.npy A1.nbc peak MB 14 s 13
+A1.nbc dec=8.7s 14.5Mpx/s peak=14MB
+step -d A1.nbc A1.back peak MB 14 s 9
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 512x512 frames=480 rois=0 iscell=0 time=5s peak=1923MB
+step s2p_run.py N30.npy sN30 peak MB 1923 s 19
+no movie of this codec
+step one.py A1.npy N31.npy peak MB 61 s 1
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 512x512 frames=480 rois=0 iscell=0 time=5s peak=1922MB
+step s2p_run.py N31.npy sN31 peak MB 1922 s 19
+PMD with the defaults of its two-photon pipeline
+the counted size 68.8018
+bytes of its own file 34328632 size 7.3309
+components 1216
+seconds 44 on Tesla T4
+noise variance left in the movie 0.2701 of A1's, the rest drawn again
+step one.py A1.npy N32.npy peak MB 1086 s 37
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 512x512 frames=480 rois=0 iscell=0 time=4s peak=1925MB
+step s2p_run.py N32.npy sN32 peak MB 1925 s 12
+ratio N30 68.8018
+ratio N31 
+ratio N32 68.8018
+ratio exact 2.3012576141676964
+776b3bf4e60b2697cc0b3cd091194ed7e99a9f8dd686ba40e894cf4f95dc80dc  A1.npy
+726cd435e4106c063d5605e3e453979869d3a3a769f7000a198b7ce1dc298623  N30.npy
+776b3bf4e60b2697cc0b3cd091194ed7e99a9f8dd686ba40e894cf4f95dc80dc  N31.npy
+bdcb28c4219755b193654f53984665f7e6695b215e160f8dab9311f5b0cd0ccf  N32.npy
+noise N30 gain=1.804->3.148 pix_sd_ratio_median=0.5190
+s2p N30 
+cm N30 cells A=8 B=221 matched=0 new=27.6250
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N30 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N30 
+noise N31 gain=1.804->1.804 pix_sd_ratio_median=1.0000
+s2p N31 
+cm N31 cells A=8 B=8 matched=1.0000 new=0.0000 pairs=8 corr median=1.0000 p2=1.0000 min=1.0000 event_f1 median=1.0000 p2=1.0000
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N31 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N31 
+noise N32 gain=1.804->1.457 pix_sd_ratio_median=0.9970
+s2p N32 
+cm N32 cells A=8 B=4 matched=0 new=0.5000
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N32 
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+truth N32 
+s2p A2 
+cm A2 cells A=8 B=10 matched=0 new=1.2500
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm A2 
+s2p B2 
+cm B2 cells A=16 B=7 matched=0 new=0.4375
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm B2 
+PIPE_DONE
