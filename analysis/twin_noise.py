@@ -1,7 +1,7 @@
 """replace a movie's noise with a fresh draw of the same statistics
 signal = centred running mean of W frames
 noise = Gaussian with the movie's per-pixel noise variance x (1 - 1/W) and its spatial power spectrum
-both measured on successive-frame differences, as noise_fit does
+both as local_noise.py reads them, place by place, so the noise is nowhere stronger than the recording's own
 the running mean keeps 1/W of the noise variance
 with it the total matches the movie's
 prints gain, per-pixel sd and neighbour correlations of the input and the output
@@ -15,8 +15,11 @@ so it only fills the noise the signal movie left out
 kept is the median share of the movie's noise variance that MU keeps
 W = 0 keeps the movie itself as the signal and adds noise of its full variance
 a negative SEED subtracts the draw of |SEED| instead
-the two halves have independent noise of twice the variance (data fission)
-only the two halves of one SEED do
+for one SEED, X + e and X - e each have twice the noise variance under the model
+their noise is independent when the original noise and the independent draw e
+are jointly Gaussian with matching covariance (Gaussian data fission)
+estimating covariance from the same movie leaves dependence
+matching pixel variances and one block size alone does not establish independence
 halves of different seeds share the movie's own noise, a correlation of one half
 the halves of an unsigned movie are signed when some pixels sit near 0
 an unsigned half would cut their noise off below 0
@@ -26,6 +29,7 @@ import os, resource, sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from local_noise import local_stats
 from noise_fit import diff_stats, line_fit
 
 src, dst, seed = sys.argv[1], sys.argv[2], int(sys.argv[3])
@@ -33,7 +37,7 @@ W = int(sys.argv[4]) if len(sys.argv) > 4 else 21
 mu_src = sys.argv[5] if len(sys.argv) > 5 else None
 m = np.load(src, mmap_mode="r")
 T, ly, lx = m.shape
-assert W == 0 or W % 2, "W must be odd, or 0"
+assert W == 0 and not mu_src, "only the two halves of a recording are drawn with this noise"
 assert not mu_src or np.load(mu_src, mmap_mode="r").shape == m.shape, "MU must have the shape of IN"
 B, h = 50, W // 2
 
@@ -51,7 +55,7 @@ def summary(mean, var, psd):
 
 
 mean, var, psd = diff_stats(src, B, True)
-_, var_n, psd_n = diff_stats(src, B, True, mu_src) if mu_src else (0, var * (1 - 1 / W) if W else var, psd)
+var_n, psd_n, common = local_stats(src)
 # filter that turns white noise of variance 1 into noise with this spectrum and variance 1
 filt = np.sqrt(psd_n / psd_n.mean())
 sd = np.sqrt(var_n)
@@ -80,4 +84,4 @@ g1, cx1, cy1 = summary(mean2, var2, psd2)
 pix = np.median(np.sqrt(var2[var > 0] / var[var > 0]))
 kept = np.median(1 - var_n[var > 0] / var[var > 0]) if mu_src else float("nan")
 print(f"{src} seed={seed} W={W} gain={g0:.3f}->{g1:.3f} corr_x={cx0:.3f}->{cx1:.3f} corr_y={cy0:.3f}->{cy1:.3f} "
-      f"pix_sd_ratio_median={pix:.4f} kept={kept:.4f} peak={resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024}MB")
+      f"pix_sd_ratio_median={pix:.4f} common={common:.4f} peak={resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024}MB")

@@ -13,6 +13,7 @@
 #   needs that program, make tool builds it
 # ONLY=part of a name    takes the recordings that have it, and leaves the leaderboard alone
 # HALF=validation        takes the recordings for tuning in place of the test half, and leaves the leaderboard alone
+# NOISE=first            draws the noise of the first look, which is too strong in places, and leaves the leaderboard alone
 # RUNS=folder            where the analyses go, runs when not set, one that is finished is not run again
 [ $# -eq 5 ] || { sed -n '2,/^# RUNS/p' "$0"; exit 1; }
 set -e -o pipefail
@@ -20,11 +21,11 @@ NAME=$1 SIZE=$3; export ENC=$4 DEC=$5
 [[ $NAME =~ ^[A-Za-z0-9._-]+$ ]] || { echo "a name has letters, digits, dots, dashes and underscores"; exit 1; }
 [[ $SIZE = lossless || $SIZE =~ ^[0-9]+$ ]] || { echo "SIZE is lossless or a whole number"; exit 1; }
 DATA=$(realpath "$2") HERE=$(dirname "$(realpath "$0")")/..
-RUNS=$(realpath -m "${RUNS:-$HERE/runs}")/$NAME HALF=${HALF:-test} OUT=results/codecs/$NAME
+RUNS=$(realpath -m "${RUNS:-$HERE/runs}")/$NAME HALF=${HALF:-test} NOISE=${NOISE:-corrected} OUT=results/codecs/$NAME
 . "$HERE/analysis/python.sh"
 cd "$HERE"
 mkdir -p "$RUNS"
-if [ -z "$ONLY" ] && [ "$HALF" = test ]; then mkdir -p "$OUT"; else OUT=$RUNS; fi
+if [ -z "$ONLY" ] && [ "$HALF" = test ] && [ "$NOISE" = corrected ]; then mkdir -p "$OUT"; else OUT=$RUNS; fi
 list=$("$PY" benchmark/settings.py "$HALF" "$ONLY")
 if [ "$SIZE" = lossless ]; then
   echo "file,raw_bytes,comp_bytes,exact" > "$RUNS/lossless.csv"
@@ -48,10 +49,13 @@ else
   # the frozen scripts call the program beside them, so they get a folder in which it is your codec
   # the exact copy that they also ask for is made by the program of the paper
   rm -rf "$RUNS/scripts"; cp -r analysis "$RUNS/scripts"
+  # only the noise, the corrected pipe.sh stores with one.py and not with a codec of yours
+  cp analysis/historical/pipe.sh "$RUNS/scripts/"
+  [ "$NOISE" != first ] || cp analysis/historical/twin_noise.py "$RUNS/scripts/"
   mv "$RUNS/scripts/nbl" "$RUNS/scripts/lossless"
   printf '#!/bin/bash\nexec "%s" "%s" "$@"\n' "$PY" "$PWD/benchmark/run_codec.py" > "$RUNS/scripts/nbl"
   chmod +x "$RUNS/scripts/nbl"
-  SCRIPTS="$RUNS/scripts" RUNGS=$SIZE analysis/run.sh "$DATA" "$HALF" "$RUNS/N$SIZE" "$ONLY"
+  NOISE=$NOISE SCRIPTS="$RUNS/scripts" RUNGS=$SIZE analysis/run.sh "$DATA" "$HALF" "$RUNS/N$SIZE" "$ONLY"
   [ -n "$CM_PY" ] || { echo "without CM_PY there is no CaImAn and no verdict, the logs are in $RUNS/N$SIZE"; exit; }
   cut -d' ' -f1 <<< "$list" | sed 's|.*/||' > "$RUNS/names.txt"
   "$PY" analysis/metrics_tsv.py "$RUNS/N$SIZE" "$RUNS/names.txt" "$OUT/m_N$SIZE.tsv" "$OUT/r_N$SIZE.tsv" "N$SIZE"

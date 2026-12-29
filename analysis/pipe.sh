@@ -3,8 +3,9 @@
 # A1 = the recording plus a noise draw, A2 = the recording minus it
 # B1 and B2 = the same with a second draw
 # A2 is a second recording of A1, and B2 of B1
-# N20 = A1 written by the C program nbl at 20 times smaller and decoded from that file by a second process
-# RUNGS = the sizes, "20" when not set
+# their noise is drawn place by place, and `halves` lines say how much of it two halves share
+# N20 and the others = A1 as the stores of one.py give it back
+# RUNGS = "20 10 2 3 20.0 20.00" when not set
 # prints `ratio N20 x` and `ratio exact x` from the files on disk, then the s2p, cm and fm lines
 # a truth line reads the traces of A1's cells in the store against A2, whose noise neither A1 nor the store has seen
 # an analysis folder that is already there is kept, KEEP names the folder with those of A1 to B2 and the hash of their A1
@@ -27,24 +28,23 @@ if [ "${EVERY:-1}" != 1 ]; then
   $P -c 'import numpy as np, sys; np.save("in.npy", np.load(sys.argv[1], mmap_mode="r")[::int(sys.argv[2])])' "$IN" $EVERY || exit 1
   IN=$PWD/in.npy
 fi
-RUNGS=${RUNGS:-20}
+RUNGS=${RUNGS:-20 10 2 3 20.0 20.00}
 # an analysis that crashes leaves the line `crash PROGRAM MOVIE` and the run goes on
 # on a line of its own, a progress bar may not have ended its line
 s2p() { [ -f s$1/iscell.npy ] || run $P "$T/s2p_run.py" $1.npy s$1 $FS $TAU || printf '\ncrash s2p %s\n' $1; }
 read s1 s2 <<< "${SEEDS:-11 12}"
 for j in "A1 $s1" "A2 -$s1" "B1 $s2" "B2 -$s2"; do par run $P "$T/twin_noise.py" "$IN" ${j% *}.npy ${j#* } 0; done; join
+for n in A B; do run $P "$T/halves.py" ${n}1.npy ${n}2.npy || exit 1; done
 if [ -n "$KEEP" ] && grep -q "$(sha256sum A1.npy | cut -c1-64)" "$KEEP.log"; then
   for n in A1 A2 B1 B2; do cp -r "$KEEP/s$n" "$KEEP/c$n" . || exit 1; done; echo "kept analyses of $KEEP"
 fi
 for n in A1 A2 B1 B2; do par s2p $n; done; join
 exact() { run "$T/nbl" A1.npy A1.nbc && run "$T/nbl" -d A1.nbc A1.back && cmp A1.npy A1.back && rm A1.back; }
-store() { { run "$T/nbl" A1.npy N$1.nbl $1 && run "$T/nbl" -d N$1.nbl N$1.npy; } > N$1.txt && cat N$1.txt && s2p N$1; }
-# all digits, since 19.9999 is not 20
-ratio() { $P -c 'import os, sys, numpy as np; x = np.load("A1.npy", mmap_mode="r"); print("ratio", sys.argv[1], x.size * x.itemsize / os.path.getsize(sys.argv[2]))' $1 $2; }
+store() { run $P "$T/one.py" A1.npy N$1.npy $1 > N$1.txt && cat N$1.txt && s2p N$1; }
 par exact; for r in $RUNGS; do par store $r; done; join
-for n in $(printf 'N%s ' $RUNGS); do ratio $n $n.nbl || exit 1; done
-ratio exact A1.nbc || exit 1
-sha256sum A1.npy N*.nbl N*.npy
+for n in $(printf 'N%s ' $RUNGS); do echo "ratio $n $(awk '/counted size/ {print $4}' $n.txt)"; done
+$P -c 'import os, numpy as np; x = np.load("A1.npy", mmap_mode="r"); print("ratio exact", x.size * x.itemsize / os.path.getsize("A1.nbc"))' || exit 1
+sha256sum A1.npy N*.npy
 # CaImAn can hang when one of its workers dies, so a run gets two and a half hours and one more try
 cm() {
   [ -f c$1/iscell.npy ] && return 0

@@ -2,11 +2,11 @@
 also whether the movies are the same bytes, which they are when the program and the noise are
 without the lines of CaImAn in the logs its measures are left out
 Suite2p can accept a few other cells on another processor, so small differences are no fault and nothing fails here
-usage: compare.py ROOT PUBLISHED SIZE...   PUBLISHED is results/look or results/choice, SIZE is 20, 40 or 80"""
+usage: compare.py ROOT PUBLISHED SIZE...   PUBLISHED is a folder of results that has the same noise, SIZE is 10, 20, 40 or 80"""
 import csv, pathlib, re, sys
 from metrics_tsv import KEYS, values
 
-STORED = r"([0-9a-f]{64})  (A1\.npy|N\d+\.nbl|N\d+\.npy)"
+STORED = r"([0-9a-f]{64})  (A1\.npy|N[\d.]+\.nbl|N[\d.]+\.npy)"
 
 
 def read(root, name, size):
