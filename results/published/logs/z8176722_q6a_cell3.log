@@ -1,0 +1,33 @@
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 80x80 frames=9868 rois=0 iscell=0 time=5s peak=1031MB
+step s2p_run.py A1.npy sA1 peak MB 1031 s 20
+A1.npy ratio=2.621 bits=6.104 size=48191111 nb=1 enc=3.7s 17.1Mpx/s peak=14MB
+step A1.npy A1.nbc peak MB 14 s 5
+A1.nbc dec=3.1s 20.2Mpx/s peak=14MB
+step -d A1.nbc A1.back peak MB 14 s 4
+A1.npy ratio=20.006 bits=0.800 size=6313728 lossy enc=12.1s 5.2Mpx/s peak=124MB
+N20.nbl dec=2.7s 23.6Mpx/s peak=31MB
+the counted size 20.005676519482627
+step one.py A1.npy N20.npy peak MB 124 s 21
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+crop y0=0 x0=0 80x80 frames=9868 rois=0 iscell=0 time=5s peak=1030MB
+step s2p_run.py N20.npy sN20 peak MB 1030 s 21
+ratio N20 20.005676519482627
+ratio exact 2.621031086002562
+7b11de0578c651d4509fbe97ea6ce9171c82f9c2c5026340fcd9247a61d3f8b7  A1.npy
+35cd18181b599502b96d424dc22a3b8c1a90d7ffe94eccef553336ad8adb7ee0  N20.npy
+noise N20 gain=2.331->2.333 pix_sd_ratio_median=1.0009
+s2p N20 
+cm N20 cells A=6 B=5 matched=0.8333 new=0.0000 pairs=5 corr median=0.9927 p2=0.9873 min=0.9868 event_f1 median=0.7033 p2=0.6338
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+PIPE_DONE

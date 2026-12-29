@@ -1,0 +1,51 @@
+X recordings 40 of 40
+1 size, times smaller than raw
+  size
+  X  40 files median 20.0074 [20.0055, 20.0089]
+  A1 40 files median 20.0073 [20.0056, 20.0096]
+  size, same names as X
+  X  40 files median 20.0074 [20.0055, 20.0089]
+  A1 40 files median 20.0073 [20.0056, 20.0096]
+2 share of accepted cells found again, and new cells
+  s2p overlap 0.8
+  X  34 files median 0.3881 [0.1500, 0.4795]
+  A1 26 files median 0.3166 [0.1944, 0.4600]
+  s2p overlap 0.5
+  X  34 files median 0.5278 [0.3500, 0.6690]
+  A1 26 files median 0.5000 [0.3056, 0.5756]
+  s2p new
+  X  34 files median 0.4418 [0.3333, 0.4812]
+  A1 26 files median 0.4035 [0.3003, 0.5228]
+  s2p overlap 0.8, same names as X
+  X  34 files median 0.3881 [0.1500, 0.4795]
+  A1 26 files median 0.3166 [0.1944, 0.4600]
+  cm overlap 0.8
+  X  34 files median 0.3541 [0.1000, 0.5000]
+  A1 31 files median 0.5000 [0.2500, 0.6667]
+  cm overlap 0.5
+  X  34 files median 0.6039 [0.4000, 0.6795]
+  A1 31 files median 0.6667 [0.5000, 0.8333]
+  cm new
+  X  34 files median 0.4145 [0.2857, 0.5000]
+  A1 31 files median 0.3333 [0.0000, 0.5000]
+  cm overlap 0.8, same names as X
+  X  34 files median 0.3541 [0.1000, 0.5000]
+  A1 31 files median 0.5000 [0.2500, 0.6667]
+3 correlation of matched traces, and of fixed-mask traces over 4 frames
+  s2p corr
+  X  34 files median 0.8671 [0.7797, 0.8899]
+  A1 26 files median 0.7769 [0.7381, 0.7917]
+  cm corr
+  X  34 files median 0.9326 [0.9040, 0.9546]
+  A1 31 files median 0.9369 [0.8984, 0.9689]
+  fm bin4
+  X  34 files median 0.9461 [0.9362, 0.9680]
+  A1 26 files median 0.9479 [0.8972, 0.9641]
+4 pixel noise of the store over X, and variance of cell traces over X
+  pix_sd
+  X  40 files median 1.0010 [1.0005, 1.0015]
+  A1 40 files median 1.0008 [1.0004, 1.0010]
+  tvar
+  X  34 files median 1.0034 [0.9981, 1.0172]
+  A1 26 files median 1.0074 [0.9945, 1.0533]
+A1 run: look_corrected m_N20.tsv r_N20.tsv and logs, all 40 unless marked same names

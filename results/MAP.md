@@ -104,3 +104,12 @@ With the 40 files in `data/test`, the equivalent benchmark command is
 `python3 benchmark/baselines.py runs/blosc-typed.csv zarr2_blosc $(find data/test -name '*.npy' | sort)`
 after creating `runs/`. The paired report was made by
 `python3 ../analyses/blosc.py data/test` in the revision workspace.
+
+## The store on the published recordings (arXiv v2, Results)
+
+The rule, written before the run, is `results/published/x-rule.md` (hash in `x-rule.sha256`).
+The pipeline is the frozen one with only `pipe.sh` changed (`analysis/supplement/published/pipe.sh`, changes in `CHANGES.md`, hashes in `plx.sha256`).
+`results/published/logs/` holds the log of each of the 40 recordings.
+`read.txt` is the one reading by `read_x.py`.
+`recount.txt` gives the same medians from the `s2p N20` and `cm N20` lines of the logs, because `read_x.py` runs the Suite2p matcher on the CaImAn folders.
+Its rows marked "same names as X" repeat the full rows and are not a paired comparison.

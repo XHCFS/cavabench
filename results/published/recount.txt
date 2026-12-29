@@ -1,0 +1,10 @@
+recount of reading X from the pipe.sh lines of the logs, because read_x.py runs the Suite2p matcher on CaImAn folders
+s2p found again 0.8 0.388 [0.150, 0.479] n=34
+s2p found again 0.5 0.528 [0.350, 0.669] n=34
+s2p new 0.442 [0.333, 0.481] n=34
+s2p corr 0.867 [0.780, 0.890] n=34
+cm found again 0.8 0.354 [0.100, 0.500] n=34
+cm found again 0.5 0.604 [0.400, 0.671] n=34
+cm new 0.414 [0.286, 0.500] n=34
+cm corr 0.933 [0.904, 0.955] n=34
+20 values missing, given 0: [('s2p', 'sub-sub-03_ses-20250831T190855', 'pairs'), ('s2p', 'sub-sub-03_ses-20250831T190855', 'corr median'), ('s2p', 'sub-sub-09_ses-20250831T190904', 'pairs'), ('s2p', 'sub-sub-09_ses-20250831T190904', 'corr median'), ('s2p', 'sub-sub-10_ses-20250831T190905', 'pairs'), ('s2p', 'sub-sub-10_ses-20250831T190905', 'corr median')]

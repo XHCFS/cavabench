@@ -1,0 +1,37 @@
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 512x512 frames=480 rois=0 iscell=0 time=6s peak=1932MB
+step s2p_run.py A1.npy sA1 peak MB 1932 s 19
+A1.npy ratio=2.816 bits=5.681 size=89353187 nb=1 enc=11.3s 11.1Mpx/s peak=14MB
+step A1.npy A1.nbc peak MB 14 s 11
+A1.nbc dec=5.4s 23.1Mpx/s peak=14MB
+step -d A1.nbc A1.back peak MB 14 s 6
+A1.npy ratio=20.004 bits=0.800 size=12580372 lossy enc=26.7s 4.7Mpx/s peak=109MB
+N20.nbl dec=4.5s 28.2Mpx/s peak=65MB
+the counted size 20.00403803639511
+step one.py A1.npy N20.npy peak MB 109 s 32
+pynwb not installed, save_nwb, read_nwb, and nwb_to_binary will not work. Install with: pip install pynwb
+/tmp/env/py/lib/python3.13/site-packages/suite2p/detection/sparsedetect.py:513: UserWarning: Spatial scale estimation failed.  Setting spatial scale to 1 in order to continue.
+  warn(
+crop y0=0 x0=0 512x512 frames=480 rois=0 iscell=0 time=5s peak=1931MB
+step s2p_run.py N20.npy sN20 peak MB 1931 s 14
+ratio N20 20.00403803639511
+ratio exact 2.8164439171039306
+8512a6e2ae65b0d3e93cfa30641b211ba67ff901893f70d44466b9d238310928  A1.npy
+bcad83c1ece6bb15f7753ed255bdd145f96b8d5c061519a10c4dfd780cf15a4d  N20.npy
+noise N20 gain=0.594->2.330 pix_sd_ratio_median=1.0103
+s2p N20 
+cm N20 cells A=624 B=403 matched=0.0016 new=0.6442 pairs=61 corr median=0.9593 p2=-0.8234 min=-0.8936 event_f1 median=0.6620 p2=0.1611
+Traceback (most recent call last):
+  File "/tmp/pipeline/fixed_mask.py", line 55, in <module>
+    a, b = traces(m1), traces(m2)
+           ~~~~~~^^^^
+  File "/tmp/pipeline/fixed_mask.py", line 47, in traces
+    out.append(np.stack([x[:, i].sum(1, dtype=np.int64) for i in idx], 1))
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/env/py/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+fm N20 
+PIPE_DONE
