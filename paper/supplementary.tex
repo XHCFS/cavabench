@@ -24,6 +24,9 @@
 \setcounter{table}{0}
 \renewcommand{\thetable}{S\arabic{table}}
 \renewcommand{\theHtable}{S\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
 
 \subsection*{Supplementary Note 1. Stores tried on the tuning half}
 The fair rule judges a decoded movie by whether the analysis finds it no further from the original than a second recording.
@@ -118,15 +121,15 @@ No Suite2p cell was matched in any comparison on these fields, so at 0.07 to 0.1
 Photon-counting recordings need a second recording built in the photon domain, and on small photon-starved fields the fair rule tests trace fidelity but not cell identity.
 
 \subsection*{Supplementary Note 4. The first run of the second store and two further codecs}
-This note is a historical reading.
+This note is a historical reading. % SRC: /home/lab/work/JOURNAL.md
 The first run of the second store on the test half used second recordings whose noise was too strong on 17 of the 40 recordings (Methods).
-The 40-times verdict in Table~\ref{tab:planned} is from that first noise and was not repeated with the corrected noise.
+The 40-times verdict in Table~\ref{tab:planned} is from that first noise and was not repeated with the corrected noise. % SRC: /home/lab/work/JOURNAL.md
 Table~\ref{tab:planned} gives its result at both sizes.
 Two further programs for the verdict, each with its own matching of cells and written from the rule alone, gave the same result for every condition.
 In this run the 31 two-photon recordings read alone missed one measure at 20 times, the cells CaImAn found again (median 0.083, lower end of the interval $-0.056$).
 In the second run they met it (median 0.167, lower end 0.000).
 
-Table~\ref{tab:codecs} gives the two codecs that are not in Table 5 of the main text, read in the second run with the corrected noise.
+Table~\ref{tab:codecs} gives the two codecs that are not in Table 2 of the main text, read in the second run with the corrected noise.
 We had also read all four codecs with the first noise and our fit of the gain (Methods).
 With that noise the Anscombe codec missed one of the nine measures, the cells CaImAn found again (median 0.000, 95\% interval $-0.072$ to 0.063).
 Steps of half the noise met all nine, and x265 failed six of them both on the values and on their transform.
@@ -142,8 +145,8 @@ The codec is not shown to be harmless on the recordings themselves either.
 The number of regions changed by 3 and 5\% on the two validation recordings, but only 42 and 45\% of them were found again at an overlap of 0.8, and on three small tuning recordings \citep{dandi000625} it rose from 23 to 28, from 29 to 34 and from 40 to 49.
 
 \begin{table}[t]
-\caption{Historical reading: the second store on the 40 test recordings in its first run, with the noise drawn before its correction.
-Entries, limits and marks are as in Table 5 of the main text.}
+\caption{Historical reading: the second store on the 40 test recordings in its first run, with the noise drawn before its correction. % SRC: /home/lab/work/JOURNAL.md
+Entries, limits and marks are as in Table 2 of the main text.}
 \label{tab:planned}
 \centering
 \resizebox{\linewidth}{!}{%
@@ -170,7 +173,7 @@ Same masks & trace correlation & 25 & 0.361 (0.306 to 0.813) & 0.295 (0.202 to 0
 \caption{Two further codecs on the 40 test recordings, with the corrected noise.
 x265 codes the values after the Anscombe transform at the best quality that is at least 20 times smaller than raw.
 The other codec rounds every pixel in steps of half of its own noise standard deviation.
-Entries, limits and marks are as in Table 5 of the main text.}
+Entries, limits and marks are as in Table 2 of the main text.}
 \label{tab:codecs}
 \centering
 \resizebox{\linewidth}{!}{%
@@ -333,7 +336,7 @@ Second store, 80 times & $-0.151$ ($-0.229$ to $-0.046$)* & 0.255 (0.000 to 0.47
 
 \begin{table}[t]
 \caption{How often a second recording itself meets the fair rule.
-The low share of draws in which all nine measures held is low power of the rule at equality.
+The low share of draws in which all nine measures held is low power of the rule at equality. % SRC: /home/lab/work/helper/null.txt
 In each of 2,000 draws the store was replaced by one of the two second recordings, chosen by chance for each recording and program, and judged against the mean of both.
 Entries are the share of draws in which a measure held.
 A recording in which only one of the two is defined counts as no difference, the kindest choice.
@@ -395,12 +398,12 @@ Fixed masks & trace correlation & 0.020 [0.012, 0.041] & 0.069 [0.041, 0.183] \\
 \end{table}
 
 \subsection*{Supplementary Table S9. Construction of every recording}
-Table~\ref{tab:recordings} lists every recording of the benchmark file \texttt{recordings.tsv}.
-The series is the path read in the NWB file, or the TIFF path when the source is a TIFF.
-A dash means that the whole frame was kept.
-The plane field is the one in that file, and the reader uses the number after the colon as the plane index on the named axis.
-The frame step is how many source frames make one kept frame, and frames kept is the length of the array that was stored.
-Frames were taken from the first frame on.
+Table~\ref{tab:recordings} lists every recording of the benchmark file \texttt{recordings.tsv}. % SRC: cavabench/benchmark/recordings.tsv
+The series is the path read in the NWB file, or the TIFF path when the source is a TIFF. % SRC: cavabench/benchmark/fetch.py
+A dash means that the whole frame was kept. % SRC: cavabench/benchmark/recordings.tsv
+The plane field is the one in that file, and the reader uses the number after the colon as the plane index on the named axis. % SRC: cavabench/benchmark/fetch.py
+The frame step is how many source frames make one kept frame, and frames kept is the length of the array that was stored. % SRC: cavabench/benchmark/recordings.tsv
+Frames were taken from the first frame on. % SRC: cavabench/benchmark/README.md
 
 \begin{landscape}
 {\tiny
@@ -486,6 +489,379 @@ validation & d002021\_1028\_k2 & dandi002021 & acquisition/TwoPhotonSeries/data 
 \bottomrule
 \end{longtable}}
 \end{landscape}
+
+\subsection*{Supplementary Table S10. Penalized matrix decomposition under the fair rule}
+\begin{table}[t]
+\caption{Penalized matrix decomposition under the fair rule on the test recordings.
+The three readings are its defaults (30) on 40 recordings, 20 times (31) on 36 recordings, and its defaults with the noise drawn again (32) on 40 recordings.
+Each cell is the median difference over recordings with its interval, and whether the condition held.
+Rows are named as in Table 2 of the main text.}
+\label{tab:pmd}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Program & Measure & its defaults (30) & 20 times (31) & its defaults, noise drawn again (32) \\
+\midrule
+Suite2p & cells found again & $-0.0312$ [$-0.4421$, $+0.0000$] FAIL & $-0.0312$ [$-0.4421$, $+0.0000$] FAIL & $+0.0000$ [$-0.4374$, $+0.0000$] FAIL \\
+Suite2p & new cells & $+0.4193$ [$-1.7500$, $+0.5834$] FAIL & $-0.3663$ [$-1.4722$, $+0.5353$] FAIL & $+0.6183$ [$+0.5200$, $+0.7188$] pass \\
+Suite2p & trace correlation & $-0.0543$ [$-0.3653$, $-0.0517$] FAIL & $-0.0543$ [$-0.3653$, $-0.0517$] FAIL & $-0.0490$ [$-0.0541$, $-0.0233$] FAIL \\
+Suite2p & event F1 & $-0.5747$ [$-0.9025$, $-0.3177$] FAIL & $-0.5747$ [$-0.9025$, $-0.3177$] FAIL & $-0.5455$ [$-0.8889$, $-0.0712$] FAIL \\
+CaImAn & cells found again & $-0.0556$ [$-0.2500$, $+0.0000$] FAIL & $-0.0556$ [$-0.2500$, $+0.0000$] FAIL & $-0.0395$ [$-0.0833$, $+0.0000$] FAIL \\
+CaImAn & new cells & $-2.0000$ [$-3.8750$, $-0.5526$] FAIL & $-3.0000$ [$-5.3030$, $-0.8334$] FAIL & $+0.1666$ [$+0.0000$, $+0.3438$] pass \\
+CaImAn & trace correlation & $+0.1169$ [$+0.0271$, $+0.1763$] pass & $+0.1075$ [$+0.0195$, $+0.1679$] pass & $-0.0052$ [$-0.0274$, $+0.0320$] FAIL \\
+CaImAn & event F1 & $-0.0427$ [$-0.2329$, $-0.0179$] FAIL & $-0.0452$ [$-0.2017$, $-0.0006$] FAIL & $-0.0077$ [$-0.0727$, $+0.0309$] FAIL \\
+Same masks & trace correlation & $+0.0260$ [$-0.0321$, $+0.0927$] FAIL & $+0.1632$ [$+0.1237$, $+0.1841$] pass & $-0.0319$ [$-0.0394$, $-0.0135$] FAIL \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+
+\subsection*{Supplementary Note G. The first store}
+The 40 test recordings, analysed with the first store, showed the same disagreement of Suite2p and CaImAn on a second recording (Fig.~\ref{fig:disagree}).
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/disagree.pdf}
+\caption{\textbf{Historical reading: Suite2p and CaImAn do not repeat their own result on a second recording of the same activity.}
+This figure is from the first store, with the noise drawn before its correction. % SRC: cavabench/results/first/m.tsv
+The upper panels show the share of the original's cells that each program found again in a simulated second recording, and the lower panels the median correlation of the traces of matched cells.
+Each position on the horizontal axis is one of the 40 test recordings, grouped by lab, and recordings without a cell to compare have no mark.
+Dots are second recordings with noise of their own, and rings are those that share half of their noise with the original, which makes them look too similar.
+In the 19 grey recordings the noise was cut off at the dark level, and their values are not a valid comparison.
+Dashed lines mark what the strict rule asks of a store.
+With independent noise and without the grey recordings, Suite2p found a median of 0\% of its cells again (11 recordings) and CaImAn 25\% (17 recordings), and no trace correlation reached 0.99.
+Wherever 98\% of the cells were found again the original had a single cell.}
+\label{fig:disagree}
+\end{figure}
+
+Our first lossy store followed the usual description of such a recording, a set of cells on a slow background with noise on top.
+It kept up to three components for each cell neighbourhood, a low-rank background fitted patch by patch \citep{pmd,gavish2017} and the pixels around each cell.
+The rest of the slow signal was kept as averages over small blocks of pixels and half of the indicator's decay time, and the faster noise was drawn again on decoding.
+The designs tried on the tuning recordings before it are described in Supplementary Note 1.
+
+We fixed the store, the analysis settings and the pass rule before any test recording was read, and then ran the store once on all 40 test recordings.
+The rule asked for a median size at least 20 times smaller than raw, and for nine measures of the analysis that are no worse than in a second recording (Methods).
+
+The store failed one of the ten conditions (Table~\ref{tab:test}, Fig.~\ref{fig:first}).
+In the median recording CaImAn found as many of the reference's cells again in the store as in a second recording, but the 95\% interval reached 0.125 below it, where 0.02 was allowed.
+The loss was largest on the camera voltage recordings \citep{zenodo8176722}, with a median of 0.35 over the six that could be compared, and in three of them CaImAn accepted no component in the decoded movie.
+The other nine conditions passed.
+The median size was 75.4 times smaller than raw (95\% interval 51 to 108), with a range of 4.2 to 163 times, and 11 of the 40 recordings stayed under 20 times.
+A second program for the verdict, written without reading the first, gave the same numbers.
+
+\begin{table}[t]
+\caption{The fair rule on the 40 test recordings, one run.
+For each measure the difference is the store's value minus the mean of two simulated second recordings, signed so that higher is better.
+The table gives the median over recordings with its 95\% bootstrap interval.
+A condition passes when the lower end of the interval is at or above the limit.
+Used is the number of recordings in which the measure is defined, which needs at least one accepted or matched cell.}
+\label{tab:test}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrl}
+\toprule
+Program & Measure & Used & Median & 95\% interval & Limit & \\
+\midrule
+CaImAn & cells found again & 29 & 0.000 & $-0.125$ to 0.000 & $-0.02$ & fail \\
+CaImAn & new cells & 29 & 0.250 & 0.136 to 0.500 & $-0.02$ & pass \\
+CaImAn & trace correlation & 13 & 0.089 & 0.025 to 0.106 & $-0.005$ & pass \\
+CaImAn & event F1 & 13 & 0.065 & 0.032 to 0.141 & $-0.02$ & pass \\
+Suite2p & cells found again & 24 & 0.064 & 0.000 to 0.125 & $-0.02$ & pass \\
+Suite2p & new cells & 24 & 0.267 & 0.100 to 0.323 & $-0.02$ & pass \\
+Suite2p & trace correlation & 13 & 0.630 & 0.281 to 0.649 & $-0.005$ & pass \\
+Suite2p & event F1 & 13 & 0.000 & 0.000 to 0.000 & $-0.02$ & pass \\
+Same masks & trace correlation & 24 & 0.462 & 0.221 to 0.654 & $-0.005$ & pass \\
+\midrule
+ & times smaller than raw & 40 & 75.4 & 51.3 to 107.6 & 20 & pass \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/fair_first.pdf}
+\caption{\textbf{Historical reading: the first store under the fair rule, recording by recording.}
+This figure is the first store, with the noise drawn before its correction. % SRC: cavabench/results/first/m.tsv
+Each panel is one of the nine measures of the analysis.
+A dot is one test recording, in the row and colour of its lab, and gives the store's value less the mean of two simulated second recordings.
+The sign of new cells is turned, so that further right is closer to the original in every panel.
+The lowest row is the median over recordings with its 95\% bootstrap interval (10,000 resamples), and the dashed line is the limit.
+A measure fails when its interval reaches below the limit, and its median is then drawn open.
+In 19 of the 40 recordings the noise of the second recordings was cut off, so the figure shows the verdict as it was read and is not a fair test of those recordings.}
+\label{fig:first}
+\end{figure}
+
+Table~\ref{tab:lab} splits the same run by lab.
+The median size went from 5.4 times smaller than raw in the brain-wide fly recordings \citep{dandi000727} to 154.7 times in the voltage recordings of single cells with paQuasAr6a \citep{zenodo8176722}.
+In the ten mouse recordings of one lab \citep{dandi000168}, none of which had halves that were cut off, the median share of cells found again was at least as high in the store as in a second recording with both programs.
+
+\begin{table}[t]
+\caption{The test run by lab, a reading the rule did not ask for.
+Cut is the number of recordings whose simulated second recordings were cut off at the dark level, where the comparison with a second recording is not valid.
+Times smaller is the median over the recordings with its range.
+For each program, used is the number of recordings in which the share of cells found again is defined, followed by the median share in the store and in a second recording (mean of two).}
+\label{tab:lab}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+ & & & \multicolumn{2}{c}{Times smaller} & \multicolumn{3}{c}{Suite2p, cells found again} & \multicolumn{3}{c}{CaImAn, cells found again} \\
+Recordings & Files & Cut & Median & Range & Used & Store & Second & Used & Store & Second \\
+\midrule
+Mouse, calcium \citep{dandi000168} & 10 & 0 & 72.3 & 35.8 to 112.6 & 8 & 0.08 & 0.03 & 9 & 0.25 & 0.25 \\
+Fly, calcium \citep{dandi001565} & 10 & 9 & 110.1 & 14.5 to 132.3 & 4 & 0.00 & 0.00 & 3 & 0.00 & 0.00 \\
+Fly, calcium \citep{dandi000727} & 9 & 9 & 5.4 & 4.2 to 6.8 & 9 & 0.68 & 0.50 & 9 & 0.00 & 0.00 \\
+Mouse, adaptive optics \citep{dandi000454} & 2 & 1 & 41.0 & 19.0 to 63.0 & 2 & 0.32 & 0.32 & 2 & 0.42 & 0.60 \\
+Mouse, cortex \citep{dandi001559} & 2 & 0 & 94.4 & 71.8 to 117.1 & 0 & -- & -- & 0 & -- & -- \\
+Camera, paQuasAr6a \citep{zenodo8176722} & 6 & 0 & 154.7 & 140.5 to 163.1 & 1 & 1.00 & 1.00 & 5 & 0.00 & 0.83 \\
+Camera, SomArchon \citep{zenodo8176722} & 1 & 0 & 71.1 & -- & 0 & -- & -- & 1 & 0.50 & 0.38 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Some of the passed conditions rest on recordings in which Suite2p did not mark neurons.
+In the nine fly recordings of one lab \citep{dandi000727} it accepted 1,366 to 2,710 regions with a median size of two pixels.
+In one of them a single pixel carried more than half of a region's signal in 94\% of its brightest frames.
+These nine were 9 of the 24 recordings behind the Suite2p conditions on cells and 9 of the 13 behind those on traces and events, and they had the smallest size ratios, 4.2 to 6.8.
+In an unplanned reading without them, the Suite2p conditions on new cells, traces and events failed as well.
+CaImAn accepted a median of 3 cells in the 29 recordings where it accepted any, so in most of them a single cell changed the share by more than a tenth.
+
+After the verdict we found two faults in the simulated second recordings.
+One of the two shared half of its noise with the reference, which made the rule stricter than intended.
+In 19 of the 40 recordings the dark level was so close to zero that the subtracted noise was cut off there, and neither half was then a valid recording.
+CaImAn's condition also failed with the independent half alone and on the 21 recordings without this cut-off, so the verdict did not change.
+No value of the 19 recordings should be read as the result of a fair test, and both faults have been corrected since.
+A third fault, found after the second store had been run, made the rule too lenient on 17 of the 40 recordings (Supplementary Note H).
+It cannot have caused the failure, but the nine conditions that passed were not read again with the corrected noise.
+
+\subsection*{Supplementary Note H. History of the readings}
+We then measured how often Suite2p and CaImAn repeat their own result on a second recording of the same activity, and made this the standard for a lossy store.
+For a recording $X$ we drew Gaussian noise $e$ with the noise variance of each pixel and the correlation between neighbouring pixels, both estimated from the differences of successive frames.
+The two halves were $A_1 = X + e$ and $A_2 = X - e$.
+We built a benchmark of 48 public recordings, measured the lossless baselines on all of them, and wrote a lossless predictive codec.
+One store that keeps the cells and redraws the noise was run on the 40 test recordings and failed that standard on one of ten conditions.
+A second store, which keeps every value with a coarse step, was chosen on 19 further recordings and written as a program with a documented file format.
+Every lossy store was built from $A_1$, the recording with added noise. % SRC: cavabench/analysis/pipe.sh
+It met the standard on these noisier copies of the test recordings at 20 times smaller than $A_1$, where the Anscombe codec used in the field met the same measures of the analysis at 4.5 times. % SRC: cavabench/analysis/pipe.sh
+At 20 times two conditions failed when cells were matched at a mask overlap of 0.5.
+The test half was read more than once, so these readings are repeated evaluation on a fixed benchmark. % SRC: cavabench/rules/5-the-one-look.md
+
+When the first store was run on the test half, the second comparison was $A_3 = X - e'$ with another draw $e'$, which shares half of its noise with $A_1$.
+The pairs of Table 1 are two complete pairs, each with its own reference.
+For the first store, for the choice of the second one and for its first run on the test half, the correlation of $e$ came from one power spectrum of the whole frame.
+After that run we compared the drawn noise with the recording's own in sums over blocks of pixels, where the own noise was measured by third differences of successive frames.
+For single pixels the two variances agreed within 1.2\% on all 40 test recordings.
+Over blocks of 8 by 8 pixels, about the size of a cell, the drawn variance was a median 1.07 times the recording's own (range 0.97 to 2.49) and more than 1.10 times on 17 recordings.
+It was a median 1.08 times the own on the tuning recordings (range 1.05 to 1.38) and 1.21 times on the 19 validation recordings (0.91 to 17.2), with more than 1.10 times on 2 and 12 of them.
+The spectrum of a whole frame also holds whatever flickers or moves in a few places, and noise drawn from it carries this to every place.
+The noise of the two halves is then negatively correlated, which makes them less alike than two recordings and the rule too lenient.
+After the last run on the test half we read the tuning and validation recordings of Table 1 and Table~\ref{tab:second-store} again with the corrected noise.
+On one of these 27 recordings the noise of the two halves correlated at $-0.11$ over blocks of 8 by 8 pixels, where we had set $-0.10$ as the limit, and every verdict is the same without it.
+
+\subsubsection*{Choice of the second store}
+The 19 validation recordings were selected from file headers alone.
+They hold raw 16-bit values of more than 400 frames and come from datasets whose labs are not in the test half.
+Eleven of them have, some after keeping only one frame in several, transients shorter than three frames, because 27 of the 40 test recordings are that fast.
+For each version we counted, measure by measure, the share of the recordings on which the store lay within the limits of the fair rule, and a version was as good as its smallest share.
+The better version was to be used, and no test recording was to be read again if its smallest share stayed below 0.65.
+
+\subsubsection*{The program and its prototype}
+The second store was designed as a prototype in NumPy, and the files reported here were written by a C program.
+Before any held-out recording was read with it, the program had to agree with the prototype on the 19 validation recordings under four conditions that were written down first.
+At least 99.9\% of the decoded values had to lie within one count of the prototype's when both started from the same stored numbers.
+Every file had to reach the requested size and decode to the same movie on two machines.
+None of the nine medians could be lower than the prototype's by more than the limit of the fair rule, and the same had to hold for means over four draws of the random offsets.
+An earlier form of this last condition made no allowance for chance and failed three times.
+Two equal programs would have failed it about once in five times, so we replaced it by one that also asks for a difference of more than twice its standard error, which is a softer condition.
+The comparison found two errors in the program.
+It measured the noise filters from too few frames on the 7 recordings with more than 65,536 pixels per frame, and it took the outer points of a band's distribution from the nearest value where the prototype interpolates, which moved two points of one recording by more than the condition allows.
+Both were repaired, and all 19 recordings were run again after each repair.
+
+\subsubsection*{The two runs on the test half}
+The test half was read more than once.
+The first store was run on 26 December 2026 under a rule written that day. % SRC: cavabench/rules/1-first-store.md
+The second store was chosen on 19 validation recordings on 27 December 2026 with the noise drawn before its correction. % SRC: cavabench/rules/2-choice-of-the-store.md
+The sizes that the first run of the second store could read were fixed on 27 December 2026. % SRC: cavabench/rules/3-larger-sizes.md
+The C program was compared with the prototype under a rule written on 27 December 2026. % SRC: cavabench/rules/4-the-program-is-the-design.md
+The first run of the second store on the test half used a rule written on 27 December 2026 and was read on 28 December 2026. % SRC: cavabench/rules/5-the-one-look.md
+After that run the noise was found too strong, and a second run with corrected noise used a rule written on 28 December 2026 at 12:40. % SRC: /home/lab/work/JOURNAL.md
+These readings are repeated evaluation on a fixed benchmark. % SRC: cavabench/rules/5-the-one-look.md
+The rule for the first run was written before any test recording was read with the second store, and it named the claim (20 times smaller than raw), the order of the sizes, the noise draws and the treatment of crashes and of files that cannot reach a size.
+The hashes of the program, of all scripts and of the lists of files were recorded first, and the scripts refused to run when one of them had changed.
+A larger size was admitted only when at least 65\% of the validation recordings lay within the limits in every measure, which let in 40 times and not 80 times.
+Before anything was read we gave a pass at 20 times a probability of 70\% and a pass at 40 times one of 30\%, which we had lowered from 45\% after the last validation run.
+No program crashed, and every file reached both sizes.
+The script that collects the results was stopped once, before it had computed anything, by a restart of the service it ran in.
+It was started again unchanged and read the results once.
+
+The second run used the corrected noise with the same recordings, random seeds, program, settings and limits.
+Its rule was written before the run as well, and it fixed what this paper would say if the conditions held at 20 times, at 10 times only, or at neither.
+We gave a pass at 20 times a probability of 50\%.
+Before any analysis was read, the noise of the two halves of every pair had to correlate at no less than $-0.10$ over blocks of 8 by 8 pixels.
+The lowest value was $-0.03$, against $-0.28$ on a recording of the first run.
+On one of the two recordings made without laser light the frames differ by a stripe pattern that this noise model does not draw, and the verdict is the same without it.
+With the corrected noise the nine measures of the store at 20 times moved by a median of 0.09 or less over the recordings, and only the trace correlation in CaImAn moved by more than chance ($-0.010$, 95\% interval $-0.026$ to $-0.002$).
+
+\subsubsection*{Lossless checks moved from the main text}
+The Python mapping of that pipeline preserved every bit in synthetic tests of both pixel layouts and all five shifts. % SRC: analyses/SUMMARY.md
+The code does not record FFmpeg's negotiated pixel format or intermediate checksums, so it cannot identify conversion or libx265 as the cause of the ten failures. % SRC: analyses/SUMMARY.md
+Passing typed 16-bit arrays to Blosc with the same settings raised its median compression from 1.01 times to 1.40 times, and all 40 test recordings were restored exactly. % SRC: analyses/SUMMARY.md
+Blosc won on none of them, JPEG XL remained the best baseline on 37, and secondtake still beat the best baseline on 25. % SRC: analyses/SUMMARY.md
+
+\subsubsection*{The earlier run of today's codecs}
+These codecs had been run on the test half once before, with the first noise and with the package's own estimates of the gain and the dark level, made on $A_1$.
+The Anscombe codec then failed three of the nine measures, the cells found again, the new cells and the events of Suite2p, at a median 4.2 times smaller than raw.
+The estimator is not made for a copy with twice the noise and with values below zero, so we repeated the run with our fit, with which the codec did better.
+In the first run the search for the quality of x265 had also ended early on 13 of 80 files, which were then up to 63 times and in one case 5,124 times smaller than raw.
+
+\subsubsection*{Choice on the 19 validation recordings}
+The first store lost cells in the pixels it had chosen not to keep, so the second one kept every pixel value and stored it with a coarse step.
+Each pixel was centred and divided by its own noise, the noise was made white by short filters along both image axes, and the components of every 32 by 32 pixel patch that rose above the edge of white noise were stored separately \citep{pmd,gavish2017}.
+What remained went through a Haar transform over 8 frames and was rounded with a step that was smallest for slow changes and largest for fast ones.
+A dither of 32 offsets known to both ends was added before rounding, and the decoder mapped the values of each temporal band back to the distribution they had in the original \citep{dpq}. % SRC: secondtake/codec/FORMAT.md
+The offsets come from a seed of the block, and the later mapping is nonlinear, so independence of the rounding error from the signal is the aim of that construction and is not shown here as a measured property. % SRC: secondtake/codec/nbl.c
+The step was the smallest at which a recording became 20 times smaller than raw.
+
+Two versions of this design came out of the tuning recordings (Methods), and we chose between them on 19 validation recordings. % SRC: cavabench/benchmark/recordings.tsv
+These 19 recordings are files neither version had seen, from labs not in the test half, and one dataset (DANDI 000347) also gave a tuning recording \citep{dandi000223,dandi000249,dandi000289,dandi000347,dandi000402,dandi000691,dandi000951,dandi001170,dandi001462,dandi001861,dandi002021}. % SRC: cavabench/benchmark/recordings.tsv
+The validation set belongs neither to the tuning half nor to the test half of the benchmark.
+The rule for this choice was written before the run.
+The version we kept was as close to the original as a second recording, within the limits of the fair rule, on 82 to 100\% of these recordings depending on the measure, against 71 to 100\% for the other version.
+This choice was made with the noise drawn before its correction (Methods).
+A second program for the choice, written without reading the first, gave the same shares.
+
+We then wrote the store as a C program and read its finished files on the same validation recordings at 20, 40 and 80 times smaller than raw (Table~\ref{tab:second-store}, Fig.~\ref{fig:size}).
+All ten conditions of the fair rule held at 20 times.
+At 10 times the nine analysis conditions held as well; the original size condition of the rule remains 20 times. % SRC: cavabench/rules/3-larger-sizes.md
+At 40 times one failed, the share of cells that Suite2p found again.
+Two earlier readings had used second recordings with the noise drawn before its correction (Methods).
+In the first, on files from an earlier state of the program with two errors that we have repaired since, 40 times passed.
+In the second, with the same program as here, it failed on the cells that CaImAn found again (median 0.000, 95\% interval $-0.059$ to 0.051).
+On these recordings 40 times therefore lay at the edge of what the rule accepts.
+At 80 times three measures failed, the cells found again in both programs and the events of Suite2p.
+At 20 times the variance of the cells' traces was a median 1.001 of the original's, with a range of 0.916 to 1.077 over the 15 recordings with cells, and the noise of a pixel stayed within 1.3\% on all 19.
+Because the validation recordings selected the design, these results are not a test of it.
+
+The fair rule compares a store with the original and does not say how far either lies from the activity itself.
+The simulated second recordings allow that comparison, because the noise of the second one is present neither in the original nor in the store.
+Measured this way, the noise of a cell's trace against the true signal was a median 1.09 times that of the original at 20 times smaller (95\% interval 1.01 to 1.09, 15 recordings) and 1.13 times at 40 (1.07 to 1.15).
+The largest value on a single recording was 1.38 at 20 times and 1.54 at 40 times.
+With the noise drawn before its correction the median at 20 times had been 1.00.
+
+\begin{figure}[!tp]
+\centering
+\includegraphics[width=0.5\linewidth]{figs/size.pdf}
+\caption{\textbf{Closeness to the original against file size for the second store on the 19 validation recordings.}
+Each point is the median over recordings of the store's value less the mean of two simulated second recordings, with its 95\% bootstrap interval.
+Higher is closer to the original in every panel, and the sign of new cells is turned for this.
+Zero is as close as a second recording, the dashed line is the limit, and points are open where the interval reaches below it.
+The vertical scale differs between rows, and the second recordings carry the corrected noise (Methods).}
+\label{fig:size}
+\end{figure}
+
+\begin{table}[t]
+\caption{The second store on the 19 validation recordings, which chose it, read from finished files at three sizes.
+Each entry is the median over recordings of the store's value less the mean of two independent second recordings, with its 95\% interval, and higher is better.
+A measure passes when the lower end of its interval is not below the limit.
+Used is the number of recordings on which the original has the cells a measure needs.
+Where no cell of the store overlapped one of the original by 0.5, its trace and event values count as 0.
+Entries that fail are marked with an asterisk.
+The second recordings carry the corrected noise (Methods).
+On one recording from a head-mounted microscope that noise was still slightly too strong, and every verdict in this table is the same without this recording.}
+\label{tab:second-store}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcrrrr}
+\toprule
+Program & Measure & Used & 20 times & 40 times & 80 times & Limit \\
+\midrule
+CaImAn & cells found again & 16 & 0.128 (0.044 to 0.176) & 0.010 ($-0.016$ to 0.031) & $-0.059$ ($-0.131$ to $-0.018$)* & $-0.02$ \\
+CaImAn & new cells & 16 & 0.179 (0.093 to 0.228) & 0.112 ($-0.001$ to 0.278) & 0.141 (0.043 to 0.291) & $-0.02$ \\
+CaImAn & trace correlation & 16 & 0.091 (0.013 to 0.225) & 0.078 (0.008 to 0.155) & 0.063 (0.007 to 0.151) & $-0.005$ \\
+CaImAn & event F1 & 16 & 0.103 (0.079 to 0.131) & 0.064 (0.042 to 0.079) & 0.041 (0.030 to 0.059) & $-0.02$ \\
+Suite2p & cells found again & 15 & 0.121 (0.000 to 0.234) & 0.000 ($-0.037$ to 0.105)* & $-0.051$ ($-0.138$ to 0.000)* & $-0.02$ \\
+Suite2p & new cells & 15 & 0.324 (0.183 to 0.434) & 0.303 (0.162 to 0.502) & 0.382 (0.036 to 0.580) & $-0.02$ \\
+Suite2p & trace correlation & 14 & 0.158 (0.050 to 0.454) & 0.141 (0.038 to 0.401) & 0.044 (0.014 to 0.173) & $-0.005$ \\
+Suite2p & event F1 & 14 & 0.072 (0.036 to 0.131) & 0.051 (0.013 to 0.082) & 0.025 ($-0.038$ to 0.082)* & $-0.02$ \\
+Same masks & trace correlation & 15 & 0.052 (0.028 to 0.235) & 0.046 (0.018 to 0.177) & 0.018 (0.002 to 0.091) & $-0.005$ \\
+\midrule
+ & times smaller than raw & 19 & 20.01 & 40.03 & 80.10 & \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsubsection*{The 40-times reading and the first noise on the test half}
+Two sizes were read in a fixed order, 20 times smaller than raw as the claim and 40 times only if 20 passed.
+At 20 times all ten conditions held, and at 40 times three failed, the cells found again in both programs and the events of Suite2p (Table~S2).
+That 40-times verdict used the noise drawn before its correction. % SRC: cavabench/rules/5-the-one-look.md
+
+After this run we measured the noise of the simulated second recordings and found it too strong.
+Summed over 8 by 8 pixels, about the size of a cell, it had more than 1.10 times the variance of the recording's own noise on 17 of the 40 recordings.
+Such second recordings are less alike than real ones, which made the rule too lenient.
+We corrected the noise, wrote down how each outcome would be reported, and ran the same program on the 40 recordings again.
+Whether the remaining shared variation of the corrected noise makes the rule stricter is not shown for these analysis measures (Methods). % SRC: /home/lab/work/JOURNAL.md
+The size of 40 times had failed with the first noise and was not run again, and 10 times was added.
+This second run is a further reading of the same 40 recordings. % SRC: /home/lab/work/JOURNAL.md
+
+\subsubsection*{Paired comparison with the Anscombe codec}
+The files of our store were a median 4.5 times smaller than its files (95\% interval 4.0 to 5.0, range 2.3 to 5.7).
+They were smaller and not closer to the original.
+In the traces and the events of CaImAn the Anscombe codec lay closer to it, by a median of 0.024 (95\% interval 0.016 to 0.068) and 0.105 (0.049 to 0.162), and in the other seven measures the paired difference was not distinguishable from zero.
+On the recordings themselves, which have half the noise variance of the copies tested here, the codec had reached a median of 6.2 times, and 20 times is a median 3.2 times smaller than that (95\% interval 2.8 to 4.4, 36 recordings).
+
+\subsubsection*{Lossless codec on the test half}
+Our own lossless codec predicts each pixel from the mean of its last 8 frames and from its neighbours in the present and the two previous frames, and it codes the error with probabilities that adapt to the brightness of the pixel (Methods).
+It is written in C and returned all 8 tuning recordings and all 40 test recordings bit for bit.
+On the test half, on which it was run once after its format was fixed, it was a median 1.01 times smaller than the best baseline of each recording (95\% interval 0.99 to 1.02, range 0.92 to 1.09) and was the smaller one on 25 of 40.
+Its median size was 1.87 times smaller than raw, against 1.83 for JPEG XL.
+It did best on the six camera recordings with paQuasAr6a \citep{zenodo8176722}, with a median margin of 1.05, and it lost on nine of the ten fly recordings with frames of 96 by 64 or 128 by 64 pixels \citep{dandi001565}.
+On the tuning half the margin had been a median 1.09 (range 0.97 to 1.26), so most of that gain did not carry over, and both fall short of our target of 1.5 times.
+A newer version of JPEG XL at efforts 7, 9 and 10 did not change the comparison.
+Its files were a median 1.01 times the size of ours at each of them, and ours were the smaller ones on 22 to 27 of the 40.
+
+\subsubsection*{Overlap 0.5 on the tuning half}
+Part of this comes from the strict match.
+At a mask overlap of 0.5 the shares on the Allen recording were 68 to 76\% and 86 to 88\%, so most of these cells were found again with a different mask (Table~S5).
+Each half carries twice the noise variance of the recording it was made from, so two real recordings would probably agree better than these halves.
+
+\subsubsection*{Noise, trace variance and weak-cell height with the excluded recordings}
+The noise of a pixel stayed within 0.6\% of the original on 39 of the 40 recordings at 20 times and was 7\% higher on one of the two recordings made without laser light \citep{dandi001559}.
+The variance of the cells' traces was a median 1.01 times the original's (range 0.94 to 1.09, 26 recordings).
+Against the true signal, the noise of a cell's trace was a median 0.98 times that of the original (95\% interval 0.85 to 1.02) at 20 times smaller, with a largest value of 1.12.
+Three recordings were left out after we had seen their values, an unplanned exclusion, because the regions that Suite2p accepted there had a median size of one to three pixels and followed single bright frames \citep{dandi000249,dandi000289}.
+With them the median for the strongest cells was 99.7\%, for the middle group 95.3\% and for the weakest 105.6\%, with 95\% intervals of 55.4 to 98.3 and 93.8 to 156.9 for the last two.
+
+\subsubsection*{Further readings of the held-out verdict}
+On the 19 validation recordings all four measures held, but the cells CaImAn found again missed the limit (0.019, $-0.033$ to 0.118) once we left out the recording whose simulated noise was still too strong (Table~\ref{tab:second-store}).
+We then repeated the analysis of these 19 recordings at 20 times with two new draws of the simulated noise.
+All nine measures held again at the overlap of 0.8, and at 0.5 the cells CaImAn found again missed the limit (0.020, $-0.023$ to 0.042).
+At 10 times all nine measures held at the overlap of 0.8, and at 0.5 the cells that CaImAn found again missed the limit (0.000, $-0.083$ to 0.052).
+
+The rule is stricter than its name suggests.
+We put one of the two second recordings, drawn by chance for each recording and program, in the place of the store and repeated this 2,000 times.
+All nine measures held in 39 of these draws at the overlap of 0.8 and in 21 at 0.5, and on the validation recordings in 15 and 2 (Table~S7).
+Second recordings from the two new draws, judged on the validation recordings against the mean of the earlier two, held all nine measures in none of 2,000 draws at either overlap.
+A missed limit alone does not show that a store is worse than a second recording.
+
+Four of the seven recordings that fell short had two or three cells, so that a single cell decided the measure.
+Suite2p accepted ten or more cells in 14 of the 40, nine of which are the fly recordings where it did not mark neurons, and CaImAn in 3. % SRC: /home/lab/work/helper/cells10.md
+A reading of the recordings with at least ten accepted cells was named on 29 December 2026 as a reading beside the verdict, and the numbers of that reading on the test half were computed after the corrected look. % SRC: /home/lab/work/JOURNAL.md
+On the nine fly recordings Suite2p again marked 1,238 to 2,554 regions, whose traces correlated at only 0.04 to 0.06 between two recordings of the same activity.
+These nine lift the median trace correlation of Suite2p in Table 2, and in an unplanned reading without them all ten conditions still held at 20 times.
+
+We had fixed in advance that the 31 two-photon recordings and the 7 camera voltage recordings would also be read separately, beside the verdict.
+The two recordings made with the laser blocked belong to neither group.
+The two-photon recordings alone met all ten conditions at the overlap of 0.8 and at 0.5 missed the same two as all 40 (Suite2p 0.000, 95\% interval $-0.026$ to 0.042, CaImAn 0.000, $-0.167$ to 0.188).
+The analysis used here is the calcium pipeline of Suite2p and CaImAn, with an event measure of matched suprathreshold samples, and it does not measure spike waveform, polarity or bandwidth of a voltage recording. % SRC: cavabench/analysis/s2p_compare.py
+
+\subsection*{Supplementary Note I. Long recordings}
+For the long recordings we stored only the components above the edge of white noise and the statistics of the remaining noise, once over the whole length and once over the first 1000 frames.
+We also asked whether a longer recording gives a smaller file when only the components of the whole recording are kept and all other noise is drawn again.
+This store is not secondtake at 20 times, which keeps every pixel with a coarse step. % SRC: secondtake/docs/guide.md
+On eight recordings of 12,328 to 16,384 frames, cut to at most 256 by 256 pixels \citep{dandi000347,dandi000402,dandi000483,dandi000617,dandi000691,dandi000728,dandi001170,dandi001462} it did not.
+Such files were a median 308 times smaller than raw over the whole length and 323 times over the first 1000 frames.
+The number of components above the noise grew with the length on every recording, 2.0 to 6.8 times, so a longer recording showed more structure and did not store the same structure more cheaply.
+The traces and events of the cells found again came closer to the original with length.
+The cells themselves did not, and fewer were found again than in a second recording, by a median of 0.13 in Suite2p (95\% interval 0.08 to 0.20) and 0.20 in CaImAn (0.01 to 0.42).
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
